@@ -1,0 +1,279 @@
+[2026-11-29 01:47:17] [INFO] [train] Experiment directory: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717
+[2026-11-29 01:47:17] [INFO] [train] Logging re-configured successfully. All logs saving to /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/train.log
+
+[2026-11-29 01:47:17] [INFO] [train] Final configuration saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/config.yaml
+[2026-11-29 01:47:18] [INFO] [trainer] Trainable parameters: 2,972,874
+[2026-11-29 01:47:23] [INFO] [trainer] [Epoch 1] [Batch 50] Running Avg Loss=0.5901 LR=0.000300
+[2026-11-29 01:47:28] [INFO] [trainer] [Epoch 1] [Batch 100] Running Avg Loss=0.5186 LR=0.000300
+[2026-11-29 01:47:33] [INFO] [trainer] [Epoch 1] [Batch 150] Running Avg Loss=0.4704 LR=0.000300
+[2026-11-29 01:47:39] [INFO] [trainer] [Epoch 1] [Batch 200] Running Avg Loss=0.4370 LR=0.000300
+[2026-11-29 01:47:44] [INFO] [trainer] [Epoch 1] [Batch 250] Running Avg Loss=0.4054 LR=0.000300
+[2026-11-29 01:47:49] [INFO] [trainer] [Epoch 1] [Batch 300] Running Avg Loss=0.3823 LR=0.000300
+[2026-11-29 01:47:54] [INFO] [trainer] [Epoch 1] [Batch 350] Running Avg Loss=0.3663 LR=0.000300
+[2026-11-29 01:47:59] [INFO] [trainer] [Epoch 1] [Batch 400] Running Avg Loss=0.3548 LR=0.000300
+[2026-11-29 01:48:04] [INFO] [trainer] [Epoch 1] [Batch 450] Running Avg Loss=0.3377 LR=0.000300
+[2026-11-29 01:48:09] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 1, step 500, batch 499)
+[2026-11-29 01:48:09] [INFO] [trainer] [Epoch 1] [Batch 500] Running Avg Loss=0.3235 LR=0.000300
+[2026-11-29 01:48:14] [INFO] [trainer] [Epoch 1] [Batch 550] Running Avg Loss=0.3084 LR=0.000300
+[2026-11-29 01:48:19] [INFO] [trainer] [Epoch 1] [Batch 600] Running Avg Loss=0.2970 LR=0.000300
+[2026-11-29 01:48:24] [INFO] [trainer] [Epoch 1] [Batch 650] Running Avg Loss=0.2869 LR=0.000300
+[2026-11-29 01:48:25] [INFO] [trainer] --- Epoch 1 Summary ---
+[2026-11-29 01:48:25] [INFO] [trainer] Average Train Loss: 0.2868
+[2026-11-29 01:48:30] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 1) ---
+[2026-11-29 01:48:30] [INFO] [trainer] 📈 Average Metrics: loss: 3.6374, ACC: 0.6738, F1_SCORE: 0.5004, EER: 0.2344, minDCF: 0.7754
+[2026-11-29 01:48:30] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.6738, F1_SCORE: 0.5004, EER: 0.2344, minDCF: 0.7754
+[2026-11-29 01:48:30] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:48:30] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/ckpt_epoch001_step000658.pth
+[2026-11-29 01:48:30] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 01:48:30] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 1, step 658, batch None)
+[2026-11-29 01:48:36] [INFO] [trainer] [Epoch 2] [Batch 50] Running Avg Loss=0.2935 LR=0.000300
+[2026-11-29 01:48:41] [INFO] [trainer] [Epoch 2] [Batch 100] Running Avg Loss=0.2238 LR=0.000300
+[2026-11-29 01:48:46] [INFO] [trainer] [Epoch 2] [Batch 150] Running Avg Loss=0.1947 LR=0.000300
+[2026-11-29 01:48:51] [INFO] [trainer] [Epoch 2] [Batch 200] Running Avg Loss=0.1829 LR=0.000300
+[2026-11-29 01:48:56] [INFO] [trainer] [Epoch 2] [Batch 250] Running Avg Loss=0.1688 LR=0.000300
+[2026-11-29 01:49:01] [INFO] [trainer] [Epoch 2] [Batch 300] Running Avg Loss=0.1612 LR=0.000300
+[2026-11-29 01:49:05] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 2, step 1000, batch 341)
+[2026-11-29 01:49:06] [INFO] [trainer] [Epoch 2] [Batch 350] Running Avg Loss=0.1531 LR=0.000300
+[2026-11-29 01:49:11] [INFO] [trainer] [Epoch 2] [Batch 400] Running Avg Loss=0.1460 LR=0.000300
+[2026-11-29 01:49:16] [INFO] [trainer] [Epoch 2] [Batch 450] Running Avg Loss=0.1411 LR=0.000300
+[2026-11-29 01:49:22] [INFO] [trainer] [Epoch 2] [Batch 500] Running Avg Loss=0.1360 LR=0.000300
+[2026-11-29 01:49:27] [INFO] [trainer] [Epoch 2] [Batch 550] Running Avg Loss=0.1331 LR=0.000300
+[2026-11-29 01:49:32] [INFO] [trainer] [Epoch 2] [Batch 600] Running Avg Loss=0.1291 LR=0.000300
+[2026-11-29 01:49:37] [INFO] [trainer] [Epoch 2] [Batch 650] Running Avg Loss=0.1269 LR=0.000300
+[2026-11-29 01:49:38] [INFO] [trainer] --- Epoch 2 Summary ---
+[2026-11-29 01:49:38] [INFO] [trainer] Average Train Loss: 0.1283
+[2026-11-29 01:49:43] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 2) ---
+[2026-11-29 01:49:43] [INFO] [trainer] 📈 Average Metrics: loss: 0.1818, ACC: 0.9360, F1_SCORE: 0.9292, EER: 0.0465, minDCF: 0.2851
+[2026-11-29 01:49:43] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9360, F1_SCORE: 0.9292, EER: 0.0465, minDCF: 0.2851
+[2026-11-29 01:49:43] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:49:43] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/ckpt_epoch002_step001316.pth
+[2026-11-29 01:49:43] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 01:49:43] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 2, step 1316, batch None)
+[2026-11-29 01:49:48] [INFO] [trainer] [Epoch 3] [Batch 50] Running Avg Loss=0.2495 LR=0.000300
+[2026-11-29 01:49:53] [INFO] [trainer] [Epoch 3] [Batch 100] Running Avg Loss=0.1916 LR=0.000300
+[2026-11-29 01:49:58] [INFO] [trainer] [Epoch 3] [Batch 150] Running Avg Loss=0.1704 LR=0.000300
+[2026-11-29 01:50:02] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 3, step 1500, batch 183)
+[2026-11-29 01:50:03] [INFO] [trainer] [Epoch 3] [Batch 200] Running Avg Loss=0.1489 LR=0.000300
+[2026-11-29 01:50:09] [INFO] [trainer] [Epoch 3] [Batch 250] Running Avg Loss=0.1391 LR=0.000300
+[2026-11-29 01:50:14] [INFO] [trainer] [Epoch 3] [Batch 300] Running Avg Loss=0.1281 LR=0.000300
+[2026-11-29 01:50:19] [INFO] [trainer] [Epoch 3] [Batch 350] Running Avg Loss=0.1191 LR=0.000300
+[2026-11-29 01:50:24] [INFO] [trainer] [Epoch 3] [Batch 400] Running Avg Loss=0.1118 LR=0.000300
+[2026-11-29 01:50:29] [INFO] [trainer] [Epoch 3] [Batch 450] Running Avg Loss=0.1081 LR=0.000300
+[2026-11-29 01:50:34] [INFO] [trainer] [Epoch 3] [Batch 500] Running Avg Loss=0.1046 LR=0.000300
+[2026-11-29 01:50:39] [INFO] [trainer] [Epoch 3] [Batch 550] Running Avg Loss=0.1017 LR=0.000300
+[2026-11-29 01:50:44] [INFO] [trainer] [Epoch 3] [Batch 600] Running Avg Loss=0.0990 LR=0.000300
+[2026-11-29 01:50:49] [INFO] [trainer] [Epoch 3] [Batch 650] Running Avg Loss=0.0965 LR=0.000300
+[2026-11-29 01:50:50] [INFO] [trainer] --- Epoch 3 Summary ---
+[2026-11-29 01:50:50] [INFO] [trainer] Average Train Loss: 0.0959
+[2026-11-29 01:50:55] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 3) ---
+[2026-11-29 01:50:55] [INFO] [trainer] 📈 Average Metrics: loss: 0.5147, ACC: 0.8462, F1_SCORE: 0.8140, EER: 0.0430, minDCF: 0.2725
+[2026-11-29 01:50:55] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.8462, F1_SCORE: 0.8140, EER: 0.0430, minDCF: 0.2725
+[2026-11-29 01:50:55] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:50:55] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/ckpt_epoch003_step001974.pth
+[2026-11-29 01:50:55] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 01:50:55] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 3, step 1974, batch None)
+[2026-11-29 01:50:58] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 4, step 2000, batch 25)
+[2026-11-29 01:51:01] [INFO] [trainer] [Epoch 4] [Batch 50] Running Avg Loss=0.0501 LR=0.000300
+[2026-11-29 01:51:06] [INFO] [trainer] [Epoch 4] [Batch 100] Running Avg Loss=0.0473 LR=0.000300
+[2026-11-29 01:51:11] [INFO] [trainer] [Epoch 4] [Batch 150] Running Avg Loss=0.0509 LR=0.000300
+[2026-11-29 01:51:16] [INFO] [trainer] [Epoch 4] [Batch 200] Running Avg Loss=0.0540 LR=0.000300
+[2026-11-29 01:51:21] [INFO] [trainer] [Epoch 4] [Batch 250] Running Avg Loss=0.0517 LR=0.000300
+[2026-11-29 01:51:26] [INFO] [trainer] [Epoch 4] [Batch 300] Running Avg Loss=0.0516 LR=0.000300
+[2026-11-29 01:51:31] [INFO] [trainer] [Epoch 4] [Batch 350] Running Avg Loss=0.0504 LR=0.000300
+[2026-11-29 01:51:36] [INFO] [trainer] [Epoch 4] [Batch 400] Running Avg Loss=0.0526 LR=0.000300
+[2026-11-29 01:51:42] [INFO] [trainer] [Epoch 4] [Batch 450] Running Avg Loss=0.0535 LR=0.000300
+[2026-11-29 01:51:47] [INFO] [trainer] [Epoch 4] [Batch 500] Running Avg Loss=0.0535 LR=0.000300
+[2026-11-29 01:51:49] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 4, step 2500, batch 525)
+[2026-11-29 01:51:52] [INFO] [trainer] [Epoch 4] [Batch 550] Running Avg Loss=0.0541 LR=0.000300
+[2026-11-29 01:51:57] [INFO] [trainer] [Epoch 4] [Batch 600] Running Avg Loss=0.0542 LR=0.000300
+[2026-11-29 01:52:02] [INFO] [trainer] [Epoch 4] [Batch 650] Running Avg Loss=0.0540 LR=0.000300
+[2026-11-29 01:52:03] [INFO] [trainer] --- Epoch 4 Summary ---
+[2026-11-29 01:52:03] [INFO] [trainer] Average Train Loss: 0.0542
+[2026-11-29 01:52:08] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 4) ---
+[2026-11-29 01:52:08] [INFO] [trainer] 📈 Average Metrics: loss: 8.8697, ACC: 0.4004, F1_SCORE: 0.3256, EER: 0.1167, minDCF: 0.6605
+[2026-11-29 01:52:08] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.4004, F1_SCORE: 0.3256, EER: 0.1167, minDCF: 0.6605
+[2026-11-29 01:52:08] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:52:08] [INFO] [trainer] Early stopping counter: 1/3
+[2026-11-29 01:52:08] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 4, step 2632, batch None)
+[2026-11-29 01:52:13] [INFO] [trainer] [Epoch 5] [Batch 50] Running Avg Loss=0.2525 LR=0.000300
+[2026-11-29 01:52:18] [INFO] [trainer] [Epoch 5] [Batch 100] Running Avg Loss=0.1857 LR=0.000300
+[2026-11-29 01:52:23] [INFO] [trainer] [Epoch 5] [Batch 150] Running Avg Loss=0.1576 LR=0.000300
+[2026-11-29 01:52:29] [INFO] [trainer] [Epoch 5] [Batch 200] Running Avg Loss=0.1417 LR=0.000300
+[2026-11-29 01:52:34] [INFO] [trainer] [Epoch 5] [Batch 250] Running Avg Loss=0.1287 LR=0.000300
+[2026-11-29 01:52:39] [INFO] [trainer] [Epoch 5] [Batch 300] Running Avg Loss=0.1163 LR=0.000300
+[2026-11-29 01:52:44] [INFO] [trainer] [Epoch 5] [Batch 350] Running Avg Loss=0.1096 LR=0.000300
+[2026-11-29 01:52:46] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 5, step 3000, batch 367)
+[2026-11-29 01:52:49] [INFO] [trainer] [Epoch 5] [Batch 400] Running Avg Loss=0.1039 LR=0.000300
+[2026-11-29 01:52:54] [INFO] [trainer] [Epoch 5] [Batch 450] Running Avg Loss=0.0990 LR=0.000300
+[2026-11-29 01:52:59] [INFO] [trainer] [Epoch 5] [Batch 500] Running Avg Loss=0.0944 LR=0.000300
+[2026-11-29 01:53:04] [INFO] [trainer] [Epoch 5] [Batch 550] Running Avg Loss=0.0917 LR=0.000300
+[2026-11-29 01:53:09] [INFO] [trainer] [Epoch 5] [Batch 600] Running Avg Loss=0.0878 LR=0.000300
+[2026-11-29 01:53:14] [INFO] [trainer] [Epoch 5] [Batch 650] Running Avg Loss=0.0843 LR=0.000300
+[2026-11-29 01:53:15] [INFO] [trainer] --- Epoch 5 Summary ---
+[2026-11-29 01:53:15] [INFO] [trainer] Average Train Loss: 0.0840
+[2026-11-29 01:53:20] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 5) ---
+[2026-11-29 01:53:20] [INFO] [trainer] 📈 Average Metrics: loss: 0.1319, ACC: 0.9508, F1_SCORE: 0.9454, EER: 0.0193, minDCF: 0.1441
+[2026-11-29 01:53:20] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9508, F1_SCORE: 0.9454, EER: 0.0193, minDCF: 0.1441
+[2026-11-29 01:53:20] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:53:20] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/ckpt_epoch005_step003290.pth
+[2026-11-29 01:53:20] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 01:53:20] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 5, step 3290, batch None)
+[2026-11-29 01:53:26] [INFO] [trainer] [Epoch 6] [Batch 50] Running Avg Loss=0.0320 LR=0.000300
+[2026-11-29 01:53:31] [INFO] [trainer] [Epoch 6] [Batch 100] Running Avg Loss=0.0321 LR=0.000300
+[2026-11-29 01:53:36] [INFO] [trainer] [Epoch 6] [Batch 150] Running Avg Loss=0.0355 LR=0.000300
+[2026-11-29 01:53:41] [INFO] [trainer] [Epoch 6] [Batch 200] Running Avg Loss=0.0344 LR=0.000300
+[2026-11-29 01:53:42] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 6, step 3500, batch 209)
+[2026-11-29 01:53:46] [INFO] [trainer] [Epoch 6] [Batch 250] Running Avg Loss=0.0364 LR=0.000300
+[2026-11-29 01:53:51] [INFO] [trainer] [Epoch 6] [Batch 300] Running Avg Loss=0.0406 LR=0.000300
+[2026-11-29 01:53:56] [INFO] [trainer] [Epoch 6] [Batch 350] Running Avg Loss=0.0405 LR=0.000300
+[2026-11-29 01:54:01] [INFO] [trainer] [Epoch 6] [Batch 400] Running Avg Loss=0.0400 LR=0.000300
+[2026-11-29 01:54:07] [INFO] [trainer] [Epoch 6] [Batch 450] Running Avg Loss=0.0412 LR=0.000300
+[2026-11-29 01:54:12] [INFO] [trainer] [Epoch 6] [Batch 500] Running Avg Loss=0.0421 LR=0.000300
+[2026-11-29 01:54:17] [INFO] [trainer] [Epoch 6] [Batch 550] Running Avg Loss=0.0409 LR=0.000300
+[2026-11-29 01:54:22] [INFO] [trainer] [Epoch 6] [Batch 600] Running Avg Loss=0.0405 LR=0.000300
+[2026-11-29 01:54:27] [INFO] [trainer] [Epoch 6] [Batch 650] Running Avg Loss=0.0397 LR=0.000300
+[2026-11-29 01:54:28] [INFO] [trainer] --- Epoch 6 Summary ---
+[2026-11-29 01:54:28] [INFO] [trainer] Average Train Loss: 0.0402
+[2026-11-29 01:54:33] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 6) ---
+[2026-11-29 01:54:33] [INFO] [trainer] 📈 Average Metrics: loss: 0.4292, ACC: 0.8699, F1_SCORE: 0.8674, EER: 0.0388, minDCF: 0.2094
+[2026-11-29 01:54:33] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.8699, F1_SCORE: 0.8674, EER: 0.0388, minDCF: 0.2094
+[2026-11-29 01:54:33] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:54:33] [INFO] [trainer] Early stopping counter: 1/3
+[2026-11-29 01:54:33] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 6, step 3948, batch None)
+[2026-11-29 01:54:38] [INFO] [trainer] [Epoch 7] [Batch 50] Running Avg Loss=0.1773 LR=0.000300
+[2026-11-29 01:54:38] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 7, step 4000, batch 51)
+[2026-11-29 01:54:43] [INFO] [trainer] [Epoch 7] [Batch 100] Running Avg Loss=0.1244 LR=0.000300
+[2026-11-29 01:54:48] [INFO] [trainer] [Epoch 7] [Batch 150] Running Avg Loss=0.1015 LR=0.000300
+[2026-11-29 01:54:53] [INFO] [trainer] [Epoch 7] [Batch 200] Running Avg Loss=0.0867 LR=0.000300
+[2026-11-29 01:54:58] [INFO] [trainer] [Epoch 7] [Batch 250] Running Avg Loss=0.0769 LR=0.000300
+[2026-11-29 01:55:04] [INFO] [trainer] [Epoch 7] [Batch 300] Running Avg Loss=0.0732 LR=0.000300
+[2026-11-29 01:55:09] [INFO] [trainer] [Epoch 7] [Batch 350] Running Avg Loss=0.0719 LR=0.000300
+[2026-11-29 01:55:14] [INFO] [trainer] [Epoch 7] [Batch 400] Running Avg Loss=0.0687 LR=0.000300
+[2026-11-29 01:55:19] [INFO] [trainer] [Epoch 7] [Batch 450] Running Avg Loss=0.0642 LR=0.000300
+[2026-11-29 01:55:24] [INFO] [trainer] [Epoch 7] [Batch 500] Running Avg Loss=0.0608 LR=0.000300
+[2026-11-29 01:55:29] [INFO] [trainer] [Epoch 7] [Batch 550] Running Avg Loss=0.0585 LR=0.000300
+[2026-11-29 01:55:29] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 7, step 4500, batch 551)
+[2026-11-29 01:55:34] [INFO] [trainer] [Epoch 7] [Batch 600] Running Avg Loss=0.0563 LR=0.000300
+[2026-11-29 01:55:39] [INFO] [trainer] [Epoch 7] [Batch 650] Running Avg Loss=0.0549 LR=0.000300
+[2026-11-29 01:55:40] [INFO] [trainer] --- Epoch 7 Summary ---
+[2026-11-29 01:55:40] [INFO] [trainer] Average Train Loss: 0.0547
+[2026-11-29 01:55:45] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 7) ---
+[2026-11-29 01:55:45] [INFO] [trainer] 📈 Average Metrics: loss: 0.0558, ACC: 0.9801, F1_SCORE: 0.9786, EER: 0.0175, minDCF: 0.1423
+[2026-11-29 01:55:45] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9801, F1_SCORE: 0.9786, EER: 0.0175, minDCF: 0.1423
+[2026-11-29 01:55:45] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:55:45] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/ckpt_epoch007_step004606.pth
+[2026-11-29 01:55:45] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 01:55:45] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 7, step 4606, batch None)
+[2026-11-29 01:55:51] [INFO] [trainer] [Epoch 8] [Batch 50] Running Avg Loss=0.0395 LR=0.000300
+[2026-11-29 01:55:56] [INFO] [trainer] [Epoch 8] [Batch 100] Running Avg Loss=0.0316 LR=0.000300
+[2026-11-29 01:56:01] [INFO] [trainer] [Epoch 8] [Batch 150] Running Avg Loss=0.0278 LR=0.000300
+[2026-11-29 01:56:06] [INFO] [trainer] [Epoch 8] [Batch 200] Running Avg Loss=0.0350 LR=0.000300
+[2026-11-29 01:56:11] [INFO] [trainer] [Epoch 8] [Batch 250] Running Avg Loss=0.0333 LR=0.000300
+[2026-11-29 01:56:16] [INFO] [trainer] [Epoch 8] [Batch 300] Running Avg Loss=0.0324 LR=0.000300
+[2026-11-29 01:56:21] [INFO] [trainer] [Epoch 8] [Batch 350] Running Avg Loss=0.0296 LR=0.000300
+[2026-11-29 01:56:26] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 8, step 5000, batch 393)
+[2026-11-29 01:56:26] [INFO] [trainer] [Epoch 8] [Batch 400] Running Avg Loss=0.0277 LR=0.000300
+[2026-11-29 01:56:32] [INFO] [trainer] [Epoch 8] [Batch 450] Running Avg Loss=0.0265 LR=0.000300
+[2026-11-29 01:56:37] [INFO] [trainer] [Epoch 8] [Batch 500] Running Avg Loss=0.0286 LR=0.000300
+[2026-11-29 01:56:42] [INFO] [trainer] [Epoch 8] [Batch 550] Running Avg Loss=0.0296 LR=0.000300
+[2026-11-29 01:56:47] [INFO] [trainer] [Epoch 8] [Batch 600] Running Avg Loss=0.0299 LR=0.000300
+[2026-11-29 01:56:52] [INFO] [trainer] [Epoch 8] [Batch 650] Running Avg Loss=0.0303 LR=0.000300
+[2026-11-29 01:56:53] [INFO] [trainer] --- Epoch 8 Summary ---
+[2026-11-29 01:56:53] [INFO] [trainer] Average Train Loss: 0.0318
+[2026-11-29 01:56:58] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 8) ---
+[2026-11-29 01:56:58] [INFO] [trainer] 📈 Average Metrics: loss: 3.7591, ACC: 0.5176, F1_SCORE: 0.4940, EER: 0.0441, minDCF: 0.2601
+[2026-11-29 01:56:58] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.5176, F1_SCORE: 0.4940, EER: 0.0441, minDCF: 0.2601
+[2026-11-29 01:56:58] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:56:58] [INFO] [trainer] Early stopping counter: 1/3
+[2026-11-29 01:56:58] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 8, step 5264, batch None)
+[2026-11-29 01:57:03] [INFO] [trainer] [Epoch 9] [Batch 50] Running Avg Loss=0.1917 LR=0.000300
+[2026-11-29 01:57:08] [INFO] [trainer] [Epoch 9] [Batch 100] Running Avg Loss=0.1394 LR=0.000300
+[2026-11-29 01:57:13] [INFO] [trainer] [Epoch 9] [Batch 150] Running Avg Loss=0.1128 LR=0.000300
+[2026-11-29 01:57:18] [INFO] [trainer] [Epoch 9] [Batch 200] Running Avg Loss=0.0962 LR=0.000300
+[2026-11-29 01:57:22] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 9, step 5500, batch 235)
+[2026-11-29 01:57:24] [INFO] [trainer] [Epoch 9] [Batch 250] Running Avg Loss=0.0844 LR=0.000300
+[2026-11-29 01:57:29] [INFO] [trainer] [Epoch 9] [Batch 300] Running Avg Loss=0.0760 LR=0.000300
+[2026-11-29 01:57:34] [INFO] [trainer] [Epoch 9] [Batch 350] Running Avg Loss=0.0713 LR=0.000300
+[2026-11-29 01:57:39] [INFO] [trainer] [Epoch 9] [Batch 400] Running Avg Loss=0.0651 LR=0.000300
+[2026-11-29 01:57:44] [INFO] [trainer] [Epoch 9] [Batch 450] Running Avg Loss=0.0633 LR=0.000300
+[2026-11-29 01:57:49] [INFO] [trainer] [Epoch 9] [Batch 500] Running Avg Loss=0.0597 LR=0.000300
+[2026-11-29 01:57:54] [INFO] [trainer] [Epoch 9] [Batch 550] Running Avg Loss=0.0575 LR=0.000300
+[2026-11-29 01:57:59] [INFO] [trainer] [Epoch 9] [Batch 600] Running Avg Loss=0.0551 LR=0.000300
+[2026-11-29 01:58:04] [INFO] [trainer] [Epoch 9] [Batch 650] Running Avg Loss=0.0522 LR=0.000300
+[2026-11-29 01:58:05] [INFO] [trainer] --- Epoch 9 Summary ---
+[2026-11-29 01:58:05] [INFO] [trainer] Average Train Loss: 0.0517
+[2026-11-29 01:58:10] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 9) ---
+[2026-11-29 01:58:10] [INFO] [trainer] 📈 Average Metrics: loss: 0.0275, ACC: 0.9891, F1_SCORE: 0.9883, EER: 0.0097, minDCF: 0.0772
+[2026-11-29 01:58:10] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9891, F1_SCORE: 0.9883, EER: 0.0097, minDCF: 0.0772
+[2026-11-29 01:58:10] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:58:10] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/ckpt_epoch009_step005922.pth
+[2026-11-29 01:58:10] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 01:58:10] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 9, step 5922, batch None)
+[2026-11-29 01:58:16] [INFO] [trainer] [Epoch 10] [Batch 50] Running Avg Loss=0.0206 LR=0.000300
+[2026-11-29 01:58:18] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 10, step 6000, batch 77)
+[2026-11-29 01:58:21] [INFO] [trainer] [Epoch 10] [Batch 100] Running Avg Loss=0.0209 LR=0.000300
+[2026-11-29 01:58:26] [INFO] [trainer] [Epoch 10] [Batch 150] Running Avg Loss=0.0244 LR=0.000300
+[2026-11-29 01:58:31] [INFO] [trainer] [Epoch 10] [Batch 200] Running Avg Loss=0.0241 LR=0.000300
+[2026-11-29 01:58:36] [INFO] [trainer] [Epoch 10] [Batch 250] Running Avg Loss=0.0237 LR=0.000300
+[2026-11-29 01:58:41] [INFO] [trainer] [Epoch 10] [Batch 300] Running Avg Loss=0.0222 LR=0.000300
+[2026-11-29 01:58:46] [INFO] [trainer] [Epoch 10] [Batch 350] Running Avg Loss=0.0222 LR=0.000300
+[2026-11-29 01:58:51] [INFO] [trainer] [Epoch 10] [Batch 400] Running Avg Loss=0.0228 LR=0.000300
+[2026-11-29 01:58:56] [INFO] [trainer] [Epoch 10] [Batch 450] Running Avg Loss=0.0247 LR=0.000300
+[2026-11-29 01:59:02] [INFO] [trainer] [Epoch 10] [Batch 500] Running Avg Loss=0.0255 LR=0.000300
+[2026-11-29 01:59:07] [INFO] [trainer] [Epoch 10] [Batch 550] Running Avg Loss=0.0257 LR=0.000300
+[2026-11-29 01:59:09] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 10, step 6500, batch 577)
+[2026-11-29 01:59:12] [INFO] [trainer] [Epoch 10] [Batch 600] Running Avg Loss=0.0260 LR=0.000300
+[2026-11-29 01:59:17] [INFO] [trainer] [Epoch 10] [Batch 650] Running Avg Loss=0.0254 LR=0.000300
+[2026-11-29 01:59:18] [INFO] [trainer] --- Epoch 10 Summary ---
+[2026-11-29 01:59:18] [INFO] [trainer] Average Train Loss: 0.0253
+[2026-11-29 01:59:23] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 10) ---
+[2026-11-29 01:59:23] [INFO] [trainer] 📈 Average Metrics: loss: 0.0303, ACC: 0.9876, F1_SCORE: 0.9867, EER: 0.0115, minDCF: 0.0896
+[2026-11-29 01:59:23] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9876, F1_SCORE: 0.9867, EER: 0.0115, minDCF: 0.0896
+[2026-11-29 01:59:23] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 01:59:23] [INFO] [trainer] Early stopping counter: 1/3
+[2026-11-29 01:59:23] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 10, step 6580, batch None)
+[2026-11-29 01:59:28] [INFO] [trainer] [Epoch 11] [Batch 50] Running Avg Loss=0.0156 LR=0.000300
+[2026-11-29 01:59:33] [INFO] [trainer] [Epoch 11] [Batch 100] Running Avg Loss=0.0187 LR=0.000300
+[2026-11-29 01:59:38] [INFO] [trainer] [Epoch 11] [Batch 150] Running Avg Loss=0.0248 LR=0.000300
+[2026-11-29 01:59:43] [INFO] [trainer] [Epoch 11] [Batch 200] Running Avg Loss=0.0306 LR=0.000300
+[2026-11-29 01:59:48] [INFO] [trainer] [Epoch 11] [Batch 250] Running Avg Loss=0.0301 LR=0.000300
+[2026-11-29 01:59:54] [INFO] [trainer] [Epoch 11] [Batch 300] Running Avg Loss=0.0296 LR=0.000300
+[2026-11-29 01:59:59] [INFO] [trainer] [Epoch 11] [Batch 350] Running Avg Loss=0.0291 LR=0.000300
+[2026-11-29 02:00:04] [INFO] [trainer] [Epoch 11] [Batch 400] Running Avg Loss=0.0270 LR=0.000300
+[2026-11-29 02:00:06] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 11, step 7000, batch 419)
+[2026-11-29 02:00:09] [INFO] [trainer] [Epoch 11] [Batch 450] Running Avg Loss=0.0256 LR=0.000300
+[2026-11-29 02:00:14] [INFO] [trainer] [Epoch 11] [Batch 500] Running Avg Loss=0.0263 LR=0.000300
+[2026-11-29 02:00:19] [INFO] [trainer] [Epoch 11] [Batch 550] Running Avg Loss=0.0255 LR=0.000300
+[2026-11-29 02:00:24] [INFO] [trainer] [Epoch 11] [Batch 600] Running Avg Loss=0.0241 LR=0.000300
+[2026-11-29 02:00:29] [INFO] [trainer] [Epoch 11] [Batch 650] Running Avg Loss=0.0233 LR=0.000300
+[2026-11-29 02:00:30] [INFO] [trainer] --- Epoch 11 Summary ---
+[2026-11-29 02:00:30] [INFO] [trainer] Average Train Loss: 0.0258
+[2026-11-29 02:00:35] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 11) ---
+[2026-11-29 02:00:35] [INFO] [trainer] 📈 Average Metrics: loss: 0.0440, ACC: 0.9854, F1_SCORE: 0.9842, EER: 0.0164, minDCF: 0.1113
+[2026-11-29 02:00:35] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9854, F1_SCORE: 0.9842, EER: 0.0164, minDCF: 0.1113
+[2026-11-29 02:00:35] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 02:00:35] [INFO] [trainer] Early stopping counter: 2/3
+[2026-11-29 02:00:35] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 11, step 7238, batch None)
+[2026-11-29 02:00:40] [INFO] [trainer] [Epoch 12] [Batch 50] Running Avg Loss=0.2307 LR=0.000300
+[2026-11-29 02:00:46] [INFO] [trainer] [Epoch 12] [Batch 100] Running Avg Loss=0.1543 LR=0.000300
+[2026-11-29 02:00:51] [INFO] [trainer] [Epoch 12] [Batch 150] Running Avg Loss=0.1201 LR=0.000300
+[2026-11-29 02:00:56] [INFO] [trainer] [Epoch 12] [Batch 200] Running Avg Loss=0.1003 LR=0.000300
+[2026-11-29 02:01:01] [INFO] [trainer] [Epoch 12] [Batch 250] Running Avg Loss=0.0853 LR=0.000300
+[2026-11-29 02:01:02] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 12, step 7500, batch 261)
+[2026-11-29 02:01:06] [INFO] [trainer] [Epoch 12] [Batch 300] Running Avg Loss=0.0744 LR=0.000300
+[2026-11-29 02:01:11] [INFO] [trainer] [Epoch 12] [Batch 350] Running Avg Loss=0.0691 LR=0.000300
+[2026-11-29 02:01:16] [INFO] [trainer] [Epoch 12] [Batch 400] Running Avg Loss=0.0637 LR=0.000300
+[2026-11-29 02:01:21] [INFO] [trainer] [Epoch 12] [Batch 450] Running Avg Loss=0.0605 LR=0.000300
+[2026-11-29 02:01:26] [INFO] [trainer] [Epoch 12] [Batch 500] Running Avg Loss=0.0573 LR=0.000300
+[2026-11-29 02:01:32] [INFO] [trainer] [Epoch 12] [Batch 550] Running Avg Loss=0.0542 LR=0.000300
+[2026-11-29 02:01:37] [INFO] [trainer] [Epoch 12] [Batch 600] Running Avg Loss=0.0506 LR=0.000300
+[2026-11-29 02:01:42] [INFO] [trainer] [Epoch 12] [Batch 650] Running Avg Loss=0.0489 LR=0.000300
+[2026-11-29 02:01:42] [INFO] [trainer] --- Epoch 12 Summary ---
+[2026-11-29 02:01:42] [INFO] [trainer] Average Train Loss: 0.0499
+[2026-11-29 02:01:48] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 12) ---
+[2026-11-29 02:01:48] [INFO] [trainer] 📈 Average Metrics: loss: 0.2047, ACC: 0.9251, F1_SCORE: 0.9222, EER: 0.0186, minDCF: 0.1365
+[2026-11-29 02:01:48] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9251, F1_SCORE: 0.9222, EER: 0.0186, minDCF: 0.1365
+[2026-11-29 02:01:48] [INFO] [trainer] --------------------------------------------------
+[2026-11-29 02:01:48] [INFO] [trainer] Early stopping counter: 3/3
+[2026-11-29 02:01:48] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/ckpts/latest.pth (epoch 12, step 7896, batch None)
+[2026-11-29 02:01:48] [INFO] [trainer] Early stopping triggered after 3 epochs of no improvement.

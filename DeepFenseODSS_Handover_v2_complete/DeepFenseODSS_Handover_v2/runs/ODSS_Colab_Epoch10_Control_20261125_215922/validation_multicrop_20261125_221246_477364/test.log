@@ -1,0 +1,13 @@
+[2026-11-25 22:12:48] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/validation_multicrop_20261125_221246_477364/test.log
+[2026-11-25 22:12:48] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/config.yaml
+[2026-11-25 22:12:48] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/best_model.pth
+[2026-11-25 22:12:48] [INFO] [__main__] Using device: cuda
+[2026-11-25 22:12:50] [INFO] [__main__] Successfully loaded model state.
+[2026-11-25 22:12:50] [INFO] [__main__] Val dataloader built successfully.
+[2026-11-25 22:12:50] [INFO] [__main__] Starting evaluation on the val set...
+[2026-11-25 22:13:54] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/validation_multicrop_20261125_221246_477364/results/predictions
+[2026-11-25 22:13:54] [INFO] [__main__] --- Test Results ---
+[2026-11-25 22:13:54] [INFO] [__main__] 📈 Overall Metrics: loss: 0.4819, ACC: 0.7806, F1_SCORE: 0.7585, EER: 0.2271, minDCF: 0.9247
+[2026-11-25 22:13:54] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.7806, F1_SCORE: 0.7585, EER: 0.2271, minDCF: 0.9247
+[2026-11-25 22:13:54] [INFO] [__main__] ------------------------
+[2026-11-25 22:13:54] [INFO] [__main__] Val results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/validation_multicrop_20261125_221246_477364/results.json

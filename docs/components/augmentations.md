@@ -85,6 +85,46 @@ transforms:
 
 *   **`p`**: Probability of running the entire pipeline.
 
+### External `audiomentations` transforms
+
+DeepFense can optionally adapt length-preserving transforms from the
+[MIT-licensed audiomentations project](https://github.com/iver56/audiomentations).
+Install the optional dependency in the active environment:
+
+```powershell
+python -m pip install -e ".[audio-augmentations]"
+```
+
+The initial adapter supports `AddGaussianNoise` and `Gain`. It expects mono
+audio and checks that a transform preserves the waveform length. Configure it
+in the training split only:
+
+```yaml
+data:
+  train:
+    augment_transform:
+      - type: audiomentations
+        sample_rate: 16000
+        p: 0.5
+        transforms:
+          - type: AddGaussianNoise
+            min_amplitude: 0.001
+            max_amplitude: 0.015
+            p: 1.0
+```
+
+The outer `p` controls whether the composition runs; each transform's `p`
+controls whether that operation runs when the composition is selected. Keep
+validation and test data unaugmented. The adapter deliberately exposes a small
+allowlist first; add more transforms only after checking their signatures and
+length behavior.
+
+Run its focused tests with:
+
+```powershell
+python -m unittest discover -s tests -p "test_audiomentations_transform.py"
+```
+
 ### Available Augmentations
 
 ### 1. RawBoost (`rawboost`)

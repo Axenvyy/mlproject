@@ -1,0 +1,11 @@
+{
+  "diagnostic": "in-sample; not independently validated",
+  "split": "test",
+  "checkpoint": "/home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth",
+  "rule": "score > threshold",
+  "threshold": -3.12078726,
+  "spoof_accepted": 141,
+  "spoof_total": 2831,
+  "genuine_rejected": 0,
+  "genuine_total": 1655
+}

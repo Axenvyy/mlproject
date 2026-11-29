@@ -1,0 +1,11 @@
+{
+  "diagnostic": "in-sample; not independently validated",
+  "split": "test",
+  "checkpoint": "/home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/best_model.pth",
+  "rule": "score > threshold",
+  "threshold": 1.66419095,
+  "spoof_accepted": 141,
+  "spoof_total": 2831,
+  "genuine_rejected": 1067,
+  "genuine_total": 1655
+}

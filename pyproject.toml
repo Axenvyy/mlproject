@@ -65,6 +65,9 @@ dev = [
     "black>=22.0",
     "flake8>=4.0",
 ]
+audio-augmentations = [
+    "audiomentations>=0.43.1,<0.44",
+]
 
 [tool.setuptools]
 # Use find_packages() to automatically discover all packages including subpackages

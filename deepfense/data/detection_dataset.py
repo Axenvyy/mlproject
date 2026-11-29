@@ -116,7 +116,9 @@ class StandardDataset(BaseDataset):
     def _get_audio_path(self, path):
         """Get full audio path, prepending root_dir if specified."""
         if self.root_dir is not None:
-            return os.path.join(self.root_dir, path[1:])
+            if os.path.isabs(path):
+                return path
+            return os.path.join(self.root_dir, path)
         return path
 
     def __len__(self):

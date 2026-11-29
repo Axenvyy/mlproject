@@ -24,7 +24,10 @@ class WavLMWrapper(BaseFrontend):
         
         elif self.source == "huggingface":
             from transformers import WavLMModel
-            self.model = WavLMModel.from_pretrained(self.ckpt_path)
+            model_kwargs = {}
+            if "apply_spec_augment" in config:
+                model_kwargs["apply_spec_augment"] = config["apply_spec_augment"]
+            self.model = WavLMModel.from_pretrained(self.ckpt_path, **model_kwargs)
         
         else:
             raise ValueError(f"Unknown source: {self.source}")

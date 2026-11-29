@@ -256,9 +256,9 @@ training:
   metrics: ["EER", "F1"]
   
   # Checkpointing
+  checkpoint_every_steps: 0
   monitor_metric: "EER"
   monitor_mode: "min"
-  save_every_epochs: 5
   early_stopping_patience: 10
   
   # Optimizer
@@ -311,8 +311,19 @@ training:
 
 * **monitor_metric** - (*str*) Metric for best model (default: `"EER"`).
 * **monitor_mode** - (*str*) `"min"` or `"max"` (default: `"min"`).
-* **save_every_epochs** - (*int*) Save checkpoint every N epochs (default: `5`).
+* **checkpoint_every_steps** - (*int*) Write a rolling `ckpts/latest.pth` every N optimizer updates and at epoch boundaries. `0` disables periodic/rolling saves (default: `0`). Saves occur after gradient accumulation completes.
+* **Best checkpoints** - When `monitor_metric` improves, save `ckpts/ckpt_epochNNN_stepNNNNNN.pth` and update `best_model.pth` at the run directory root.
 * **early_stopping_patience** - (*int*) Stop training if `monitor_metric` does not improve for N consecutive evaluations (default: `null` / disabled).
+
+Periodic checkpoints include the saved epoch and batch position; resuming from
+one continues at the next batch in that epoch. The shuffled sample order is
+reproducible, but random cropping and augmentation state are not replayed
+bit-for-bit.
+Keep the training batch size unchanged when resuming within an epoch.
+The standalone `train.py` accepts `--resume-learning-rate RATE` together with
+`--resume` to override the checkpoint optimizer's learning rate while retaining
+its other state. RATE must be positive and finite; this override is not
+supported with a scheduler. Without the flag, the checkpoint's rate is used.
     *   *Note*: `min_delta` is not currently supported; any improvement counts.
 
 ### Optimizer

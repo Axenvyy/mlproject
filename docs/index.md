@@ -14,6 +14,14 @@
 
 ---
 
+## Completed ODSS study
+
+See the [ODSS study overview](odss_study.md) for the reported results, their
+limitations, and the distinction between this checkout and the preserved study
+snapshot.
+
+---
+
 ## Getting Started
 
 | Step | Guide | Description |
@@ -32,6 +40,8 @@
 | [Configuration](05_configuration.md) | All YAML parameters |
 | [Library Usage](06_library_usage.md) | Use DeepFense as a Python library |
 | [HuggingFace Hub](07_huggingface_hub.md) | Download datasets & pretrained models |
+| [Dataset Setup and Running](dataset_setup_and_running.md) | Get audio datasets, align Parquet paths, train, test, and infer |
+| [Project Journal and Runbook](journal.md) | Historical decisions, progress, prerequisites, and commands |
 | [CLI Reference](cli_reference.md) | Command-line interface |
 | [Pipeline Flow](pipeline_flow.md) | Complete data-to-evaluation pipeline |
 | [Data Transforms](data_transforms.md) | All padding, cropping, and augmentation options |

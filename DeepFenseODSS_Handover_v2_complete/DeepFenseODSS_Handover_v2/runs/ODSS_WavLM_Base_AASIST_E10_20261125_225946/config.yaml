@@ -1,0 +1,100 @@
+exp_name: ODSS_WavLM_Base_AASIST_E10
+output_dir: /home/arch/Documents/DeepFenseODSS/outputs
+seed: 42
+data:
+  sampling_rate: 16000
+  label_map:
+    bonafide: 1
+    spoof: 0
+  train:
+    dataset_type: StandardDataset
+    dataset_names:
+    - ODSS
+    parquet_files:
+    - /home/arch/Documents/DeepFenseODSS/metadata-20261125T142350Z-1-001/metadata/odss_train.parquet
+    root_dir: /home/arch/Documents/DeepFenseODSS/odss
+    target_sr: 16000
+    batch_size: 10
+    shuffle: true
+    num_workers: 4
+    base_transform:
+    - type: pad
+      max_len: 64600
+      random_pad: true
+      pad_type: repeat
+  val:
+    dataset_type: StandardDataset
+    dataset_names:
+    - ODSS
+    parquet_files:
+    - /home/arch/Documents/DeepFenseODSS/metadata-20261125T142350Z-1-001/metadata/odss_val.parquet
+    root_dir: /home/arch/Documents/DeepFenseODSS/odss
+    target_sr: 16000
+    batch_size: 8
+    shuffle: false
+    num_workers: 4
+    base_transform:
+    - type: pad
+      max_len: 64600
+      random_pad: false
+      pad_type: repeat
+  test:
+    dataset_type: StandardDataset
+    dataset_names:
+    - ODSS
+    parquet_files:
+    - /home/arch/Documents/DeepFenseODSS/metadata-20261125T142350Z-1-001/metadata/odss_test.parquet
+    root_dir: /home/arch/Documents/DeepFenseODSS/odss
+    target_sr: 16000
+    batch_size: 8
+    shuffle: false
+    num_workers: 4
+    base_transform:
+    - type: pad
+      max_len: 64600
+      random_pad: false
+      pad_type: repeat
+model:
+  type: StandardDetector
+  frontend:
+    type: wavlm
+    args:
+      source: huggingface
+      ckpt_path: microsoft/wavlm-base
+      freeze: true
+      apply_spec_augment: false
+  backend:
+    type: AASIST
+    args:
+      input_dim: 768
+  loss:
+  - type: CrossEntropy
+    weight: 1.0
+    embedding_dim: 160
+    n_classes: 2
+    class_weights:
+    - 0.79
+    - 1.43
+training:
+  trainer: StandardTrainer
+  epochs: 10
+  device: cuda
+  batch_log_interval: 50
+  checkpoint_every_steps: 500
+  eval_every_epochs: 1
+  monitor_metric: EER
+  monitor_mode: min
+  early_stopping_patience: 3
+  optimizer:
+    type: adam
+    lr: 0.0001
+    weight_decay: 0.0001
+  metrics:
+    ACC: {}
+    F1_SCORE: {}
+    EER: {}
+    minDCF:
+      Pspoof: 0.05
+      Cmiss: 1
+      Cfa: 1
+  output_dir: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_WavLM_Base_AASIST_E10_20261125_225946

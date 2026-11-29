@@ -2,6 +2,30 @@ import logging
 
 logger = logging.getLogger(__name__)
 
+
+class FunctionTransform:
+    """Picklable adapter for registered transform functions with arguments."""
+
+    def __init__(self, func, kwargs):
+        self.func = func
+        self.kwargs = kwargs
+
+    def __call__(self, x):
+        return self.func(x, **self.kwargs)
+
+
+class TransformPipeline:
+    """Apply a sequence of transforms; top-level class is spawn-picklable."""
+
+    def __init__(self, transforms):
+        self.transforms = transforms
+
+    def __call__(self, x):
+        for transform in self.transforms:
+            x = transform(x)
+        return x
+
+
 class Registry:
     """Simple registry to map string keys to classes or callables."""
 
@@ -105,7 +129,7 @@ def build_transform(name, **kwargs):
 def build_transforms_pipeline(config_list):
     """
     Build a pipeline of transforms from a list of configs.
-    Returns a function that applies them sequentially.
+    Returns a picklable callable that applies them sequentially.
     """
     if not config_list:
         return None
@@ -123,18 +147,11 @@ def build_transforms_pipeline(config_list):
              except Exception as e:
                  raise ValueError(f"Failed to instantiate transform {t_type}: {e}")
         elif callable(t_obj):
-            def make_transform(func, kwargs):
-                return lambda x: func(x, **kwargs)
-            transforms.append(make_transform(t_obj, cfg_copy))
+            transforms.append(FunctionTransform(t_obj, cfg_copy))
         else:
              raise ValueError(f"Transform {t_type} is neither a class nor a callable function.")
 
-    def pipeline(x):
-        for t in transforms:
-            x = t(x)
-        return x
-
-    return pipeline
+    return TransformPipeline(transforms)
 
 # --- Trainer ---
 def register_trainer(name):

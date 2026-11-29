@@ -4,5 +4,7 @@ from .hubert import HubertWrapper
 from .mert import MERTWrapper
 from .eat import EATWrapper
 from .aut_qwen import AuTWrapper
+from .clap import ClapWrapper
+from .mfcc import MFCCFrontend
 
 # from .mel_spec import MelSpectrogram # If implemented

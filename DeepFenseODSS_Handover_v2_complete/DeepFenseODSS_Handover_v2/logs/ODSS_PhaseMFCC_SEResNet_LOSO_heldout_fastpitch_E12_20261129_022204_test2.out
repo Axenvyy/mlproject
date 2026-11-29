@@ -1,0 +1,41 @@
+[2026-11-29 02:35:15] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/test_singlecrop_20261129_023513_757493/test.log
+[2026-11-29 02:35:15] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/config.yaml
+[2026-11-29 02:35:15] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/best_model.pth
+[2026-11-29 02:35:15] [INFO] [__main__] Using device: cuda
+[2026-11-29 02:35:15] [INFO] [__main__] Successfully loaded model state.
+[2026-11-29 02:35:15] [INFO] [__main__] Test dataloader built successfully.
+[2026-11-29 02:35:15] [INFO] [__main__] Starting evaluation on the test set...
+Testing:   0%|          | 0/177 [00:00<?, ?it/s]Testing:   1%|          | 1/177 [00:00<00:59,  2.95it/s]Testing:   5%|▍         | 8/177 [00:00<00:07, 22.48it/s]Testing:   8%|▊         | 15/177 [00:00<00:04, 36.08it/s]Testing:  13%|█▎        | 23/177 [00:00<00:03, 47.06it/s]Testing:  18%|█▊        | 31/177 [00:00<00:02, 54.36it/s]Testing:  21%|██▏       | 38/177 [00:00<00:02, 58.31it/s]Testing:  26%|██▌       | 46/177 [00:00<00:02, 62.06it/s]Testing:  30%|██▉       | 53/177 [00:01<00:01, 64.25it/s]Testing:  34%|███▍      | 60/177 [00:01<00:01, 65.76it/s]Testing:  38%|███▊      | 67/177 [00:01<00:01, 66.93it/s]Testing:  42%|████▏     | 74/177 [00:01<00:01, 67.69it/s]Testing:  46%|████▌     | 81/177 [00:01<00:01, 67.33it/s]Testing:  50%|████▉     | 88/177 [00:01<00:01, 68.01it/s]Testing:  54%|█████▎    | 95/177 [00:01<00:01, 68.19it/s]Testing:  58%|█████▊    | 102/177 [00:01<00:01, 68.39it/s]Testing:  62%|██████▏   | 109/177 [00:01<00:00, 68.69it/s]Testing:  66%|██████▌   | 116/177 [00:02<00:00, 68.28it/s]Testing:  69%|██████▉   | 123/177 [00:02<00:00, 68.74it/s]Testing:  73%|███████▎  | 130/177 [00:02<00:00, 68.67it/s]Testing:  77%|███████▋  | 137/177 [00:02<00:00, 68.73it/s]Testing:  81%|████████▏ | 144/177 [00:02<00:00, 68.94it/s]Testing:  85%|████████▌ | 151/177 [00:02<00:00, 69.18it/s]Testing:  89%|████████▉ | 158/177 [00:02<00:00, 68.94it/s]Testing:  93%|█████████▎| 165/177 [00:02<00:00, 68.95it/s]Testing:  97%|█████████▋| 172/177 [00:02<00:00, 69.14it/s]Testing: 100%|██████████| 177/177 [00:02<00:00, 60.97it/s]
+[2026-11-29 02:35:18] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/test_singlecrop_20261129_023513_757493/results/predictions
+[2026-11-29 02:35:18] [INFO] [__main__] --- Test Results ---
+[2026-11-29 02:35:18] [INFO] [__main__] 📈 Overall Metrics: loss: 0.9331, ACC: 0.7436, F1_SCORE: 0.6875, EER: 0.0986, minDCF: 0.4860
+[2026-11-29 02:35:18] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.7436, F1_SCORE: 0.6875, EER: 0.0986, minDCF: 0.4860
+[2026-11-29 02:35:18] [INFO] [__main__] ------------------------
+[2026-11-29 02:35:18] [INFO] [__main__] Test results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/test_singlecrop_20261129_023513_757493/results.json
+singlecrop {"loss": 0.9330614222434002, "ACC": 0.743553514659131, "F1_SCORE": 0.6874990877244198, "EER": 0.09856444088209301, "minDCF": 0.4859732412602504, "ODSS": {"ACC": 0.743553514659131, "F1_SCORE": 0.6874990877244198, "EER": 0.09856444088209301, "minDCF": 0.4859732412602504}}
+{
+  "results": {
+    "loss": 0.9330614222434002,
+    "ACC": 0.743553514659131,
+    "F1_SCORE": 0.6874990877244198,
+    "EER": 0.09856444088209301,
+    "minDCF": 0.4859732412602504,
+    "ODSS": {
+      "ACC": 0.743553514659131,
+      "F1_SCORE": 0.6874990877244198,
+      "EER": 0.09856444088209301,
+      "minDCF": 0.4859732412602504
+    }
+  },
+  "operating_point_5pct": {
+    "diagnostic": "in-sample; not independently validated",
+    "split": "test",
+    "checkpoint": "/home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/best_model.pth",
+    "rule": "score > threshold",
+    "threshold": 7.21527148,
+    "spoof_accepted": 58,
+    "spoof_total": 1176,
+    "genuine_rejected": 340,
+    "genuine_total": 1655
+  }
+}

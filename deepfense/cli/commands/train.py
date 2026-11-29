@@ -124,7 +124,13 @@ def train(config, resume):
         if "test" in cfg.data:
             cfg.data.test.sampling_rate = cfg.data.sampling_rate
 
-    train_loader = build_dataloader(OmegaConf.to_container(cfg.data.train, resolve=True))
+    train_cfg = OmegaConf.to_container(cfg.data.train, resolve=True)
+    train_cfg["seed"] = cfg.get("seed", 42)
+    train_cfg["resume_enabled"] = bool(
+        cfg.training.get("checkpoint_every_steps", 0)
+    )
+
+    train_loader = build_dataloader(train_cfg)
     val_loader = build_dataloader(OmegaConf.to_container(cfg.data.val, resolve=True))
 
     label_map = cfg.data.get("label_map", {"bonafide": 1, "spoof": 0})

@@ -6,7 +6,7 @@ This guide shows how to use them.
 
 ---
 
-## Available Datasets
+## Available Datasets 
 
 | Dataset | Samples | Description |
 |---------|---------|-------------|
@@ -115,6 +115,10 @@ deepfense download dataset CompSpoof
 
 # 3. Create a config pointing to the downloaded parquets
 ```
+
+For a complete walkthrough of obtaining the audio, matching paths to the
+Parquet metadata, and running train/test/inference commands, see
+[Dataset Setup, Training, Testing, and Inference](dataset_setup_and_running.md).
 
 ```yaml
 # config_compspoof.yaml
@@ -275,6 +279,11 @@ The HuggingFace parquet files follow the same format DeepFense expects:
 | `dataset_name` | str | Dataset name |
 
 **Important:** The `path` column contains *relative* paths. You need to set `root_dir` in your config to point to the directory where the actual audio files are stored.
+
+For the ODSS project setup, current experiment status, and reproducible
+train/test/inference commands, see the
+[project journal and runbook](journal.md) and
+[dataset setup guide](dataset_setup_and_running.md).
 
 ---
 

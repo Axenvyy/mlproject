@@ -1,0 +1,13 @@
+[2026-11-27 01:11:25] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/test_singlecrop_20261127_011123_752284/test.log
+[2026-11-27 01:11:25] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/config.yaml
+[2026-11-27 01:11:25] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-27 01:11:25] [INFO] [__main__] Using device: cuda
+[2026-11-27 01:11:28] [INFO] [__main__] Successfully loaded model state.
+[2026-11-27 01:11:28] [INFO] [__main__] Test dataloader built successfully.
+[2026-11-27 01:11:28] [INFO] [__main__] Starting evaluation on the test set...
+[2026-11-27 01:12:12] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/test_singlecrop_20261127_011123_752284/results/predictions
+[2026-11-27 01:12:12] [INFO] [__main__] --- Test Results ---
+[2026-11-27 01:12:12] [INFO] [__main__] 📈 Overall Metrics: loss: 0.1745, ACC: 0.9307, F1_SCORE: 0.9254, EER: 0.0738, minDCF: 0.4041
+[2026-11-27 01:12:12] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.9307, F1_SCORE: 0.9254, EER: 0.0738, minDCF: 0.4041
+[2026-11-27 01:12:12] [INFO] [__main__] ------------------------
+[2026-11-27 01:12:12] [INFO] [__main__] Test results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/test_singlecrop_20261127_011123_752284/results.json

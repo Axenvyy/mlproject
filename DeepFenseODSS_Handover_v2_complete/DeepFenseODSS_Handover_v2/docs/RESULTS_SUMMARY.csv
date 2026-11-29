@@ -1,0 +1,11 @@
+run,model,role,best_epoch,best_step,params_trainable,val_eer_single,val_eer_multi,test_eer,test_mindcf,test_acc,test_f1,frr_5far_pct,genuine_rejected,genuine_total,note
+ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819,w2v2-base + Nes2Net,baseline (epochs 1-9),9,21031,177290,,,0.25745,0.93271,0.74833,0.73553,64.47,1067,1655,pre-epoch-10 baseline training
+ODSS_Colab_Epoch10_Control_20261125_215922,w2v2-base + Nes2Net,baseline,10,23134,177290,0.24595,0.22714,0.23986,0.89774,0.76616,0.74692,61.93,1025,1655,epoch 10 resumed from epoch 9
+ODSS_WavLM_Base_AASIST_E10_20261125_225946,WavLM-base + AASIST,candidate 1,7,14721,414474,0.09419,0.0822,0.09608,0.50442,0.89345,0.87942,15.29,253,1655,frontend+backend change
+ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557,w2v2-base + AASIST,candidate 2 (best SSL),9,18927,414474,0.07733,0.06534,0.07377,0.4041,0.93067,0.9254,10.21,169,1655,backend isolated; best defensible model
+ODSS_WavLM_Base_Nes2Net_E10_20261128_121045,WavLM-base + Nes2Net,candidate 3,10,21030,177290,0.16618,0.15224,0.16382,0.67803,0.83081,0.82316,32.93,545,1655,frontend isolated at baseline backend
+ODSS_WavLM_Base_Nes2Net_E15_Cont_20261129_001720,WavLM-base + Nes2Net,candidate 3b,15,31545,177290,0.15045,0.12986,0.14981,0.68245,0.86224,0.85112,29.85,494,1655,5-epoch continuation
+ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717,phase_mfcc + SE-ResNet,exploratory 6b,9,5922,2972874,0.00973,0.00956,0.00847,0.04274,0.99198,0.99139,0.0,0,1655,phase-aware; cross-vocoder 9.86/17.95
+ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218,phase_mfcc (mag) + SE-ResNet,exploratory 6a,5,3290,2972520,0.01442,0.01086,0.01318,0.07383,0.9737,0.97211,0.18,3,1655,magnitude-only control
+ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204,phase_mfcc + SE-ResNet,LOSO: FastPitch held out,4,1932,2972874,0.02779,0.01208,0.09856,0.48597,0.74355,0.6875,20.54,340,1655,trained natural+VITS; tested natural+FastPitch
+ODSS_PhaseMFCC_SEResNet_LOSO_heldout_vits_E12_20261129_022839,phase_mfcc + SE-ResNet,LOSO: VITS held out,4,1664,2972874,0.00348,0.00593,0.17946,0.75166,0.55408,0.4434,47.55,787,1655,trained natural+FastPitch; tested natural+VITS

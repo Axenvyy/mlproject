@@ -1,0 +1,82 @@
+[2026-11-29 02:01:52] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/val_singlecrop_20261129_020150_612924/test.log
+[2026-11-29 02:01:52] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/config.yaml
+[2026-11-29 02:01:52] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 02:01:52] [INFO] [__main__] Using device: cuda
+[2026-11-29 02:01:52] [INFO] [__main__] Successfully loaded model state.
+[2026-11-29 02:01:52] [INFO] [__main__] Val dataloader built successfully.
+[2026-11-29 02:01:52] [INFO] [__main__] Starting evaluation on the val set...
+Testing:   0%|          | 0/283 [00:00<?, ?it/s]Testing:   0%|          | 1/283 [00:00<01:35,  2.96it/s]Testing:   3%|▎         | 8/283 [00:00<00:12, 22.51it/s]Testing:   5%|▌         | 15/283 [00:00<00:07, 36.25it/s]Testing:   8%|▊         | 22/283 [00:00<00:05, 45.90it/s]Testing:  10%|█         | 29/283 [00:00<00:04, 52.91it/s]Testing:  13%|█▎        | 36/283 [00:00<00:04, 57.76it/s]Testing:  15%|█▌        | 43/283 [00:00<00:03, 61.33it/s]Testing:  18%|█▊        | 50/283 [00:01<00:03, 63.86it/s]Testing:  20%|██        | 58/283 [00:01<00:03, 65.93it/s]Testing:  23%|██▎       | 65/283 [00:01<00:03, 67.10it/s]Testing:  25%|██▌       | 72/283 [00:01<00:03, 67.49it/s]Testing:  28%|██▊       | 79/283 [00:01<00:02, 68.11it/s]Testing:  30%|███       | 86/283 [00:01<00:02, 68.49it/s]Testing:  33%|███▎      | 93/283 [00:01<00:02, 68.84it/s]Testing:  35%|███▌      | 100/283 [00:01<00:02, 68.05it/s]Testing:  38%|███▊      | 108/283 [00:01<00:02, 68.81it/s]Testing:  41%|████      | 115/283 [00:01<00:02, 69.08it/s]Testing:  43%|████▎     | 122/283 [00:02<00:02, 69.31it/s]Testing:  46%|████▌     | 129/283 [00:02<00:02, 69.29it/s]Testing:  48%|████▊     | 136/283 [00:02<00:02, 69.38it/s]Testing:  51%|█████     | 144/283 [00:02<00:01, 69.72it/s]Testing:  53%|█████▎    | 151/283 [00:02<00:01, 69.66it/s]Testing:  56%|█████▌    | 159/283 [00:02<00:01, 69.89it/s]Testing:  59%|█████▊    | 166/283 [00:02<00:01, 69.61it/s]Testing:  61%|██████    | 173/283 [00:02<00:01, 69.71it/s]Testing:  64%|██████▎   | 180/283 [00:02<00:01, 69.78it/s]Testing:  66%|██████▋   | 188/283 [00:03<00:01, 69.91it/s]Testing:  69%|██████▉   | 196/283 [00:03<00:01, 70.10it/s]Testing:  72%|███████▏  | 204/283 [00:03<00:01, 70.26it/s]Testing:  75%|███████▍  | 212/283 [00:03<00:01, 70.15it/s]Testing:  78%|███████▊  | 220/283 [00:03<00:00, 70.28it/s]Testing:  81%|████████  | 228/283 [00:03<00:00, 70.31it/s]Testing:  83%|████████▎ | 236/283 [00:03<00:00, 70.22it/s]Testing:  86%|████████▌ | 244/283 [00:03<00:00, 70.37it/s]Testing:  89%|████████▉ | 252/283 [00:03<00:00, 70.49it/s]Testing:  92%|█████████▏| 260/283 [00:04<00:00, 70.17it/s]Testing:  95%|█████████▍| 268/283 [00:04<00:00, 70.15it/s]Testing:  98%|█████████▊| 276/283 [00:04<00:00, 69.97it/s]Testing: 100%|██████████| 283/283 [00:04<00:00, 69.50it/s]Testing: 100%|██████████| 283/283 [00:04<00:00, 64.29it/s]
+[2026-11-29 02:01:57] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/val_singlecrop_20261129_020150_612924/results/predictions
+[2026-11-29 02:01:57] [INFO] [__main__] --- Test Results ---
+[2026-11-29 02:01:57] [INFO] [__main__] 📈 Overall Metrics: loss: 0.0275, ACC: 0.9891, F1_SCORE: 0.9883, EER: 0.0097, minDCF: 0.0772
+[2026-11-29 02:01:57] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.9891, F1_SCORE: 0.9883, EER: 0.0097, minDCF: 0.0772
+[2026-11-29 02:01:57] [INFO] [__main__] ------------------------
+[2026-11-29 02:01:57] [INFO] [__main__] Val results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/val_singlecrop_20261129_020150_612924/results.json
+singlecrop {"loss": 0.02745390611343292, "ACC": 0.9891424772878351, "F1_SCORE": 0.988310486033791, "EER": 0.009732367298873786, "minDCF": 0.0771944549565644, "ODSS": {"ACC": 0.9891424772878351, "F1_SCORE": 0.988310486033791, "EER": 0.009732367298873786, "minDCF": 0.0771944549565644}}
+{
+  "results": {
+    "loss": 0.02745390611343292,
+    "ACC": 0.9891424772878351,
+    "F1_SCORE": 0.988310486033791,
+    "EER": 0.009732367298873786,
+    "minDCF": 0.0771944549565644,
+    "ODSS": {
+      "ACC": 0.9891424772878351,
+      "F1_SCORE": 0.988310486033791,
+      "EER": 0.009732367298873786,
+      "minDCF": 0.0771944549565644
+    }
+  },
+  "operating_point_5pct": {
+    "diagnostic": "in-sample; not independently validated",
+    "split": "val",
+    "checkpoint": "/home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth",
+    "rule": "score > threshold",
+    "threshold": -3.1318661,
+    "spoof_accepted": 142,
+    "spoof_total": 2858,
+    "genuine_rejected": 4,
+    "genuine_total": 1655
+  }
+}
+[2026-11-29 02:01:59] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/val_multicrop_20261129_020158_171757/test.log
+[2026-11-29 02:01:59] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/config.yaml
+[2026-11-29 02:01:59] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 02:02:00] [INFO] [__main__] Using device: cuda
+[2026-11-29 02:02:00] [INFO] [__main__] Successfully loaded model state.
+[2026-11-29 02:02:00] [INFO] [__main__] Val dataloader built successfully.
+[2026-11-29 02:02:00] [INFO] [__main__] Starting evaluation on the val set...
+Testing:   0%|          | 0/283 [00:00<?, ?it/s]Testing:   0%|          | 1/283 [00:00<01:34,  2.99it/s]Testing:   3%|▎         | 8/283 [00:00<00:12, 22.64it/s]Testing:   5%|▌         | 15/283 [00:00<00:07, 36.02it/s]Testing:   8%|▊         | 22/283 [00:00<00:05, 45.77it/s]Testing:  10%|█         | 29/283 [00:00<00:04, 52.79it/s]Testing:  13%|█▎        | 36/283 [00:00<00:04, 49.66it/s]Testing:  15%|█▍        | 42/283 [00:01<00:06, 38.26it/s]Testing:  17%|█▋        | 47/283 [00:01<00:06, 35.22it/s]Testing:  18%|█▊        | 52/283 [00:01<00:06, 33.71it/s]Testing:  20%|██        | 57/283 [00:01<00:06, 35.79it/s]Testing:  22%|██▏       | 62/283 [00:01<00:05, 38.23it/s]Testing:  24%|██▎       | 67/283 [00:01<00:05, 40.11it/s]Testing:  26%|██▌       | 73/283 [00:01<00:04, 42.98it/s]Testing:  28%|██▊       | 79/283 [00:02<00:04, 46.65it/s]Testing:  31%|███       | 87/283 [00:02<00:03, 53.55it/s]Testing:  33%|███▎      | 94/283 [00:02<00:03, 57.82it/s]Testing:  36%|███▌      | 102/283 [00:02<00:02, 61.60it/s]Testing:  39%|███▊      | 109/283 [00:02<00:02, 63.78it/s]Testing:  41%|████      | 116/283 [00:02<00:02, 65.49it/s]Testing:  44%|████▍     | 124/283 [00:02<00:02, 66.93it/s]Testing:  46%|████▋     | 131/283 [00:02<00:02, 67.58it/s]Testing:  49%|████▉     | 138/283 [00:02<00:02, 67.89it/s]Testing:  51%|█████     | 145/283 [00:03<00:02, 53.77it/s]Testing:  53%|█████▎    | 151/283 [00:03<00:02, 45.44it/s]Testing:  55%|█████▌    | 157/283 [00:03<00:02, 42.70it/s]Testing:  58%|█████▊    | 163/283 [00:03<00:02, 45.54it/s]Testing:  59%|█████▉    | 168/283 [00:03<00:02, 45.96it/s]Testing:  61%|██████▏   | 174/283 [00:03<00:02, 48.06it/s]Testing:  64%|██████▎   | 180/283 [00:03<00:02, 50.39it/s]Testing:  66%|██████▌   | 187/283 [00:03<00:01, 55.24it/s]Testing:  69%|██████▊   | 194/283 [00:04<00:01, 58.91it/s]Testing:  71%|███████   | 201/283 [00:04<00:01, 61.77it/s]Testing:  73%|███████▎  | 208/283 [00:04<00:01, 64.10it/s]Testing:  76%|███████▌  | 215/283 [00:04<00:01, 61.93it/s]Testing:  78%|███████▊  | 222/283 [00:04<00:01, 45.42it/s]Testing:  81%|████████  | 228/283 [00:04<00:01, 38.72it/s]Testing:  82%|████████▏ | 233/283 [00:05<00:01, 36.23it/s]Testing:  84%|████████▍ | 238/283 [00:05<00:01, 37.69it/s]Testing:  86%|████████▌ | 243/283 [00:05<00:01, 38.04it/s]Testing:  88%|████████▊ | 248/283 [00:05<00:00, 39.65it/s]Testing:  89%|████████▉ | 253/283 [00:05<00:00, 39.61it/s]Testing:  92%|█████████▏| 260/283 [00:05<00:00, 45.35it/s]Testing:  94%|█████████▍| 266/283 [00:05<00:00, 47.58it/s]Testing:  96%|█████████▋| 273/283 [00:05<00:00, 51.80it/s]Testing:  99%|█████████▉| 280/283 [00:05<00:00, 55.09it/s]Testing: 100%|██████████| 283/283 [00:06<00:00, 47.00it/s]
+[2026-11-29 02:02:06] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/val_multicrop_20261129_020158_171757/results/predictions
+[2026-11-29 02:02:06] [INFO] [__main__] --- Test Results ---
+[2026-11-29 02:02:06] [INFO] [__main__] 📈 Overall Metrics: loss: 0.0224, ACC: 0.9916, F1_SCORE: 0.9909, EER: 0.0096, minDCF: 0.0628
+[2026-11-29 02:02:06] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.9916, F1_SCORE: 0.9909, EER: 0.0096, minDCF: 0.0628
+[2026-11-29 02:02:06] [INFO] [__main__] ------------------------
+[2026-11-29 02:02:06] [INFO] [__main__] Val results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/val_multicrop_20261129_020158_171757/results.json
+multicrop {"loss": 0.022366757430450704, "ACC": 0.991579880345668, "F1_SCORE": 0.9909218935803314, "EER": 0.009557419783128525, "minDCF": 0.06284875866545168, "ODSS": {"ACC": 0.991579880345668, "F1_SCORE": 0.9909218935803314, "EER": 0.009557419783128525, "minDCF": 0.06284875866545168}}
+{
+  "results": {
+    "loss": 0.022366757430450704,
+    "ACC": 0.991579880345668,
+    "F1_SCORE": 0.9909218935803314,
+    "EER": 0.009557419783128525,
+    "minDCF": 0.06284875866545168,
+    "ODSS": {
+      "ACC": 0.991579880345668,
+      "F1_SCORE": 0.9909218935803314,
+      "EER": 0.009557419783128525,
+      "minDCF": 0.06284875866545168
+    }
+  },
+  "operating_point_5pct": {
+    "diagnostic": "in-sample; not independently validated",
+    "split": "val",
+    "checkpoint": "/home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth",
+    "rule": "score > threshold",
+    "threshold": -3.60293841,
+    "spoof_accepted": 142,
+    "spoof_total": 2858,
+    "genuine_rejected": 2,
+    "genuine_total": 1655
+  }
+}

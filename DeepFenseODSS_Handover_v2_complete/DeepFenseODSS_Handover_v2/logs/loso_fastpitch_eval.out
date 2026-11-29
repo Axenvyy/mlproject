@@ -1,0 +1,25 @@
+[2026-11-29 02:28:24] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/val_singlecrop_20261129_022823_078798/test.log
+[2026-11-29 02:28:24] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/config.yaml
+[2026-11-29 02:28:24] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/best_model.pth
+[2026-11-29 02:28:25] [INFO] [__main__] Using device: cuda
+[2026-11-29 02:28:25] [INFO] [__main__] Successfully loaded model state.
+[2026-11-29 02:28:25] [INFO] [__main__] Val dataloader built successfully.
+[2026-11-29 02:28:25] [INFO] [__main__] Starting evaluation on the val set...
+Testing:   0%|          | 0/207 [00:00<?, ?it/s]Testing:   0%|          | 1/207 [00:00<01:10,  2.94it/s]Testing:   4%|▍         | 8/207 [00:00<00:08, 22.28it/s]Testing:   7%|▋         | 15/207 [00:00<00:05, 35.43it/s]Testing:  11%|█         | 22/207 [00:00<00:04, 45.42it/s]Testing:  14%|█▍        | 29/207 [00:00<00:03, 52.54it/s]Testing:  17%|█▋        | 36/207 [00:00<00:02, 57.43it/s]Testing:  21%|██▏       | 44/207 [00:00<00:02, 61.59it/s]Testing:  25%|██▍       | 51/207 [00:01<00:02, 63.96it/s]Testing:  28%|██▊       | 58/207 [00:01<00:02, 65.58it/s]Testing:  31%|███▏      | 65/207 [00:01<00:02, 66.72it/s]Testing:  35%|███▍      | 72/207 [00:01<00:01, 67.55it/s]Testing:  38%|███▊      | 79/207 [00:01<00:01, 67.74it/s]Testing:  42%|████▏     | 86/207 [00:01<00:01, 68.26it/s]Testing:  45%|████▌     | 94/207 [00:01<00:01, 68.83it/s]Testing:  49%|████▉     | 101/207 [00:01<00:01, 69.11it/s]Testing:  53%|█████▎    | 109/207 [00:01<00:01, 69.74it/s]Testing:  57%|█████▋    | 117/207 [00:02<00:01, 69.97it/s]Testing:  60%|██████    | 125/207 [00:02<00:01, 70.14it/s]Testing:  64%|██████▍   | 133/207 [00:02<00:01, 70.30it/s]Testing:  68%|██████▊   | 141/207 [00:02<00:00, 70.43it/s]Testing:  72%|███████▏  | 149/207 [00:02<00:00, 70.23it/s]Testing:  76%|███████▌  | 157/207 [00:02<00:00, 69.68it/s]Testing:  79%|███████▉  | 164/207 [00:02<00:00, 69.45it/s]Testing:  83%|████████▎ | 172/207 [00:02<00:00, 69.81it/s]Testing:  86%|████████▋ | 179/207 [00:02<00:00, 69.86it/s]Testing:  90%|████████▉ | 186/207 [00:03<00:00, 69.79it/s]Testing:  93%|█████████▎| 193/207 [00:03<00:00, 69.80it/s]Testing:  97%|█████████▋| 200/207 [00:03<00:00, 69.18it/s]Testing: 100%|██████████| 207/207 [00:03<00:00, 62.36it/s]
+[2026-11-29 02:28:28] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/val_singlecrop_20261129_022823_078798/results/predictions
+[2026-11-29 02:28:28] [INFO] [__main__] --- Test Results ---
+[2026-11-29 02:28:28] [INFO] [__main__] 📈 Overall Metrics: loss: 0.1800, ACC: 0.9381, F1_SCORE: 0.9378, EER: 0.0278, minDCF: 0.1577
+[2026-11-29 02:28:28] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.9381, F1_SCORE: 0.9378, EER: 0.0278, minDCF: 0.1577
+[2026-11-29 02:28:28] [INFO] [__main__] ------------------------
+[2026-11-29 02:28:28] [INFO] [__main__] Val results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/val_singlecrop_20261129_022823_078798/results.json
+singlecrop {"loss": 0.18002924769046547, "ACC": 0.9380664652567976, "F1_SCORE": 0.9378463027137409, "EER": 0.027794561933534717, "minDCF": 0.15770392749244708, "ODSS": {"ACC": 0.9380664652567976, "F1_SCORE": 0.9378463027137409, "EER": 0.027794561933534717, "minDCF": 0.15770392749244708}}
+Traceback (most recent call last):
+  File "/home/arch/deepfense-local/run_experiment.py", line 195, in <module>
+    main()
+  File "/home/arch/deepfense-local/run_experiment.py", line 188, in main
+    evaluate(args.run, "val", multicrop=False, checkpoint=args.checkpoint)
+  File "/home/arch/deepfense-local/run_experiment.py", line 167, in evaluate
+    _check(run, split, output, results, checkpoint)
+  File "/home/arch/deepfense-local/run_experiment.py", line 117, in _check
+    raise ValueError("Prediction rows do not match metadata.")
+ValueError: Prediction rows do not match metadata.

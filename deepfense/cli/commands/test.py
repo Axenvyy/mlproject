@@ -61,6 +61,7 @@ def run_evaluation(model, test_loader, evaluator, device, logger, output_dir):
     """
     model.eval()
     all_labels, all_scores, all_names, all_losses = [], [], [], []
+    all_logits = []
     all_keys = [] 
 
     logger.info("Starting evaluation on the test set...")
@@ -75,6 +76,11 @@ def run_evaluation(model, test_loader, evaluator, device, logger, output_dir):
 
             outputs = model(x, mask=mask) if mask is not None else model(x)
             scores = outputs["scores"]
+            logits = outputs.get("logits")
+            if getattr(model, "main_loss_type", None) == "CrossEntropy":
+                if logits is None:
+                    raise ValueError("CrossEntropy evaluation requires class logits.")
+                all_logits.append(logits.detach().cpu().numpy())
 
             # Compute loss for this batch
             batch_loss = model.compute_loss(outputs, labels)
@@ -93,6 +99,7 @@ def run_evaluation(model, test_loader, evaluator, device, logger, output_dir):
     # Concatenate all results
     labels = np.concatenate(all_labels, axis=0)
     scores = np.concatenate(all_scores, axis=0)
+    logits = np.concatenate(all_logits, axis=0) if all_logits else None
     names = np.array(all_names)
     keys = np.array(all_keys)
 
@@ -126,7 +133,9 @@ def run_evaluation(model, test_loader, evaluator, device, logger, output_dir):
             ds_keys = [f"{ds}_sample_{i:06d}" for i in range(len(ds_labels))]
 
         scores_c0, scores_c1 = None, None
-        if ds_scores.ndim == 1:
+        if logits is not None and logits.ndim == 2 and logits.shape[1] == 2:
+            scores_c0, scores_c1 = logits[mask_ds, 0], logits[mask_ds, 1]
+        elif ds_scores.ndim == 1:
             scores_c1 = ds_scores
             scores_c0 = 1.0 - ds_scores
         elif ds_scores.ndim == 2 and ds_scores.shape[1] == 2:

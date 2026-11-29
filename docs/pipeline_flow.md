@@ -141,6 +141,12 @@ data:
 
 ### 4.1 Frontend (Feature Extraction)
 
+The optional `mfcc` frontend extracts frame-wise cepstral features without a
+pretrained model. For 64 coefficients, it produces `[Batch, Frames, 64]`;
+the backend's `input_dim` must be 64. See the
+[frontend guide](components/frontends.md#mfcc-mfcc) for settings and a local
+ODSS example.
+
 **Input**: Raw audio `[Batch, Time]`
 - Example: `[32, 160000]` = 32 samples, 10 seconds each at 16kHz
 

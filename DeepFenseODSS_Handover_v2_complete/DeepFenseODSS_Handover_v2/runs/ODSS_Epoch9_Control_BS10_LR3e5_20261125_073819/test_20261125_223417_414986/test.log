@@ -1,0 +1,13 @@
+[2026-11-25 22:34:19] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/test_20261125_223417_414986/test.log
+[2026-11-25 22:34:19] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/config_local.yaml
+[2026-11-25 22:34:19] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/best_model.pth
+[2026-11-25 22:34:20] [INFO] [__main__] Using device: cuda
+[2026-11-25 22:34:23] [INFO] [__main__] Successfully loaded model state.
+[2026-11-25 22:34:23] [INFO] [__main__] Test dataloader built successfully.
+[2026-11-25 22:34:23] [INFO] [__main__] Starting evaluation on the test set...
+[2026-11-25 22:35:07] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/test_20261125_223417_414986/results/predictions
+[2026-11-25 22:35:07] [INFO] [__main__] --- Test Results ---
+[2026-11-25 22:35:07] [INFO] [__main__] 📈 Overall Metrics: loss: 0.5542, ACC: 0.7483, F1_SCORE: 0.7355, EER: 0.2575, minDCF: 0.9327
+[2026-11-25 22:35:07] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.7483, F1_SCORE: 0.7355, EER: 0.2575, minDCF: 0.9327
+[2026-11-25 22:35:07] [INFO] [__main__] ------------------------
+[2026-11-25 22:35:07] [INFO] [__main__] Test results successfully saved to: /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/test_20261125_223417_414986/results.json

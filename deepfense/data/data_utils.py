@@ -1,9 +1,59 @@
 import torch
 import logging
-from torch.utils.data import DataLoader, DistributedSampler
+from functools import partial
+from itertools import islice
+from torch.utils.data import (
+    DataLoader,
+    DistributedSampler,
+    Sampler,
+    SequentialSampler,
+)
 from deepfense.utils.registry import build_dataset
 
 logger = logging.getLogger(__name__)
+
+
+class EpochRandomSampler(Sampler):
+    def __init__(self, data_source, seed):
+        self.data_source = data_source
+        self.seed = seed
+        self.epoch = 0
+
+    def __iter__(self):
+        generator = torch.Generator()
+        generator.manual_seed(self.seed + self.epoch)
+        return iter(torch.randperm(len(self.data_source), generator=generator).tolist())
+
+    def __len__(self):
+        return len(self.data_source)
+
+    def set_epoch(self, epoch):
+        self.epoch = epoch
+
+
+class ResumableSampler(Sampler):
+    def __init__(self, sampler):
+        self.sampler = sampler
+        self.start_index = 0
+
+    def __iter__(self):
+        return islice(iter(self.sampler), self.start_index, None)
+
+    def __len__(self):
+        return max(0, len(self.sampler) - self.start_index)
+
+    def set_epoch(self, epoch):
+        if hasattr(self.sampler, "set_epoch"):
+            self.sampler.set_epoch(epoch)
+        self.start_index = 0
+
+    def set_start_index(self, start_index):
+        if not 0 <= start_index <= len(self.sampler):
+            raise ValueError(
+                f"Sampler start index {start_index} is outside "
+                f"[0, {len(self.sampler)}]."
+            )
+        self.start_index = start_index
 
 
 def collate_fn(batch, max_pad=None):
@@ -90,6 +140,8 @@ def build_dataloader(config):
     batch_size = config.get("batch_size", 8)
     shuffle = config.get("shuffle", False)
     num_workers = config.get("num_workers", 0)
+    resumable = config.get("resume_enabled", False)
+    seed = config.get("seed", 0)
 
     sampler = None
     if config.get("distributed", False):
@@ -98,7 +150,18 @@ def build_dataloader(config):
             num_replicas=config.get("world_size", 1),
             rank=config.get("rank", 0),
             shuffle=shuffle,
+            seed=seed if resumable else 0,
         )
+        if resumable:
+            sampler = ResumableSampler(sampler)
+        shuffle = False
+    elif resumable:
+        sampler = (
+            EpochRandomSampler(ds, seed)
+            if shuffle
+            else SequentialSampler(ds)
+        )
+        sampler = ResumableSampler(sampler)
         shuffle = False
 
     return DataLoader(
@@ -106,6 +169,6 @@ def build_dataloader(config):
         batch_size=batch_size,
         shuffle=shuffle,
         sampler=sampler,
-        collate_fn=lambda b: collate_fn(b, max_pad=config.get("max_len", None)),
+        collate_fn=partial(collate_fn, max_pad=config.get("max_len", None)),
         num_workers=num_workers,
     )

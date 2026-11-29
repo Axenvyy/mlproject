@@ -1,6 +1,7 @@
 import os
 import json
 import logging
+import math
 from typing import Dict, Optional
 import collections
 
@@ -102,6 +103,18 @@ class StandardTrainer(BaseTrainer):
         self.use_steps_for_viz = (self.config.get("eval_every_steps") is not None)
         self.viz_unit = "Step" if self.use_steps_for_viz else "Epoch"
         self.accum_steps = config.get("gradient_accumulation_steps", 1)
+        if self.accum_steps < 1:
+            raise ValueError("gradient_accumulation_steps must be at least 1.")
+
+        self.checkpoint_every_steps = config.get("checkpoint_every_steps", 0) or 0
+        if (
+            isinstance(self.checkpoint_every_steps, bool)
+            or not isinstance(self.checkpoint_every_steps, int)
+            or self.checkpoint_every_steps < 0
+        ):
+            raise ValueError("checkpoint_every_steps must be a non-negative integer.")
+        self.resume_batch_idx = 0
+        self.latest_checkpoint_step = None
 
         # Early Stopping
         self.early_stopping_patience = config.get("early_stopping_patience", None)
@@ -127,10 +140,20 @@ class StandardTrainer(BaseTrainer):
         for epoch in range(self.start_epoch, self.config.epochs):
             current_epoch = epoch + 1
 
-            if self.ddp and hasattr(self.train_loader, "sampler"):
-                sampler = self.train_loader.sampler
-                if hasattr(sampler, "set_epoch"):
-                    sampler.set_epoch(epoch)
+            sampler = getattr(self.train_loader, "sampler", None)
+            if sampler is not None and hasattr(sampler, "set_epoch"):
+                sampler.set_epoch(epoch)
+
+            total_batches = len(self.train_loader)
+            start_batch_idx = self.resume_batch_idx if epoch == self.start_epoch else 0
+            self.resume_batch_idx = 0
+            sampler_can_resume = sampler is not None and hasattr(
+                sampler, "set_start_index"
+            )
+            if sampler_can_resume:
+                sampler.set_start_index(
+                    start_batch_idx * (self.train_loader.batch_size or 1)
+                )
 
             loop = tqdm(
                 self.train_loader, desc=f"Epoch {current_epoch}/{self.config.epochs}",
@@ -143,8 +166,19 @@ class StandardTrainer(BaseTrainer):
             # Initialize gradients
             self.optimizer.zero_grad()
 
-            for batch_idx, batch in enumerate(loop):
-                loss = self._train_step(batch, batch_idx, epoch)
+            for loader_batch_idx, batch in enumerate(loop):
+                if not sampler_can_resume and loader_batch_idx < start_batch_idx:
+                    continue
+
+                batch_idx = (
+                    loader_batch_idx
+                    if sampler_can_resume
+                    else loader_batch_idx - start_batch_idx
+                )
+                global_batch_idx = start_batch_idx + batch_idx
+                previous_step = self.global_step
+                loss = self._train_step(batch, global_batch_idx, epoch)
+                optimizer_updated = self.global_step != previous_step
 
                 epoch_loss_sum += loss
                 epoch_train_losses.append(loss)
@@ -152,14 +186,14 @@ class StandardTrainer(BaseTrainer):
                 if (
                         self.is_main
                         and self.config.get("batch_log_interval") is not None
-                        and batch_idx != 0
-                        and batch_idx % self.config.batch_log_interval == 0
+                        and global_batch_idx != 0
+                        and global_batch_idx % self.config.batch_log_interval == 0
                 ):
                     lr = self._current_lr()
                     running_avg_loss = epoch_loss_sum / (batch_idx + 1)
 
                     self.logger.info(
-                        f"[Epoch {current_epoch}] [Step {batch_idx}] Running Avg Loss={running_avg_loss:.4f} LR={lr:.6f}"
+                        f"[Epoch {current_epoch}] [Batch {global_batch_idx}] Running Avg Loss={running_avg_loss:.4f} LR={lr:.6f}"
                     )
                     if self.wandb:
                         self.wandb.log(
@@ -175,19 +209,64 @@ class StandardTrainer(BaseTrainer):
 
                 if (
                         self.is_main
+                        and optimizer_updated
                         and self.config.get("eval_every_steps")
                         and self.global_step % self.config.eval_every_steps == 0
-                        and (batch_idx + 1) % self.accum_steps == 0
                 ):
                     metrics = self.evaluate(
                         current_epoch, self.global_step, eval_reason="step"
                     )
-                    self._maybe_checkpoint(metrics, current_epoch, self.global_step)
+                    batch_to_resume = (
+                        global_batch_idx
+                        if global_batch_idx + 1 < total_batches
+                        else None
+                    )
+                    self._maybe_checkpoint(
+                        metrics,
+                        current_epoch,
+                        self.global_step,
+                        batch_idx=batch_to_resume,
+                    )
+
+                if (
+                    self.is_main
+                    and optimizer_updated
+                    and self.checkpoint_every_steps
+                    and self.global_step % self.checkpoint_every_steps == 0
+                    and global_batch_idx + 1 < total_batches
+                ):
+                    self.save_checkpoint(
+                        current_epoch,
+                        self.global_step,
+                        batch_idx=global_batch_idx,
+                        latest=True,
+                    )
 
                 if self.config.get("max_steps") and self.global_step >= self.config.max_steps:
                     if self.is_main:
+                        if (
+                            self.checkpoint_every_steps
+                            and self.latest_checkpoint_step != self.global_step
+                        ):
+                            batch_to_resume = (
+                                global_batch_idx
+                                if global_batch_idx + 1 < total_batches
+                                else None
+                            )
+                            self.save_checkpoint(
+                                current_epoch,
+                                self.global_step,
+                                batch_idx=batch_to_resume,
+                                latest=True,
+                            )
                         self.logger.info("Reached max steps; exiting.")
                     return
+
+            if start_batch_idx >= total_batches:
+                raise ValueError(
+                    f"Checkpoint batch position {start_batch_idx} is outside "
+                    f"the training epoch of {total_batches} batches."
+                )
 
             avg_epoch_loss = np.mean(epoch_train_losses)
             if self.is_main:
@@ -209,7 +288,9 @@ class StandardTrainer(BaseTrainer):
                 metrics = self.evaluate(
                     current_epoch, self.global_step, eval_reason="epoch"
                 )
-                self._maybe_checkpoint(metrics, current_epoch, self.global_step)
+                self._maybe_checkpoint(
+                    metrics, current_epoch, self.global_step, batch_idx=None
+                )
 
                 if self.early_stopping_patience is not None:
                     stop_training = self._check_early_stopping(metrics)
@@ -221,6 +302,13 @@ class StandardTrainer(BaseTrainer):
                 stop_training = stop_tensor.item() == 1
 
             if stop_training:
+                if self.checkpoint_every_steps:
+                    self.save_checkpoint(
+                        current_epoch,
+                        self.global_step,
+                        batch_idx=None,
+                        latest=True,
+                    )
                 if self.is_main:
                     self.logger.info(
                         f"Early stopping triggered after {self.early_stopping_patience} epochs of no improvement.")
@@ -230,6 +318,14 @@ class StandardTrainer(BaseTrainer):
                     self.scheduler, torch.optim.lr_scheduler.OneCycleLR
             ):
                 self.scheduler.step()
+
+            if self.checkpoint_every_steps:
+                self.save_checkpoint(
+                    current_epoch,
+                    self.global_step,
+                    batch_idx=None,
+                    latest=True,
+                )
 
     def _train_step(self, batch, batch_idx, epoch):
         x = batch["x"].to(self.device)
@@ -298,6 +394,8 @@ class StandardTrainer(BaseTrainer):
                 x = batch["x"].to(self.device)
                 labels = batch["label"].to(self.device)
                 mask = batch.get("mask", None)
+                if mask is not None:
+                    mask = mask.to(self.device)
                 names = batch["dataset_name"]
 
                 outputs = (
@@ -456,7 +554,9 @@ class StandardTrainer(BaseTrainer):
             results = {}
         return results
 
-    def _maybe_checkpoint(self, metrics: Dict, epoch: int, step: int):
+    def _maybe_checkpoint(
+        self, metrics: Dict, epoch: int, step: int, batch_idx=None
+    ):
         metric = metrics
         monitor_metric = self.config.get("monitor_metric", "loss")
         monitor_mode = self.config.get("monitor_mode", "min")
@@ -478,7 +578,12 @@ class StandardTrainer(BaseTrainer):
         )
         if better:
             self.best_metric = current_metric
-            self.save_checkpoint(epoch, step, is_best=True)
+            self.save_checkpoint(
+                epoch,
+                step,
+                is_best=True,
+                batch_idx=batch_idx,
+            )
 
     def _check_early_stopping(self, metrics: Dict):
         """
@@ -525,21 +630,40 @@ class StandardTrainer(BaseTrainer):
         opt = self.optimizer
         return opt.param_groups[0]["lr"]
 
-    def save_checkpoint(self, epoch, step, is_best=False):
+    def save_checkpoint(
+        self, epoch, step, is_best=False, batch_idx=None, latest=False
+    ):
         if not self.is_main:
             return None
 
         state = {
             "model_state": self._unwrapped_model().state_dict(),
             "optimizer_state": self.optimizer.state_dict(),
+            "scheduler_state": (
+                self.scheduler.state_dict() if self.scheduler is not None else None
+            ),
             "epoch": epoch,
             "step": step,
+            "batch_idx": batch_idx,
             "best_metric": self.best_metric,
+            "score_version": self._score_version(),
         }
-        prefix = f"ckpt_epoch{epoch:03d}_step{step:06d}"
-        fname = os.path.join(self.ckpts_dir, f"{prefix}.pth")
-        torch.save(state, fname)
-        self.logger.info(f"Saved checkpoint: {fname}")
+
+        if latest:
+            fname = os.path.join(self.ckpts_dir, "latest.pth")
+            temporary_path = f"{fname}.tmp"
+            torch.save(state, temporary_path)
+            os.replace(temporary_path, fname)
+            self.latest_checkpoint_step = step
+            self.logger.info(
+                f"Saved rolling checkpoint: {fname} "
+                f"(epoch {epoch}, step {step}, batch {batch_idx})"
+            )
+        else:
+            prefix = f"ckpt_epoch{epoch:03d}_step{step:06d}"
+            fname = os.path.join(self.ckpts_dir, f"{prefix}.pth")
+            torch.save(state, fname)
+            self.logger.info(f"Saved checkpoint: {fname}")
 
         if is_best:
             best_path = os.path.join(self.config.output_dir, "best_model.pth")
@@ -548,16 +672,73 @@ class StandardTrainer(BaseTrainer):
 
         return fname
 
-    def load_checkpoint(self, path, load_optimizer=True):
+    def _score_version(self):
+        model = self._unwrapped_model()
+        if getattr(model, "main_loss_type", None) == "CrossEntropy":
+            loss = model.losses[model.main_loss_idx]
+            if loss.num_classes == 2:
+                return "cross_entropy_logit_difference_v1"
+        return None
+
+    def load_checkpoint(self, path, load_optimizer=True, learning_rate=None):
+        if learning_rate is not None:
+            if not math.isfinite(learning_rate) or learning_rate <= 0:
+                raise ValueError("Resume learning rate must be finite and positive.")
+            if self.scheduler is not None:
+                raise ValueError(
+                    "Overriding the resume learning rate is not supported with a scheduler."
+                )
         state = torch.load(path, map_location=self.device)
         self._unwrapped_model().load_state_dict(state["model_state"])
         if load_optimizer:
             opt_state = state.get("optimizer_state", None)
             if opt_state:
                 self.optimizer.load_state_dict(opt_state)
-        self.start_epoch = state.get("epoch", 0)
+        scheduler_state = state.get("scheduler_state")
+        if self.scheduler is not None and scheduler_state:
+            self.scheduler.load_state_dict(scheduler_state)
+        if learning_rate is not None:
+            for group in self.optimizer.param_groups:
+                group["lr"] = learning_rate
+            self.logger.info(f"Overrode resumed optimizer learning rate: {learning_rate}")
+
+        saved_epoch = state.get("epoch", 0)
+        saved_batch_idx = state.get("batch_idx")
+        if saved_batch_idx is None:
+            self.start_epoch = saved_epoch
+            self.resume_batch_idx = 0
+        else:
+            if saved_epoch < 1 or saved_batch_idx < 0:
+                raise ValueError(
+                    "Checkpoint contains an invalid epoch or batch position."
+                )
+            self.start_epoch = saved_epoch - 1
+            self.resume_batch_idx = saved_batch_idx + 1
         self.global_step = state.get("step", 0)
-        self.best_metric = state.get("best_metric", self.best_metric)
+        score_version = self._score_version()
+        if (
+            score_version is not None
+            and state.get("score_version") != score_version
+            and self.config.get("monitor_metric", "loss") != "loss"
+        ):
+            self.best_metric = (
+                -math.inf if self.config.get("monitor_mode", "min") == "max"
+                else math.inf
+            )
+            self.logger.warning(
+                "Checkpoint best metric used legacy CrossEntropy scores; "
+                "resetting it because corrected scores are not comparable."
+            )
+        else:
+            self.best_metric = state.get("best_metric", self.best_metric)
+        self.latest_checkpoint_step = self.global_step
+        if self.checkpoint_every_steps and self.is_main:
+            self.save_checkpoint(
+                saved_epoch,
+                self.global_step,
+                batch_idx=saved_batch_idx,
+                latest=True,
+            )
         if self.is_main:
             self.logger.info(f"Loaded checkpoint from {path}")
 

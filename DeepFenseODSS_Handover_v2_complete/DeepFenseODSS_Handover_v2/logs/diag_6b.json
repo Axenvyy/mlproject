@@ -1,0 +1,142 @@
+{
+  "clean": {
+    "perturb": "clean",
+    "ACC": 0.9919750334373607,
+    "minDCF": 0.042741080890144834,
+    "eer": 0.008468392132422523,
+    "frr_at_5far": 0.0,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 8.16470718383789,
+    "score_mean_spoof": -8.687335014343262
+  },
+  "lp8k": {
+    "perturb": "lp8k",
+    "ACC": 0.7882300490414623,
+    "minDCF": 0.6829764551080453,
+    "eer": 0.14802024628065835,
+    "frr_at_5far": 0.3148036253776435,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 6.728271484375,
+    "score_mean_spoof": -3.003591537475586
+  },
+  "lp4k": {
+    "perturb": "lp4k",
+    "ACC": 0.7623718234507356,
+    "minDCF": 0.8802556076925622,
+    "eer": 0.2307381269735908,
+    "frr_at_5far": 0.5776435045317221,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": -0.5321436524391174,
+    "score_mean_spoof": -6.735780239105225
+  },
+  "noise10": {
+    "perturb": "noise10",
+    "ACC": 0.3689255461435577,
+    "minDCF": 0.9964676792652772,
+    "eer": 0.44960562866238163,
+    "frr_at_5far": 0.8972809667673716,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 15.439199447631836,
+    "score_mean_spoof": 14.926624298095703
+  },
+  "noise0": {
+    "perturb": "noise0",
+    "ACC": 0.3689255461435577,
+    "minDCF": 0.9992935358530555,
+    "eer": 0.498449940825624,
+    "frr_at_5far": 0.9401812688821752,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 14.522772789001465,
+    "score_mean_spoof": 14.452659606933594
+  },
+  "gain_m20": {
+    "perturb": "gain_m20",
+    "ACC": 0.8956754346856888,
+    "minDCF": 0.5547532124376109,
+    "eer": 0.1003100118348752,
+    "frr_at_5far": 0.18489425981873112,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 4.267978668212891,
+    "score_mean_spoof": -4.299540042877197
+  },
+  "occ:band0_16": {
+    "occlusion": "band0_16",
+    "ACC": 0.9023629068212216,
+    "minDCF": 0.4410144056790326,
+    "eer": 0.07621552919180286,
+    "frr_at_5far": 0.11419939577039274,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 7.132265090942383,
+    "score_mean_spoof": -4.069276332855225
+  },
+  "occ:band16_32": {
+    "occlusion": "band16_32",
+    "ACC": 0.9244315648684797,
+    "minDCF": 0.32638835678787187,
+    "eer": 0.05617862657820569,
+    "frr_at_5far": 0.06283987915407856,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 7.7622880935668945,
+    "score_mean_spoof": -5.562925815582275
+  },
+  "occ:band32_48": {
+    "occlusion": "band32_48",
+    "ACC": 0.6839054837271511,
+    "minDCF": 0.6151565373012002,
+    "eer": 0.12929403742125645,
+    "frr_at_5far": 0.25740181268882173,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 10.103804588317871,
+    "score_mean_spoof": -0.6511417627334595
+  },
+  "occ:band48_64": {
+    "occlusion": "band48_64",
+    "ACC": 0.7955862683905484,
+    "minDCF": 0.5542256053768111,
+    "eer": 0.10746771021310243,
+    "frr_at_5far": 0.18731117824773413,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": -0.5133284330368042,
+    "score_mean_spoof": -9.354254722595215
+  },
+  "occ:ch_phase": {
+    "occlusion": "ch_phase",
+    "ACC": 0.9736959429335711,
+    "minDCF": 0.10702995856192932,
+    "eer": 0.018070861982304252,
+    "frr_at_5far": 0.006646525679758308,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": 5.752213478088379,
+    "score_mean_spoof": -9.977777481079102
+  },
+  "occ:ch_delta": {
+    "occlusion": "ch_delta",
+    "ACC": 0.6315202853321444,
+    "minDCF": 0.8313339259663993,
+    "eer": 0.15404386694142644,
+    "frr_at_5far": 0.3148036253776435,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": -13.346622467041016,
+    "score_mean_spoof": -20.94439697265625
+  },
+  "occ:ch_logmel": {
+    "occlusion": "ch_logmel",
+    "ACC": 0.6310744538564422,
+    "minDCF": 0.8786663835118526,
+    "eer": 0.21559076730330257,
+    "frr_at_5far": 0.5510574018126888,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": -14.549169540405273,
+    "score_mean_spoof": -19.25309944152832
+  },
+  "occ:all_bands": {
+    "occlusion": "all_bands",
+    "ACC": 0.6310744538564422,
+    "minDCF": 1.0,
+    "eer": 0.5026841368918353,
+    "frr_at_5far": 0.938368580060423,
+    "spoof_accepted_at_5far": 0.04980572235959025,
+    "score_mean_bona": -15.996298789978027,
+    "score_mean_spoof": -15.9854154586792
+  }
+}

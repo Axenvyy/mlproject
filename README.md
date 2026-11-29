@@ -39,6 +39,41 @@ Raw Audio --> Frontend (Wav2Vec2, WavLM, HuBERT, ...) --> Backend (AASIST, MLP, 
 
 ---
 
+## Completed ODSS study
+
+The ODSS study compared frozen speech frontends and classification backends,
+then investigated generalization to held-out synthesis systems. Its best
+reported SSL combination, Wav2Vec2-base + AASIST, achieved **7.38% test EER**
+on the ODSS split. A phase-MFCC + SE-ResNet model achieved **0.85%** on the
+in-distribution test, but its EER rose to **9.86%** and **17.95%** when
+FastPitch and VITS respectively were held out. These are dataset-specific
+research results, not estimates of real-world performance.
+
+The comparisons used one seed, and the SSL backend configurations also
+used different learning rates. The reported 5%-FAR operating points use a
+threshold selected on the same split being evaluated; they are in-sample
+diagnostics, not independently validated deployment thresholds. See the
+[study overview](docs/odss_study.md) for context and limitations.
+
+### Study materials
+
+- [ODSS report (PDF)](DeepFense_ODSS_Report.pdf) and
+  [readable report source](DeepFenseODSS_Handover_v2_complete/DeepFenseODSS_Handover_v2/docs/DeepFense_ODSS_Report.md)
+- [Handover](DeepFenseODSS_Handover_v2_complete/DeepFenseODSS_Handover_v2/docs/HANDOVER.md),
+  [results summary](DeepFenseODSS_Handover_v2_complete/DeepFenseODSS_Handover_v2/docs/RESULTS_SUMMARY.md),
+  and [cross-vocoder study](DeepFenseODSS_Handover_v2_complete/DeepFenseODSS_Handover_v2/docs/PROGRESS_loso_generalization.md)
+- [Dataset setup and commands](docs/dataset_setup_and_running.md) for the main
+  checkout
+
+The handover contains a separate framework snapshot used for the later study;
+it is not interchangeable with the main checkout. Its configs require local
+path changes, and its run artifacts do not include the ODSS audio or model
+checkpoints. The existing Git ignore rules exclude `scripts/` directories and
+`*.log` files, including those in the handover; account for this explicitly
+if adding the bundle to Git.
+
+---
+
 ## Install
 
 ```bash
@@ -279,6 +314,11 @@ deepfense/
 └── utils/           # Registry, visualization
 ```
 
+The repository root also contains the framework entry points, `docs/`, tests
+and experiment materials. The final study's report is at the root; its
+preserved snapshot, configs and results are in
+`DeepFenseODSS_Handover_v2_complete/DeepFenseODSS_Handover_v2/`.
+
 ---
 
 ## Documentation
@@ -292,6 +332,9 @@ deepfense/
 | [Configuration Reference](docs/05_configuration.md) | All YAML parameters |
 | [Library Usage](docs/06_library_usage.md) | Use DeepFense as a Python library |
 | [HuggingFace Hub](docs/07_huggingface_hub.md) | Download datasets & pretrained models |
+| [ODSS Study](docs/odss_study.md) | Results, provenance, and limitations of the completed study |
+| [Dataset Setup and Running](docs/dataset_setup_and_running.md) | Prepare audio and Parquet metadata, then train, test, and infer |
+| [Project Journal](docs/journal.md) | Historical decisions, experiments, and commands |
 | [CLI Reference](docs/cli_reference.md) | CLI commands |
 | [Components](docs/components/) | Frontend, backend, loss, augmentation reference |
 | [User Guides](docs/user_guide/) | Adding custom components, training workflows |

@@ -454,6 +454,9 @@ def main():
     ap.add_argument("--max-len", type=int, default=None,
                     help="Pad/truncate length in samples. Default: the config's "
                     "eval crop. Use 0 to run on the full clip.")
+    ap.add_argument("--multi-crop", action="store_true",
+                    help="Experimental: average first, middle and last crop logits "
+                    "using the validation preprocessing configuration.")
     ap.add_argument("--wavlm-max-distance", type=int, default=800,
                     help="WavLM relative-position max_distance when rebuilding "
                     "from weights (default 800).")
@@ -494,6 +497,21 @@ def main():
     loss_meta = get_loss_meta(config)
     sr = int(config.get("data", {}).get("sampling_rate", 16000))
     max_len = resolve_max_len(config, args.max_len)
+    if args.multi_crop:
+        from deepfense.data.multicrop import multicrop_window
+        val_cfg = config.get("data", {}).get("val")
+        if not isinstance(val_cfg, dict):
+            ap.error("--multi-crop requires a validation data configuration")
+        try:
+            val_max_len = multicrop_window(val_cfg)
+        except ValueError as exc:
+            ap.error(str(exc))
+        if args.max_len is not None and args.max_len != val_max_len:
+            ap.error("--multi-crop requires the validation crop length")
+        if config.get("data", {}).get("label_map", {}).get("bonafide", 1) != 1:
+            ap.error("--multi-crop requires bonafide label 1")
+        max_len = val_max_len
+        sr = int(val_cfg.get("target_sr", 16000))
 
     with tempfile.TemporaryDirectory() as tmpdir:
         model, note = build_model(
@@ -501,17 +519,31 @@ def main():
             ssl_ckpt=args.ssl_ckpt, wavlm_max_distance=args.wavlm_max_distance,
             tmpdir=tmpdir,
         )
+        if args.multi_crop:
+            from deepfense.data.multicrop import (
+                aggregate_crop_logits, split_crops, validate_multicrop_model,
+            )
+            validate_multicrop_model(model)
 
         outputs = []
         for path in audio_paths:
             try:
                 x = load_audio(path, target_sr=sr, mono=True)
-                if max_len:
-                    x = pad_or_truncate(x, max_len)
-                xt = torch.from_numpy(x).unsqueeze(0).to(device)        # [1, T]
+                if args.multi_crop:
+                    first, extra_crops = split_crops(torch.from_numpy(x), max_len)
+                    xt = first.unsqueeze(0).to(device)
+                else:
+                    if max_len:
+                        x = pad_or_truncate(x, max_len)
+                    xt = torch.from_numpy(x).unsqueeze(0).to(device)
                 mask = torch.ones_like(xt, dtype=torch.float32)
                 with torch.no_grad():
                     out = model(xt, mask=mask)
+                    if args.multi_crop:
+                        out = aggregate_crop_logits(model, out, {
+                            "extra_crops": extra_crops,
+                            "crop_owner": torch.zeros(len(extra_crops), dtype=torch.long),
+                        }, device)
                 logits = out.get("logits")
                 scores = out.get("scores")
                 logits = logits.detach().cpu().numpy() if logits is not None else None
@@ -520,6 +552,8 @@ def main():
                                  bonafide_label=loss_meta["bonafide_label"],
                                  threshold=args.threshold,
                                  oc_params=loss_meta["oc_params"])[0]
+                if args.multi_crop:
+                    verdict["crop_count"] = 1 + len(extra_crops)
             except Exception as e:  # keep going on a bad file
                 verdict = {"error": f"{type(e).__name__}: {e}"}
             verdict["file"] = path
@@ -535,8 +569,10 @@ def main():
     print(f"\nmodel: {args.model or config_path}   loss: {loss_meta['type']}   "
           f"device: {device}")
     if max_len:
-        print(f"crop:  {max_len} samples (~{max_len / sr:.1f}s); "
-              f"use --max-len 0 for full clip")
+        print(f"crop:  {max_len} samples (~{max_len / sr:.1f}s)" +
+              ("" if args.multi_crop else "; use --max-len 0 for full clip"))
+    if args.multi_crop:
+        print("mode:  experimental multi-crop (not independently validated)")
     print("-" * 72)
     for r in outputs:
         name = os.path.basename(r["file"])

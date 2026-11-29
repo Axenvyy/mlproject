@@ -1,0 +1,555 @@
+[2026-11-26 23:05:57] [INFO] [train] Experiment directory: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557
+[2026-11-26 23:05:57] [INFO] [train] Logging re-configured successfully. All logs saving to /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/train.log
+
+[2026-11-26 23:05:57] [INFO] [train] Final configuration saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/config.yaml
+[2026-11-26 23:06:03] [INFO] [trainer] Trainable parameters: 414,474
+[2026-11-26 23:06:20] [INFO] [trainer] [Epoch 1] [Batch 50] Running Avg Loss=1.2762 LR=0.000100
+[2026-11-26 23:06:36] [INFO] [trainer] [Epoch 1] [Batch 100] Running Avg Loss=1.1285 LR=0.000100
+[2026-11-26 23:06:53] [INFO] [trainer] [Epoch 1] [Batch 150] Running Avg Loss=1.0933 LR=0.000100
+[2026-11-26 23:07:09] [INFO] [trainer] [Epoch 1] [Batch 200] Running Avg Loss=1.0443 LR=0.000100
+[2026-11-26 23:07:25] [INFO] [trainer] [Epoch 1] [Batch 250] Running Avg Loss=1.0119 LR=0.000100
+[2026-11-26 23:07:41] [INFO] [trainer] [Epoch 1] [Batch 300] Running Avg Loss=0.9717 LR=0.000100
+[2026-11-26 23:07:58] [INFO] [trainer] [Epoch 1] [Batch 350] Running Avg Loss=0.9515 LR=0.000100
+[2026-11-26 23:08:14] [INFO] [trainer] [Epoch 1] [Batch 400] Running Avg Loss=0.9294 LR=0.000100
+[2026-11-26 23:08:30] [INFO] [trainer] [Epoch 1] [Batch 450] Running Avg Loss=0.9086 LR=0.000100
+[2026-11-26 23:08:47] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 1, step 500, batch 499)
+[2026-11-26 23:08:47] [INFO] [trainer] [Epoch 1] [Batch 500] Running Avg Loss=0.8910 LR=0.000100
+[2026-11-26 23:09:03] [INFO] [trainer] [Epoch 1] [Batch 550] Running Avg Loss=0.8786 LR=0.000100
+[2026-11-26 23:09:20] [INFO] [trainer] [Epoch 1] [Batch 600] Running Avg Loss=0.8658 LR=0.000100
+[2026-11-26 23:09:36] [INFO] [trainer] [Epoch 1] [Batch 650] Running Avg Loss=0.8508 LR=0.000100
+[2026-11-26 23:09:52] [INFO] [trainer] [Epoch 1] [Batch 700] Running Avg Loss=0.8372 LR=0.000100
+[2026-11-26 23:10:09] [INFO] [trainer] [Epoch 1] [Batch 750] Running Avg Loss=0.8236 LR=0.000100
+[2026-11-26 23:10:25] [INFO] [trainer] [Epoch 1] [Batch 800] Running Avg Loss=0.8104 LR=0.000100
+[2026-11-26 23:10:41] [INFO] [trainer] [Epoch 1] [Batch 850] Running Avg Loss=0.8028 LR=0.000100
+[2026-11-26 23:10:58] [INFO] [trainer] [Epoch 1] [Batch 900] Running Avg Loss=0.7930 LR=0.000100
+[2026-11-26 23:11:14] [INFO] [trainer] [Epoch 1] [Batch 950] Running Avg Loss=0.7841 LR=0.000100
+[2026-11-26 23:11:31] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 1, step 1000, batch 999)
+[2026-11-26 23:11:31] [INFO] [trainer] [Epoch 1] [Batch 1000] Running Avg Loss=0.7738 LR=0.000100
+[2026-11-26 23:11:47] [INFO] [trainer] [Epoch 1] [Batch 1050] Running Avg Loss=0.7641 LR=0.000100
+[2026-11-26 23:12:04] [INFO] [trainer] [Epoch 1] [Batch 1100] Running Avg Loss=0.7549 LR=0.000100
+[2026-11-26 23:12:20] [INFO] [trainer] [Epoch 1] [Batch 1150] Running Avg Loss=0.7479 LR=0.000100
+[2026-11-26 23:12:36] [INFO] [trainer] [Epoch 1] [Batch 1200] Running Avg Loss=0.7414 LR=0.000100
+[2026-11-26 23:12:53] [INFO] [trainer] [Epoch 1] [Batch 1250] Running Avg Loss=0.7352 LR=0.000100
+[2026-11-26 23:13:09] [INFO] [trainer] [Epoch 1] [Batch 1300] Running Avg Loss=0.7297 LR=0.000100
+[2026-11-26 23:13:25] [INFO] [trainer] [Epoch 1] [Batch 1350] Running Avg Loss=0.7233 LR=0.000100
+[2026-11-26 23:13:42] [INFO] [trainer] [Epoch 1] [Batch 1400] Running Avg Loss=0.7167 LR=0.000100
+[2026-11-26 23:13:58] [INFO] [trainer] [Epoch 1] [Batch 1450] Running Avg Loss=0.7099 LR=0.000100
+[2026-11-26 23:14:15] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 1, step 1500, batch 1499)
+[2026-11-26 23:14:15] [INFO] [trainer] [Epoch 1] [Batch 1500] Running Avg Loss=0.7031 LR=0.000100
+[2026-11-26 23:14:31] [INFO] [trainer] [Epoch 1] [Batch 1550] Running Avg Loss=0.6953 LR=0.000100
+[2026-11-26 23:14:48] [INFO] [trainer] [Epoch 1] [Batch 1600] Running Avg Loss=0.6885 LR=0.000100
+[2026-11-26 23:15:04] [INFO] [trainer] [Epoch 1] [Batch 1650] Running Avg Loss=0.6845 LR=0.000100
+[2026-11-26 23:15:21] [INFO] [trainer] [Epoch 1] [Batch 1700] Running Avg Loss=0.6800 LR=0.000100
+[2026-11-26 23:15:37] [INFO] [trainer] [Epoch 1] [Batch 1750] Running Avg Loss=0.6747 LR=0.000100
+[2026-11-26 23:15:53] [INFO] [trainer] [Epoch 1] [Batch 1800] Running Avg Loss=0.6711 LR=0.000100
+[2026-11-26 23:16:10] [INFO] [trainer] [Epoch 1] [Batch 1850] Running Avg Loss=0.6660 LR=0.000100
+[2026-11-26 23:16:26] [INFO] [trainer] [Epoch 1] [Batch 1900] Running Avg Loss=0.6624 LR=0.000100
+[2026-11-26 23:16:42] [INFO] [trainer] [Epoch 1] [Batch 1950] Running Avg Loss=0.6605 LR=0.000100
+[2026-11-26 23:16:59] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 1, step 2000, batch 1999)
+[2026-11-26 23:16:59] [INFO] [trainer] [Epoch 1] [Batch 2000] Running Avg Loss=0.6560 LR=0.000100
+[2026-11-26 23:17:16] [INFO] [trainer] [Epoch 1] [Batch 2050] Running Avg Loss=0.6509 LR=0.000100
+[2026-11-26 23:17:32] [INFO] [trainer] [Epoch 1] [Batch 2100] Running Avg Loss=0.6480 LR=0.000100
+[2026-11-26 23:17:33] [INFO] [trainer] --- Epoch 1 Summary ---
+[2026-11-26 23:17:33] [INFO] [trainer] Average Train Loss: 0.6478
+[2026-11-26 23:18:19] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 1) ---
+[2026-11-26 23:18:19] [INFO] [trainer] 📈 Average Metrics: loss: 0.5201, ACC: 0.7554, F1_SCORE: 0.7113, EER: 0.2779, minDCF: 0.8431
+[2026-11-26 23:18:19] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.7554, F1_SCORE: 0.7113, EER: 0.2779, minDCF: 0.8431
+[2026-11-26 23:18:19] [INFO] [trainer] --------------------------------------------------
+[2026-11-26 23:18:20] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/ckpt_epoch001_step002103.pth
+[2026-11-26 23:18:21] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-26 23:18:27] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 1, step 2103, batch None)
+[2026-11-26 23:18:45] [INFO] [trainer] [Epoch 2] [Batch 50] Running Avg Loss=0.4737 LR=0.000100
+[2026-11-26 23:19:01] [INFO] [trainer] [Epoch 2] [Batch 100] Running Avg Loss=0.5106 LR=0.000100
+[2026-11-26 23:19:17] [INFO] [trainer] [Epoch 2] [Batch 150] Running Avg Loss=0.4981 LR=0.000100
+[2026-11-26 23:19:34] [INFO] [trainer] [Epoch 2] [Batch 200] Running Avg Loss=0.4859 LR=0.000100
+[2026-11-26 23:19:50] [INFO] [trainer] [Epoch 2] [Batch 250] Running Avg Loss=0.4795 LR=0.000100
+[2026-11-26 23:20:06] [INFO] [trainer] [Epoch 2] [Batch 300] Running Avg Loss=0.4858 LR=0.000100
+[2026-11-26 23:20:22] [INFO] [trainer] [Epoch 2] [Batch 350] Running Avg Loss=0.4861 LR=0.000100
+[2026-11-26 23:20:38] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 2, step 2500, batch 396)
+[2026-11-26 23:20:39] [INFO] [trainer] [Epoch 2] [Batch 400] Running Avg Loss=0.4821 LR=0.000100
+[2026-11-26 23:20:56] [INFO] [trainer] [Epoch 2] [Batch 450] Running Avg Loss=0.4817 LR=0.000100
+[2026-11-26 23:21:12] [INFO] [trainer] [Epoch 2] [Batch 500] Running Avg Loss=0.4767 LR=0.000100
+[2026-11-26 23:21:28] [INFO] [trainer] [Epoch 2] [Batch 550] Running Avg Loss=0.4744 LR=0.000100
+[2026-11-26 23:21:45] [INFO] [trainer] [Epoch 2] [Batch 600] Running Avg Loss=0.4723 LR=0.000100
+[2026-11-26 23:22:01] [INFO] [trainer] [Epoch 2] [Batch 650] Running Avg Loss=0.4720 LR=0.000100
+[2026-11-26 23:22:18] [INFO] [trainer] [Epoch 2] [Batch 700] Running Avg Loss=0.4670 LR=0.000100
+[2026-11-26 23:22:34] [INFO] [trainer] [Epoch 2] [Batch 750] Running Avg Loss=0.4635 LR=0.000100
+[2026-11-26 23:22:50] [INFO] [trainer] [Epoch 2] [Batch 800] Running Avg Loss=0.4626 LR=0.000100
+[2026-11-26 23:23:07] [INFO] [trainer] [Epoch 2] [Batch 850] Running Avg Loss=0.4615 LR=0.000100
+[2026-11-26 23:23:22] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 2, step 3000, batch 896)
+[2026-11-26 23:23:24] [INFO] [trainer] [Epoch 2] [Batch 900] Running Avg Loss=0.4606 LR=0.000100
+[2026-11-26 23:23:40] [INFO] [trainer] [Epoch 2] [Batch 950] Running Avg Loss=0.4619 LR=0.000100
+[2026-11-26 23:23:56] [INFO] [trainer] [Epoch 2] [Batch 1000] Running Avg Loss=0.4620 LR=0.000100
+[2026-11-26 23:24:13] [INFO] [trainer] [Epoch 2] [Batch 1050] Running Avg Loss=0.4619 LR=0.000100
+[2026-11-26 23:24:29] [INFO] [trainer] [Epoch 2] [Batch 1100] Running Avg Loss=0.4587 LR=0.000100
+[2026-11-26 23:24:45] [INFO] [trainer] [Epoch 2] [Batch 1150] Running Avg Loss=0.4571 LR=0.000100
+[2026-11-26 23:25:02] [INFO] [trainer] [Epoch 2] [Batch 1200] Running Avg Loss=0.4549 LR=0.000100
+[2026-11-26 23:25:18] [INFO] [trainer] [Epoch 2] [Batch 1250] Running Avg Loss=0.4532 LR=0.000100
+[2026-11-26 23:25:34] [INFO] [trainer] [Epoch 2] [Batch 1300] Running Avg Loss=0.4520 LR=0.000100
+[2026-11-26 23:25:51] [INFO] [trainer] [Epoch 2] [Batch 1350] Running Avg Loss=0.4522 LR=0.000100
+[2026-11-26 23:26:06] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 2, step 3500, batch 1396)
+[2026-11-26 23:26:08] [INFO] [trainer] [Epoch 2] [Batch 1400] Running Avg Loss=0.4506 LR=0.000100
+[2026-11-26 23:26:24] [INFO] [trainer] [Epoch 2] [Batch 1450] Running Avg Loss=0.4489 LR=0.000100
+[2026-11-26 23:26:40] [INFO] [trainer] [Epoch 2] [Batch 1500] Running Avg Loss=0.4473 LR=0.000100
+[2026-11-26 23:26:57] [INFO] [trainer] [Epoch 2] [Batch 1550] Running Avg Loss=0.4460 LR=0.000100
+[2026-11-26 23:27:13] [INFO] [trainer] [Epoch 2] [Batch 1600] Running Avg Loss=0.4465 LR=0.000100
+[2026-11-26 23:27:29] [INFO] [trainer] [Epoch 2] [Batch 1650] Running Avg Loss=0.4448 LR=0.000100
+[2026-11-26 23:27:46] [INFO] [trainer] [Epoch 2] [Batch 1700] Running Avg Loss=0.4427 LR=0.000100
+[2026-11-26 23:28:02] [INFO] [trainer] [Epoch 2] [Batch 1750] Running Avg Loss=0.4426 LR=0.000100
+[2026-11-26 23:28:19] [INFO] [trainer] [Epoch 2] [Batch 1800] Running Avg Loss=0.4418 LR=0.000100
+[2026-11-26 23:28:35] [INFO] [trainer] [Epoch 2] [Batch 1850] Running Avg Loss=0.4403 LR=0.000100
+[2026-11-26 23:28:51] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 2, step 4000, batch 1896)
+[2026-11-26 23:28:52] [INFO] [trainer] [Epoch 2] [Batch 1900] Running Avg Loss=0.4394 LR=0.000100
+[2026-11-26 23:29:08] [INFO] [trainer] [Epoch 2] [Batch 1950] Running Avg Loss=0.4391 LR=0.000100
+[2026-11-26 23:29:25] [INFO] [trainer] [Epoch 2] [Batch 2000] Running Avg Loss=0.4374 LR=0.000100
+[2026-11-26 23:29:41] [INFO] [trainer] [Epoch 2] [Batch 2050] Running Avg Loss=0.4364 LR=0.000100
+[2026-11-26 23:29:57] [INFO] [trainer] [Epoch 2] [Batch 2100] Running Avg Loss=0.4349 LR=0.000100
+[2026-11-26 23:29:58] [INFO] [trainer] --- Epoch 2 Summary ---
+[2026-11-26 23:29:58] [INFO] [trainer] Average Train Loss: 0.4349
+[2026-11-26 23:30:44] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 2) ---
+[2026-11-26 23:30:44] [INFO] [trainer] 📈 Average Metrics: loss: 0.4765, ACC: 0.7791, F1_SCORE: 0.7224, EER: 0.1800, minDCF: 0.8226
+[2026-11-26 23:30:44] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.7791, F1_SCORE: 0.7224, EER: 0.1800, minDCF: 0.8226
+[2026-11-26 23:30:44] [INFO] [trainer] --------------------------------------------------
+[2026-11-26 23:30:44] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/ckpt_epoch002_step004206.pth
+[2026-11-26 23:30:45] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-26 23:30:46] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 2, step 4206, batch None)
+[2026-11-26 23:31:03] [INFO] [trainer] [Epoch 3] [Batch 50] Running Avg Loss=0.3732 LR=0.000100
+[2026-11-26 23:31:19] [INFO] [trainer] [Epoch 3] [Batch 100] Running Avg Loss=0.3875 LR=0.000100
+[2026-11-26 23:31:35] [INFO] [trainer] [Epoch 3] [Batch 150] Running Avg Loss=0.3973 LR=0.000100
+[2026-11-26 23:31:52] [INFO] [trainer] [Epoch 3] [Batch 200] Running Avg Loss=0.3881 LR=0.000100
+[2026-11-26 23:32:08] [INFO] [trainer] [Epoch 3] [Batch 250] Running Avg Loss=0.3806 LR=0.000100
+[2026-11-26 23:32:23] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 3, step 4500, batch 293)
+[2026-11-26 23:32:25] [INFO] [trainer] [Epoch 3] [Batch 300] Running Avg Loss=0.3924 LR=0.000100
+[2026-11-26 23:32:41] [INFO] [trainer] [Epoch 3] [Batch 350] Running Avg Loss=0.3919 LR=0.000100
+[2026-11-26 23:32:58] [INFO] [trainer] [Epoch 3] [Batch 400] Running Avg Loss=0.4006 LR=0.000100
+[2026-11-26 23:33:14] [INFO] [trainer] [Epoch 3] [Batch 450] Running Avg Loss=0.3977 LR=0.000100
+[2026-11-26 23:33:30] [INFO] [trainer] [Epoch 3] [Batch 500] Running Avg Loss=0.3996 LR=0.000100
+[2026-11-26 23:33:47] [INFO] [trainer] [Epoch 3] [Batch 550] Running Avg Loss=0.3937 LR=0.000100
+[2026-11-26 23:34:03] [INFO] [trainer] [Epoch 3] [Batch 600] Running Avg Loss=0.3912 LR=0.000100
+[2026-11-26 23:34:20] [INFO] [trainer] [Epoch 3] [Batch 650] Running Avg Loss=0.3889 LR=0.000100
+[2026-11-26 23:34:36] [INFO] [trainer] [Epoch 3] [Batch 700] Running Avg Loss=0.3871 LR=0.000100
+[2026-11-26 23:34:52] [INFO] [trainer] [Epoch 3] [Batch 750] Running Avg Loss=0.3863 LR=0.000100
+[2026-11-26 23:35:07] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 3, step 5000, batch 793)
+[2026-11-26 23:35:09] [INFO] [trainer] [Epoch 3] [Batch 800] Running Avg Loss=0.3856 LR=0.000100
+[2026-11-26 23:35:26] [INFO] [trainer] [Epoch 3] [Batch 850] Running Avg Loss=0.3809 LR=0.000100
+[2026-11-26 23:35:42] [INFO] [trainer] [Epoch 3] [Batch 900] Running Avg Loss=0.3809 LR=0.000100
+[2026-11-26 23:35:58] [INFO] [trainer] [Epoch 3] [Batch 950] Running Avg Loss=0.3803 LR=0.000100
+[2026-11-26 23:36:15] [INFO] [trainer] [Epoch 3] [Batch 1000] Running Avg Loss=0.3785 LR=0.000100
+[2026-11-26 23:36:31] [INFO] [trainer] [Epoch 3] [Batch 1050] Running Avg Loss=0.3773 LR=0.000100
+[2026-11-26 23:36:47] [INFO] [trainer] [Epoch 3] [Batch 1100] Running Avg Loss=0.3794 LR=0.000100
+[2026-11-26 23:37:04] [INFO] [trainer] [Epoch 3] [Batch 1150] Running Avg Loss=0.3788 LR=0.000100
+[2026-11-26 23:37:20] [INFO] [trainer] [Epoch 3] [Batch 1200] Running Avg Loss=0.3782 LR=0.000100
+[2026-11-26 23:37:36] [INFO] [trainer] [Epoch 3] [Batch 1250] Running Avg Loss=0.3771 LR=0.000100
+[2026-11-26 23:37:51] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 3, step 5500, batch 1293)
+[2026-11-26 23:37:53] [INFO] [trainer] [Epoch 3] [Batch 1300] Running Avg Loss=0.3740 LR=0.000100
+[2026-11-26 23:38:10] [INFO] [trainer] [Epoch 3] [Batch 1350] Running Avg Loss=0.3742 LR=0.000100
+[2026-11-26 23:38:26] [INFO] [trainer] [Epoch 3] [Batch 1400] Running Avg Loss=0.3709 LR=0.000100
+[2026-11-26 23:38:42] [INFO] [trainer] [Epoch 3] [Batch 1450] Running Avg Loss=0.3707 LR=0.000100
+[2026-11-26 23:38:59] [INFO] [trainer] [Epoch 3] [Batch 1500] Running Avg Loss=0.3697 LR=0.000100
+[2026-11-26 23:39:15] [INFO] [trainer] [Epoch 3] [Batch 1550] Running Avg Loss=0.3684 LR=0.000100
+[2026-11-26 23:39:31] [INFO] [trainer] [Epoch 3] [Batch 1600] Running Avg Loss=0.3675 LR=0.000100
+[2026-11-26 23:39:48] [INFO] [trainer] [Epoch 3] [Batch 1650] Running Avg Loss=0.3665 LR=0.000100
+[2026-11-26 23:40:04] [INFO] [trainer] [Epoch 3] [Batch 1700] Running Avg Loss=0.3666 LR=0.000100
+[2026-11-26 23:40:21] [INFO] [trainer] [Epoch 3] [Batch 1750] Running Avg Loss=0.3682 LR=0.000100
+[2026-11-26 23:40:35] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 3, step 6000, batch 1793)
+[2026-11-26 23:40:38] [INFO] [trainer] [Epoch 3] [Batch 1800] Running Avg Loss=0.3684 LR=0.000100
+[2026-11-26 23:40:54] [INFO] [trainer] [Epoch 3] [Batch 1850] Running Avg Loss=0.3670 LR=0.000100
+[2026-11-26 23:41:10] [INFO] [trainer] [Epoch 3] [Batch 1900] Running Avg Loss=0.3667 LR=0.000100
+[2026-11-26 23:41:27] [INFO] [trainer] [Epoch 3] [Batch 1950] Running Avg Loss=0.3650 LR=0.000100
+[2026-11-26 23:41:43] [INFO] [trainer] [Epoch 3] [Batch 2000] Running Avg Loss=0.3640 LR=0.000100
+[2026-11-26 23:41:59] [INFO] [trainer] [Epoch 3] [Batch 2050] Running Avg Loss=0.3632 LR=0.000100
+[2026-11-26 23:42:16] [INFO] [trainer] [Epoch 3] [Batch 2100] Running Avg Loss=0.3613 LR=0.000100
+[2026-11-26 23:42:16] [INFO] [trainer] --- Epoch 3 Summary ---
+[2026-11-26 23:42:16] [INFO] [trainer] Average Train Loss: 0.3612
+[2026-11-26 23:43:02] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 3) ---
+[2026-11-26 23:43:02] [INFO] [trainer] 📈 Average Metrics: loss: 0.7829, ACC: 0.7029, F1_SCORE: 0.5654, EER: 0.1516, minDCF: 0.7963
+[2026-11-26 23:43:02] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.7029, F1_SCORE: 0.5654, EER: 0.1516, minDCF: 0.7963
+[2026-11-26 23:43:02] [INFO] [trainer] --------------------------------------------------
+[2026-11-26 23:43:02] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/ckpt_epoch003_step006309.pth
+[2026-11-26 23:43:03] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-26 23:43:04] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 3, step 6309, batch None)
+[2026-11-26 23:43:21] [INFO] [trainer] [Epoch 4] [Batch 50] Running Avg Loss=0.3081 LR=0.000100
+[2026-11-26 23:43:37] [INFO] [trainer] [Epoch 4] [Batch 100] Running Avg Loss=0.3117 LR=0.000100
+[2026-11-26 23:43:54] [INFO] [trainer] [Epoch 4] [Batch 150] Running Avg Loss=0.3039 LR=0.000100
+[2026-11-26 23:44:07] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 4, step 6500, batch 190)
+[2026-11-26 23:44:11] [INFO] [trainer] [Epoch 4] [Batch 200] Running Avg Loss=0.3127 LR=0.000100
+[2026-11-26 23:44:27] [INFO] [trainer] [Epoch 4] [Batch 250] Running Avg Loss=0.3156 LR=0.000100
+[2026-11-26 23:44:43] [INFO] [trainer] [Epoch 4] [Batch 300] Running Avg Loss=0.3128 LR=0.000100
+[2026-11-26 23:45:00] [INFO] [trainer] [Epoch 4] [Batch 350] Running Avg Loss=0.3158 LR=0.000100
+[2026-11-26 23:45:16] [INFO] [trainer] [Epoch 4] [Batch 400] Running Avg Loss=0.3132 LR=0.000100
+[2026-11-26 23:45:32] [INFO] [trainer] [Epoch 4] [Batch 450] Running Avg Loss=0.3123 LR=0.000100
+[2026-11-26 23:45:49] [INFO] [trainer] [Epoch 4] [Batch 500] Running Avg Loss=0.3148 LR=0.000100
+[2026-11-26 23:46:05] [INFO] [trainer] [Epoch 4] [Batch 550] Running Avg Loss=0.3171 LR=0.000100
+[2026-11-26 23:46:22] [INFO] [trainer] [Epoch 4] [Batch 600] Running Avg Loss=0.3200 LR=0.000100
+[2026-11-26 23:46:38] [INFO] [trainer] [Epoch 4] [Batch 650] Running Avg Loss=0.3208 LR=0.000100
+[2026-11-26 23:46:52] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 4, step 7000, batch 690)
+[2026-11-26 23:46:55] [INFO] [trainer] [Epoch 4] [Batch 700] Running Avg Loss=0.3223 LR=0.000100
+[2026-11-26 23:47:11] [INFO] [trainer] [Epoch 4] [Batch 750] Running Avg Loss=0.3191 LR=0.000100
+[2026-11-26 23:47:28] [INFO] [trainer] [Epoch 4] [Batch 800] Running Avg Loss=0.3193 LR=0.000100
+[2026-11-26 23:47:44] [INFO] [trainer] [Epoch 4] [Batch 850] Running Avg Loss=0.3170 LR=0.000100
+[2026-11-26 23:48:00] [INFO] [trainer] [Epoch 4] [Batch 900] Running Avg Loss=0.3160 LR=0.000100
+[2026-11-26 23:48:17] [INFO] [trainer] [Epoch 4] [Batch 950] Running Avg Loss=0.3150 LR=0.000100
+[2026-11-26 23:48:33] [INFO] [trainer] [Epoch 4] [Batch 1000] Running Avg Loss=0.3122 LR=0.000100
+[2026-11-26 23:48:49] [INFO] [trainer] [Epoch 4] [Batch 1050] Running Avg Loss=0.3101 LR=0.000100
+[2026-11-26 23:49:06] [INFO] [trainer] [Epoch 4] [Batch 1100] Running Avg Loss=0.3117 LR=0.000100
+[2026-11-26 23:49:22] [INFO] [trainer] [Epoch 4] [Batch 1150] Running Avg Loss=0.3111 LR=0.000100
+[2026-11-26 23:49:36] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 4, step 7500, batch 1190)
+[2026-11-26 23:49:39] [INFO] [trainer] [Epoch 4] [Batch 1200] Running Avg Loss=0.3097 LR=0.000100
+[2026-11-26 23:49:56] [INFO] [trainer] [Epoch 4] [Batch 1250] Running Avg Loss=0.3098 LR=0.000100
+[2026-11-26 23:50:12] [INFO] [trainer] [Epoch 4] [Batch 1300] Running Avg Loss=0.3082 LR=0.000100
+[2026-11-26 23:50:28] [INFO] [trainer] [Epoch 4] [Batch 1350] Running Avg Loss=0.3106 LR=0.000100
+[2026-11-26 23:50:45] [INFO] [trainer] [Epoch 4] [Batch 1400] Running Avg Loss=0.3093 LR=0.000100
+[2026-11-26 23:51:01] [INFO] [trainer] [Epoch 4] [Batch 1450] Running Avg Loss=0.3096 LR=0.000100
+[2026-11-26 23:51:17] [INFO] [trainer] [Epoch 4] [Batch 1500] Running Avg Loss=0.3094 LR=0.000100
+[2026-11-26 23:51:34] [INFO] [trainer] [Epoch 4] [Batch 1550] Running Avg Loss=0.3087 LR=0.000100
+[2026-11-26 23:51:50] [INFO] [trainer] [Epoch 4] [Batch 1600] Running Avg Loss=0.3078 LR=0.000100
+[2026-11-26 23:52:06] [INFO] [trainer] [Epoch 4] [Batch 1650] Running Avg Loss=0.3077 LR=0.000100
+[2026-11-26 23:52:20] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 4, step 8000, batch 1690)
+[2026-11-26 23:52:24] [INFO] [trainer] [Epoch 4] [Batch 1700] Running Avg Loss=0.3082 LR=0.000100
+[2026-11-26 23:52:40] [INFO] [trainer] [Epoch 4] [Batch 1750] Running Avg Loss=0.3084 LR=0.000100
+[2026-11-26 23:52:56] [INFO] [trainer] [Epoch 4] [Batch 1800] Running Avg Loss=0.3080 LR=0.000100
+[2026-11-26 23:53:12] [INFO] [trainer] [Epoch 4] [Batch 1850] Running Avg Loss=0.3081 LR=0.000100
+[2026-11-26 23:53:29] [INFO] [trainer] [Epoch 4] [Batch 1900] Running Avg Loss=0.3068 LR=0.000100
+[2026-11-26 23:53:45] [INFO] [trainer] [Epoch 4] [Batch 1950] Running Avg Loss=0.3071 LR=0.000100
+[2026-11-26 23:54:01] [INFO] [trainer] [Epoch 4] [Batch 2000] Running Avg Loss=0.3077 LR=0.000100
+[2026-11-26 23:54:18] [INFO] [trainer] [Epoch 4] [Batch 2050] Running Avg Loss=0.3073 LR=0.000100
+[2026-11-26 23:54:34] [INFO] [trainer] [Epoch 4] [Batch 2100] Running Avg Loss=0.3066 LR=0.000100
+[2026-11-26 23:54:35] [INFO] [trainer] --- Epoch 4 Summary ---
+[2026-11-26 23:54:35] [INFO] [trainer] Average Train Loss: 0.3070
+[2026-11-26 23:55:21] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 4) ---
+[2026-11-26 23:55:21] [INFO] [trainer] 📈 Average Metrics: loss: 0.2617, ACC: 0.8879, F1_SCORE: 0.8725, EER: 0.0986, minDCF: 0.5422
+[2026-11-26 23:55:21] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.8879, F1_SCORE: 0.8725, EER: 0.0986, minDCF: 0.5422
+[2026-11-26 23:55:21] [INFO] [trainer] --------------------------------------------------
+[2026-11-26 23:55:21] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/ckpt_epoch004_step008412.pth
+[2026-11-26 23:55:22] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-26 23:55:23] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 4, step 8412, batch None)
+[2026-11-26 23:55:40] [INFO] [trainer] [Epoch 5] [Batch 50] Running Avg Loss=0.3023 LR=0.000100
+[2026-11-26 23:55:53] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 5, step 8500, batch 87)
+[2026-11-26 23:55:57] [INFO] [trainer] [Epoch 5] [Batch 100] Running Avg Loss=0.2965 LR=0.000100
+[2026-11-26 23:56:13] [INFO] [trainer] [Epoch 5] [Batch 150] Running Avg Loss=0.3039 LR=0.000100
+[2026-11-26 23:56:29] [INFO] [trainer] [Epoch 5] [Batch 200] Running Avg Loss=0.2968 LR=0.000100
+[2026-11-26 23:56:46] [INFO] [trainer] [Epoch 5] [Batch 250] Running Avg Loss=0.2859 LR=0.000100
+[2026-11-26 23:57:02] [INFO] [trainer] [Epoch 5] [Batch 300] Running Avg Loss=0.2879 LR=0.000100
+[2026-11-26 23:57:19] [INFO] [trainer] [Epoch 5] [Batch 350] Running Avg Loss=0.2883 LR=0.000100
+[2026-11-26 23:57:35] [INFO] [trainer] [Epoch 5] [Batch 400] Running Avg Loss=0.2861 LR=0.000100
+[2026-11-26 23:57:51] [INFO] [trainer] [Epoch 5] [Batch 450] Running Avg Loss=0.2881 LR=0.000100
+[2026-11-26 23:58:08] [INFO] [trainer] [Epoch 5] [Batch 500] Running Avg Loss=0.2840 LR=0.000100
+[2026-11-26 23:58:24] [INFO] [trainer] [Epoch 5] [Batch 550] Running Avg Loss=0.2847 LR=0.000100
+[2026-11-26 23:58:37] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 5, step 9000, batch 587)
+[2026-11-26 23:58:41] [INFO] [trainer] [Epoch 5] [Batch 600] Running Avg Loss=0.2866 LR=0.000100
+[2026-11-26 23:58:57] [INFO] [trainer] [Epoch 5] [Batch 650] Running Avg Loss=0.2858 LR=0.000100
+[2026-11-26 23:59:14] [INFO] [trainer] [Epoch 5] [Batch 700] Running Avg Loss=0.2859 LR=0.000100
+[2026-11-26 23:59:30] [INFO] [trainer] [Epoch 5] [Batch 750] Running Avg Loss=0.2879 LR=0.000100
+[2026-11-26 23:59:46] [INFO] [trainer] [Epoch 5] [Batch 800] Running Avg Loss=0.2877 LR=0.000100
+[2026-11-27 00:00:03] [INFO] [trainer] [Epoch 5] [Batch 850] Running Avg Loss=0.2870 LR=0.000100
+[2026-11-27 00:00:19] [INFO] [trainer] [Epoch 5] [Batch 900] Running Avg Loss=0.2853 LR=0.000100
+[2026-11-27 00:00:35] [INFO] [trainer] [Epoch 5] [Batch 950] Running Avg Loss=0.2858 LR=0.000100
+[2026-11-27 00:00:52] [INFO] [trainer] [Epoch 5] [Batch 1000] Running Avg Loss=0.2886 LR=0.000100
+[2026-11-27 00:01:08] [INFO] [trainer] [Epoch 5] [Batch 1050] Running Avg Loss=0.2873 LR=0.000100
+[2026-11-27 00:01:21] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 5, step 9500, batch 1087)
+[2026-11-27 00:01:25] [INFO] [trainer] [Epoch 5] [Batch 1100] Running Avg Loss=0.2873 LR=0.000100
+[2026-11-27 00:01:41] [INFO] [trainer] [Epoch 5] [Batch 1150] Running Avg Loss=0.2879 LR=0.000100
+[2026-11-27 00:01:57] [INFO] [trainer] [Epoch 5] [Batch 1200] Running Avg Loss=0.2878 LR=0.000100
+[2026-11-27 00:02:14] [INFO] [trainer] [Epoch 5] [Batch 1250] Running Avg Loss=0.2873 LR=0.000100
+[2026-11-27 00:02:30] [INFO] [trainer] [Epoch 5] [Batch 1300] Running Avg Loss=0.2876 LR=0.000100
+[2026-11-27 00:02:46] [INFO] [trainer] [Epoch 5] [Batch 1350] Running Avg Loss=0.2874 LR=0.000100
+[2026-11-27 00:03:03] [INFO] [trainer] [Epoch 5] [Batch 1400] Running Avg Loss=0.2850 LR=0.000100
+[2026-11-27 00:03:19] [INFO] [trainer] [Epoch 5] [Batch 1450] Running Avg Loss=0.2841 LR=0.000100
+[2026-11-27 00:03:36] [INFO] [trainer] [Epoch 5] [Batch 1500] Running Avg Loss=0.2841 LR=0.000100
+[2026-11-27 00:03:52] [INFO] [trainer] [Epoch 5] [Batch 1550] Running Avg Loss=0.2846 LR=0.000100
+[2026-11-27 00:04:05] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 5, step 10000, batch 1587)
+[2026-11-27 00:04:09] [INFO] [trainer] [Epoch 5] [Batch 1600] Running Avg Loss=0.2854 LR=0.000100
+[2026-11-27 00:04:25] [INFO] [trainer] [Epoch 5] [Batch 1650] Running Avg Loss=0.2847 LR=0.000100
+[2026-11-27 00:04:42] [INFO] [trainer] [Epoch 5] [Batch 1700] Running Avg Loss=0.2835 LR=0.000100
+[2026-11-27 00:04:58] [INFO] [trainer] [Epoch 5] [Batch 1750] Running Avg Loss=0.2828 LR=0.000100
+[2026-11-27 00:05:14] [INFO] [trainer] [Epoch 5] [Batch 1800] Running Avg Loss=0.2818 LR=0.000100
+[2026-11-27 00:05:31] [INFO] [trainer] [Epoch 5] [Batch 1850] Running Avg Loss=0.2810 LR=0.000100
+[2026-11-27 00:05:47] [INFO] [trainer] [Epoch 5] [Batch 1900] Running Avg Loss=0.2798 LR=0.000100
+[2026-11-27 00:06:03] [INFO] [trainer] [Epoch 5] [Batch 1950] Running Avg Loss=0.2791 LR=0.000100
+[2026-11-27 00:06:20] [INFO] [trainer] [Epoch 5] [Batch 2000] Running Avg Loss=0.2803 LR=0.000100
+[2026-11-27 00:06:36] [INFO] [trainer] [Epoch 5] [Batch 2050] Running Avg Loss=0.2829 LR=0.000100
+[2026-11-27 00:06:49] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 5, step 10500, batch 2087)
+[2026-11-27 00:06:53] [INFO] [trainer] [Epoch 5] [Batch 2100] Running Avg Loss=0.2829 LR=0.000100
+[2026-11-27 00:06:54] [INFO] [trainer] --- Epoch 5 Summary ---
+[2026-11-27 00:06:54] [INFO] [trainer] Average Train Loss: 0.2827
+[2026-11-27 00:07:40] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 5) ---
+[2026-11-27 00:07:40] [INFO] [trainer] 📈 Average Metrics: loss: 0.2691, ACC: 0.8768, F1_SCORE: 0.8581, EER: 0.0948, minDCF: 0.5478
+[2026-11-27 00:07:40] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.8768, F1_SCORE: 0.8581, EER: 0.0948, minDCF: 0.5478
+[2026-11-27 00:07:40] [INFO] [trainer] --------------------------------------------------
+[2026-11-27 00:07:40] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/ckpt_epoch005_step010515.pth
+[2026-11-27 00:07:41] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-27 00:07:42] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 5, step 10515, batch None)
+[2026-11-27 00:07:58] [INFO] [trainer] [Epoch 6] [Batch 50] Running Avg Loss=0.2464 LR=0.000100
+[2026-11-27 00:08:15] [INFO] [trainer] [Epoch 6] [Batch 100] Running Avg Loss=0.2449 LR=0.000100
+[2026-11-27 00:08:31] [INFO] [trainer] [Epoch 6] [Batch 150] Running Avg Loss=0.2674 LR=0.000100
+[2026-11-27 00:08:48] [INFO] [trainer] [Epoch 6] [Batch 200] Running Avg Loss=0.2732 LR=0.000100
+[2026-11-27 00:09:04] [INFO] [trainer] [Epoch 6] [Batch 250] Running Avg Loss=0.2712 LR=0.000100
+[2026-11-27 00:09:20] [INFO] [trainer] [Epoch 6] [Batch 300] Running Avg Loss=0.2727 LR=0.000100
+[2026-11-27 00:09:37] [INFO] [trainer] [Epoch 6] [Batch 350] Running Avg Loss=0.2670 LR=0.000100
+[2026-11-27 00:09:53] [INFO] [trainer] [Epoch 6] [Batch 400] Running Avg Loss=0.2660 LR=0.000100
+[2026-11-27 00:10:09] [INFO] [trainer] [Epoch 6] [Batch 450] Running Avg Loss=0.2626 LR=0.000100
+[2026-11-27 00:10:21] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 6, step 11000, batch 484)
+[2026-11-27 00:10:26] [INFO] [trainer] [Epoch 6] [Batch 500] Running Avg Loss=0.2631 LR=0.000100
+[2026-11-27 00:10:43] [INFO] [trainer] [Epoch 6] [Batch 550] Running Avg Loss=0.2610 LR=0.000100
+[2026-11-27 00:10:59] [INFO] [trainer] [Epoch 6] [Batch 600] Running Avg Loss=0.2602 LR=0.000100
+[2026-11-27 00:11:15] [INFO] [trainer] [Epoch 6] [Batch 650] Running Avg Loss=0.2580 LR=0.000100
+[2026-11-27 00:11:32] [INFO] [trainer] [Epoch 6] [Batch 700] Running Avg Loss=0.2591 LR=0.000100
+[2026-11-27 00:11:48] [INFO] [trainer] [Epoch 6] [Batch 750] Running Avg Loss=0.2578 LR=0.000100
+[2026-11-27 00:12:04] [INFO] [trainer] [Epoch 6] [Batch 800] Running Avg Loss=0.2566 LR=0.000100
+[2026-11-27 00:12:21] [INFO] [trainer] [Epoch 6] [Batch 850] Running Avg Loss=0.2554 LR=0.000100
+[2026-11-27 00:12:37] [INFO] [trainer] [Epoch 6] [Batch 900] Running Avg Loss=0.2567 LR=0.000100
+[2026-11-27 00:12:53] [INFO] [trainer] [Epoch 6] [Batch 950] Running Avg Loss=0.2585 LR=0.000100
+[2026-11-27 00:13:05] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 6, step 11500, batch 984)
+[2026-11-27 00:13:10] [INFO] [trainer] [Epoch 6] [Batch 1000] Running Avg Loss=0.2595 LR=0.000100
+[2026-11-27 00:13:27] [INFO] [trainer] [Epoch 6] [Batch 1050] Running Avg Loss=0.2597 LR=0.000100
+[2026-11-27 00:13:43] [INFO] [trainer] [Epoch 6] [Batch 1100] Running Avg Loss=0.2582 LR=0.000100
+[2026-11-27 00:13:59] [INFO] [trainer] [Epoch 6] [Batch 1150] Running Avg Loss=0.2592 LR=0.000100
+[2026-11-27 00:14:16] [INFO] [trainer] [Epoch 6] [Batch 1200] Running Avg Loss=0.2585 LR=0.000100
+[2026-11-27 00:14:32] [INFO] [trainer] [Epoch 6] [Batch 1250] Running Avg Loss=0.2588 LR=0.000100
+[2026-11-27 00:14:49] [INFO] [trainer] [Epoch 6] [Batch 1300] Running Avg Loss=0.2588 LR=0.000100
+[2026-11-27 00:15:05] [INFO] [trainer] [Epoch 6] [Batch 1350] Running Avg Loss=0.2597 LR=0.000100
+[2026-11-27 00:15:21] [INFO] [trainer] [Epoch 6] [Batch 1400] Running Avg Loss=0.2591 LR=0.000100
+[2026-11-27 00:15:38] [INFO] [trainer] [Epoch 6] [Batch 1450] Running Avg Loss=0.2604 LR=0.000100
+[2026-11-27 00:15:49] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 6, step 12000, batch 1484)
+[2026-11-27 00:15:54] [INFO] [trainer] [Epoch 6] [Batch 1500] Running Avg Loss=0.2603 LR=0.000100
+[2026-11-27 00:16:11] [INFO] [trainer] [Epoch 6] [Batch 1550] Running Avg Loss=0.2593 LR=0.000100
+[2026-11-27 00:16:27] [INFO] [trainer] [Epoch 6] [Batch 1600] Running Avg Loss=0.2601 LR=0.000100
+[2026-11-27 00:16:44] [INFO] [trainer] [Epoch 6] [Batch 1650] Running Avg Loss=0.2596 LR=0.000100
+[2026-11-27 00:17:00] [INFO] [trainer] [Epoch 6] [Batch 1700] Running Avg Loss=0.2594 LR=0.000100
+[2026-11-27 00:17:16] [INFO] [trainer] [Epoch 6] [Batch 1750] Running Avg Loss=0.2587 LR=0.000100
+[2026-11-27 00:17:33] [INFO] [trainer] [Epoch 6] [Batch 1800] Running Avg Loss=0.2586 LR=0.000100
+[2026-11-27 00:17:49] [INFO] [trainer] [Epoch 6] [Batch 1850] Running Avg Loss=0.2577 LR=0.000100
+[2026-11-27 00:18:06] [INFO] [trainer] [Epoch 6] [Batch 1900] Running Avg Loss=0.2561 LR=0.000100
+[2026-11-27 00:18:22] [INFO] [trainer] [Epoch 6] [Batch 1950] Running Avg Loss=0.2549 LR=0.000100
+[2026-11-27 00:18:34] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 6, step 12500, batch 1984)
+[2026-11-27 00:18:39] [INFO] [trainer] [Epoch 6] [Batch 2000] Running Avg Loss=0.2549 LR=0.000100
+[2026-11-27 00:18:55] [INFO] [trainer] [Epoch 6] [Batch 2050] Running Avg Loss=0.2562 LR=0.000100
+[2026-11-27 00:19:12] [INFO] [trainer] [Epoch 6] [Batch 2100] Running Avg Loss=0.2577 LR=0.000100
+[2026-11-27 00:19:12] [INFO] [trainer] --- Epoch 6 Summary ---
+[2026-11-27 00:19:12] [INFO] [trainer] Average Train Loss: 0.2578
+[2026-11-27 00:19:58] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 6) ---
+[2026-11-27 00:19:58] [INFO] [trainer] 📈 Average Metrics: loss: 0.5558, ACC: 0.7523, F1_SCORE: 0.7520, EER: 0.1130, minDCF: 0.6064
+[2026-11-27 00:19:58] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.7523, F1_SCORE: 0.7520, EER: 0.1130, minDCF: 0.6064
+[2026-11-27 00:19:58] [INFO] [trainer] --------------------------------------------------
+[2026-11-27 00:19:58] [INFO] [trainer] Early stopping counter: 1/3
+[2026-11-27 00:19:59] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 6, step 12618, batch None)
+[2026-11-27 00:20:16] [INFO] [trainer] [Epoch 7] [Batch 50] Running Avg Loss=0.2907 LR=0.000100
+[2026-11-27 00:20:32] [INFO] [trainer] [Epoch 7] [Batch 100] Running Avg Loss=0.2750 LR=0.000100
+[2026-11-27 00:20:48] [INFO] [trainer] [Epoch 7] [Batch 150] Running Avg Loss=0.2740 LR=0.000100
+[2026-11-27 00:21:05] [INFO] [trainer] [Epoch 7] [Batch 200] Running Avg Loss=0.2616 LR=0.000100
+[2026-11-27 00:21:21] [INFO] [trainer] [Epoch 7] [Batch 250] Running Avg Loss=0.2559 LR=0.000100
+[2026-11-27 00:21:37] [INFO] [trainer] [Epoch 7] [Batch 300] Running Avg Loss=0.2523 LR=0.000100
+[2026-11-27 00:21:54] [INFO] [trainer] [Epoch 7] [Batch 350] Running Avg Loss=0.2482 LR=0.000100
+[2026-11-27 00:22:04] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 7, step 13000, batch 381)
+[2026-11-27 00:22:11] [INFO] [trainer] [Epoch 7] [Batch 400] Running Avg Loss=0.2443 LR=0.000100
+[2026-11-27 00:22:27] [INFO] [trainer] [Epoch 7] [Batch 450] Running Avg Loss=0.2482 LR=0.000100
+[2026-11-27 00:22:43] [INFO] [trainer] [Epoch 7] [Batch 500] Running Avg Loss=0.2516 LR=0.000100
+[2026-11-27 00:23:00] [INFO] [trainer] [Epoch 7] [Batch 550] Running Avg Loss=0.2512 LR=0.000100
+[2026-11-27 00:23:16] [INFO] [trainer] [Epoch 7] [Batch 600] Running Avg Loss=0.2524 LR=0.000100
+[2026-11-27 00:23:32] [INFO] [trainer] [Epoch 7] [Batch 650] Running Avg Loss=0.2528 LR=0.000100
+[2026-11-27 00:23:49] [INFO] [trainer] [Epoch 7] [Batch 700] Running Avg Loss=0.2516 LR=0.000100
+[2026-11-27 00:24:05] [INFO] [trainer] [Epoch 7] [Batch 750] Running Avg Loss=0.2541 LR=0.000100
+[2026-11-27 00:24:21] [INFO] [trainer] [Epoch 7] [Batch 800] Running Avg Loss=0.2528 LR=0.000100
+[2026-11-27 00:24:38] [INFO] [trainer] [Epoch 7] [Batch 850] Running Avg Loss=0.2516 LR=0.000100
+[2026-11-27 00:24:48] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 7, step 13500, batch 881)
+[2026-11-27 00:24:55] [INFO] [trainer] [Epoch 7] [Batch 900] Running Avg Loss=0.2499 LR=0.000100
+[2026-11-27 00:25:11] [INFO] [trainer] [Epoch 7] [Batch 950] Running Avg Loss=0.2476 LR=0.000100
+[2026-11-27 00:25:27] [INFO] [trainer] [Epoch 7] [Batch 1000] Running Avg Loss=0.2458 LR=0.000100
+[2026-11-27 00:25:44] [INFO] [trainer] [Epoch 7] [Batch 1050] Running Avg Loss=0.2463 LR=0.000100
+[2026-11-27 00:26:00] [INFO] [trainer] [Epoch 7] [Batch 1100] Running Avg Loss=0.2466 LR=0.000100
+[2026-11-27 00:26:16] [INFO] [trainer] [Epoch 7] [Batch 1150] Running Avg Loss=0.2464 LR=0.000100
+[2026-11-27 00:26:33] [INFO] [trainer] [Epoch 7] [Batch 1200] Running Avg Loss=0.2468 LR=0.000100
+[2026-11-27 00:26:49] [INFO] [trainer] [Epoch 7] [Batch 1250] Running Avg Loss=0.2455 LR=0.000100
+[2026-11-27 00:27:05] [INFO] [trainer] [Epoch 7] [Batch 1300] Running Avg Loss=0.2458 LR=0.000100
+[2026-11-27 00:27:22] [INFO] [trainer] [Epoch 7] [Batch 1350] Running Avg Loss=0.2448 LR=0.000100
+[2026-11-27 00:27:32] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 7, step 14000, batch 1381)
+[2026-11-27 00:27:39] [INFO] [trainer] [Epoch 7] [Batch 1400] Running Avg Loss=0.2433 LR=0.000100
+[2026-11-27 00:27:55] [INFO] [trainer] [Epoch 7] [Batch 1450] Running Avg Loss=0.2427 LR=0.000100
+[2026-11-27 00:28:11] [INFO] [trainer] [Epoch 7] [Batch 1500] Running Avg Loss=0.2427 LR=0.000100
+[2026-11-27 00:28:28] [INFO] [trainer] [Epoch 7] [Batch 1550] Running Avg Loss=0.2412 LR=0.000100
+[2026-11-27 00:28:44] [INFO] [trainer] [Epoch 7] [Batch 1600] Running Avg Loss=0.2401 LR=0.000100
+[2026-11-27 00:29:00] [INFO] [trainer] [Epoch 7] [Batch 1650] Running Avg Loss=0.2391 LR=0.000100
+[2026-11-27 00:29:17] [INFO] [trainer] [Epoch 7] [Batch 1700] Running Avg Loss=0.2389 LR=0.000100
+[2026-11-27 00:29:33] [INFO] [trainer] [Epoch 7] [Batch 1750] Running Avg Loss=0.2384 LR=0.000100
+[2026-11-27 00:29:49] [INFO] [trainer] [Epoch 7] [Batch 1800] Running Avg Loss=0.2376 LR=0.000100
+[2026-11-27 00:30:06] [INFO] [trainer] [Epoch 7] [Batch 1850] Running Avg Loss=0.2374 LR=0.000100
+[2026-11-27 00:30:16] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 7, step 14500, batch 1881)
+[2026-11-27 00:30:23] [INFO] [trainer] [Epoch 7] [Batch 1900] Running Avg Loss=0.2375 LR=0.000100
+[2026-11-27 00:30:39] [INFO] [trainer] [Epoch 7] [Batch 1950] Running Avg Loss=0.2379 LR=0.000100
+[2026-11-27 00:30:55] [INFO] [trainer] [Epoch 7] [Batch 2000] Running Avg Loss=0.2375 LR=0.000100
+[2026-11-27 00:31:12] [INFO] [trainer] [Epoch 7] [Batch 2050] Running Avg Loss=0.2377 LR=0.000100
+[2026-11-27 00:31:28] [INFO] [trainer] [Epoch 7] [Batch 2100] Running Avg Loss=0.2375 LR=0.000100
+[2026-11-27 00:31:29] [INFO] [trainer] --- Epoch 7 Summary ---
+[2026-11-27 00:31:29] [INFO] [trainer] Average Train Loss: 0.2374
+[2026-11-27 00:32:14] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 7) ---
+[2026-11-27 00:32:14] [INFO] [trainer] 📈 Average Metrics: loss: 0.2125, ACC: 0.9114, F1_SCORE: 0.9026, EER: 0.0900, minDCF: 0.5153
+[2026-11-27 00:32:14] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9114, F1_SCORE: 0.9026, EER: 0.0900, minDCF: 0.5153
+[2026-11-27 00:32:14] [INFO] [trainer] --------------------------------------------------
+[2026-11-27 00:32:15] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/ckpt_epoch007_step014721.pth
+[2026-11-27 00:32:15] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-27 00:32:16] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 7, step 14721, batch None)
+[2026-11-27 00:32:33] [INFO] [trainer] [Epoch 8] [Batch 50] Running Avg Loss=0.2192 LR=0.000100
+[2026-11-27 00:32:49] [INFO] [trainer] [Epoch 8] [Batch 100] Running Avg Loss=0.2350 LR=0.000100
+[2026-11-27 00:33:05] [INFO] [trainer] [Epoch 8] [Batch 150] Running Avg Loss=0.2271 LR=0.000100
+[2026-11-27 00:33:22] [INFO] [trainer] [Epoch 8] [Batch 200] Running Avg Loss=0.2264 LR=0.000100
+[2026-11-27 00:33:38] [INFO] [trainer] [Epoch 8] [Batch 250] Running Avg Loss=0.2273 LR=0.000100
+[2026-11-27 00:33:48] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 8, step 15000, batch 278)
+[2026-11-27 00:33:55] [INFO] [trainer] [Epoch 8] [Batch 300] Running Avg Loss=0.2289 LR=0.000100
+[2026-11-27 00:34:11] [INFO] [trainer] [Epoch 8] [Batch 350] Running Avg Loss=0.2292 LR=0.000100
+[2026-11-27 00:34:28] [INFO] [trainer] [Epoch 8] [Batch 400] Running Avg Loss=0.2227 LR=0.000100
+[2026-11-27 00:34:44] [INFO] [trainer] [Epoch 8] [Batch 450] Running Avg Loss=0.2195 LR=0.000100
+[2026-11-27 00:35:00] [INFO] [trainer] [Epoch 8] [Batch 500] Running Avg Loss=0.2240 LR=0.000100
+[2026-11-27 00:35:17] [INFO] [trainer] [Epoch 8] [Batch 550] Running Avg Loss=0.2245 LR=0.000100
+[2026-11-27 00:35:33] [INFO] [trainer] [Epoch 8] [Batch 600] Running Avg Loss=0.2238 LR=0.000100
+[2026-11-27 00:35:49] [INFO] [trainer] [Epoch 8] [Batch 650] Running Avg Loss=0.2234 LR=0.000100
+[2026-11-27 00:36:06] [INFO] [trainer] [Epoch 8] [Batch 700] Running Avg Loss=0.2238 LR=0.000100
+[2026-11-27 00:36:22] [INFO] [trainer] [Epoch 8] [Batch 750] Running Avg Loss=0.2223 LR=0.000100
+[2026-11-27 00:36:32] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 8, step 15500, batch 778)
+[2026-11-27 00:36:39] [INFO] [trainer] [Epoch 8] [Batch 800] Running Avg Loss=0.2254 LR=0.000100
+[2026-11-27 00:36:55] [INFO] [trainer] [Epoch 8] [Batch 850] Running Avg Loss=0.2275 LR=0.000100
+[2026-11-27 00:37:11] [INFO] [trainer] [Epoch 8] [Batch 900] Running Avg Loss=0.2253 LR=0.000100
+[2026-11-27 00:37:28] [INFO] [trainer] [Epoch 8] [Batch 950] Running Avg Loss=0.2246 LR=0.000100
+[2026-11-27 00:37:44] [INFO] [trainer] [Epoch 8] [Batch 1000] Running Avg Loss=0.2246 LR=0.000100
+[2026-11-27 00:38:00] [INFO] [trainer] [Epoch 8] [Batch 1050] Running Avg Loss=0.2226 LR=0.000100
+[2026-11-27 00:38:17] [INFO] [trainer] [Epoch 8] [Batch 1100] Running Avg Loss=0.2230 LR=0.000100
+[2026-11-27 00:38:33] [INFO] [trainer] [Epoch 8] [Batch 1150] Running Avg Loss=0.2243 LR=0.000100
+[2026-11-27 00:38:49] [INFO] [trainer] [Epoch 8] [Batch 1200] Running Avg Loss=0.2253 LR=0.000100
+[2026-11-27 00:39:06] [INFO] [trainer] [Epoch 8] [Batch 1250] Running Avg Loss=0.2247 LR=0.000100
+[2026-11-27 00:39:16] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 8, step 16000, batch 1278)
+[2026-11-27 00:39:23] [INFO] [trainer] [Epoch 8] [Batch 1300] Running Avg Loss=0.2235 LR=0.000100
+[2026-11-27 00:39:39] [INFO] [trainer] [Epoch 8] [Batch 1350] Running Avg Loss=0.2255 LR=0.000100
+[2026-11-27 00:39:56] [INFO] [trainer] [Epoch 8] [Batch 1400] Running Avg Loss=0.2248 LR=0.000100
+[2026-11-27 00:40:12] [INFO] [trainer] [Epoch 8] [Batch 1450] Running Avg Loss=0.2235 LR=0.000100
+[2026-11-27 00:40:28] [INFO] [trainer] [Epoch 8] [Batch 1500] Running Avg Loss=0.2233 LR=0.000100
+[2026-11-27 00:40:44] [INFO] [trainer] [Epoch 8] [Batch 1550] Running Avg Loss=0.2230 LR=0.000100
+[2026-11-27 00:41:01] [INFO] [trainer] [Epoch 8] [Batch 1600] Running Avg Loss=0.2208 LR=0.000100
+[2026-11-27 00:41:17] [INFO] [trainer] [Epoch 8] [Batch 1650] Running Avg Loss=0.2222 LR=0.000100
+[2026-11-27 00:41:33] [INFO] [trainer] [Epoch 8] [Batch 1700] Running Avg Loss=0.2231 LR=0.000100
+[2026-11-27 00:41:50] [INFO] [trainer] [Epoch 8] [Batch 1750] Running Avg Loss=0.2229 LR=0.000100
+[2026-11-27 00:42:00] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 8, step 16500, batch 1778)
+[2026-11-27 00:42:07] [INFO] [trainer] [Epoch 8] [Batch 1800] Running Avg Loss=0.2213 LR=0.000100
+[2026-11-27 00:42:23] [INFO] [trainer] [Epoch 8] [Batch 1850] Running Avg Loss=0.2223 LR=0.000100
+[2026-11-27 00:42:39] [INFO] [trainer] [Epoch 8] [Batch 1900] Running Avg Loss=0.2220 LR=0.000100
+[2026-11-27 00:42:56] [INFO] [trainer] [Epoch 8] [Batch 1950] Running Avg Loss=0.2230 LR=0.000100
+[2026-11-27 00:43:12] [INFO] [trainer] [Epoch 8] [Batch 2000] Running Avg Loss=0.2228 LR=0.000100
+[2026-11-27 00:43:28] [INFO] [trainer] [Epoch 8] [Batch 2050] Running Avg Loss=0.2224 LR=0.000100
+[2026-11-27 00:43:45] [INFO] [trainer] [Epoch 8] [Batch 2100] Running Avg Loss=0.2221 LR=0.000100
+[2026-11-27 00:43:45] [INFO] [trainer] --- Epoch 8 Summary ---
+[2026-11-27 00:43:45] [INFO] [trainer] Average Train Loss: 0.2221
+[2026-11-27 00:44:31] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 8) ---
+[2026-11-27 00:44:31] [INFO] [trainer] 📈 Average Metrics: loss: 0.5344, ACC: 0.7616, F1_SCORE: 0.7613, EER: 0.0822, minDCF: 0.4888
+[2026-11-27 00:44:31] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.7616, F1_SCORE: 0.7613, EER: 0.0822, minDCF: 0.4888
+[2026-11-27 00:44:31] [INFO] [trainer] --------------------------------------------------
+[2026-11-27 00:44:32] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/ckpt_epoch008_step016824.pth
+[2026-11-27 00:44:32] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-27 00:44:33] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 8, step 16824, batch None)
+[2026-11-27 00:44:50] [INFO] [trainer] [Epoch 9] [Batch 50] Running Avg Loss=0.2017 LR=0.000100
+[2026-11-27 00:45:06] [INFO] [trainer] [Epoch 9] [Batch 100] Running Avg Loss=0.2052 LR=0.000100
+[2026-11-27 00:45:22] [INFO] [trainer] [Epoch 9] [Batch 150] Running Avg Loss=0.2101 LR=0.000100
+[2026-11-27 00:45:31] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 9, step 17000, batch 175)
+[2026-11-27 00:45:39] [INFO] [trainer] [Epoch 9] [Batch 200] Running Avg Loss=0.2075 LR=0.000100
+[2026-11-27 00:45:56] [INFO] [trainer] [Epoch 9] [Batch 250] Running Avg Loss=0.2162 LR=0.000100
+[2026-11-27 00:46:12] [INFO] [trainer] [Epoch 9] [Batch 300] Running Avg Loss=0.2084 LR=0.000100
+[2026-11-27 00:46:28] [INFO] [trainer] [Epoch 9] [Batch 350] Running Avg Loss=0.2082 LR=0.000100
+[2026-11-27 00:46:44] [INFO] [trainer] [Epoch 9] [Batch 400] Running Avg Loss=0.2065 LR=0.000100
+[2026-11-27 00:47:01] [INFO] [trainer] [Epoch 9] [Batch 450] Running Avg Loss=0.2064 LR=0.000100
+[2026-11-27 00:47:17] [INFO] [trainer] [Epoch 9] [Batch 500] Running Avg Loss=0.2041 LR=0.000100
+[2026-11-27 00:47:33] [INFO] [trainer] [Epoch 9] [Batch 550] Running Avg Loss=0.2040 LR=0.000100
+[2026-11-27 00:47:50] [INFO] [trainer] [Epoch 9] [Batch 600] Running Avg Loss=0.2073 LR=0.000100
+[2026-11-27 00:48:06] [INFO] [trainer] [Epoch 9] [Batch 650] Running Avg Loss=0.2102 LR=0.000100
+[2026-11-27 00:48:15] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 9, step 17500, batch 675)
+[2026-11-27 00:48:23] [INFO] [trainer] [Epoch 9] [Batch 700] Running Avg Loss=0.2072 LR=0.000100
+[2026-11-27 00:48:39] [INFO] [trainer] [Epoch 9] [Batch 750] Running Avg Loss=0.2081 LR=0.000100
+[2026-11-27 00:48:56] [INFO] [trainer] [Epoch 9] [Batch 800] Running Avg Loss=0.2078 LR=0.000100
+[2026-11-27 00:49:12] [INFO] [trainer] [Epoch 9] [Batch 850] Running Avg Loss=0.2078 LR=0.000100
+[2026-11-27 00:49:28] [INFO] [trainer] [Epoch 9] [Batch 900] Running Avg Loss=0.2096 LR=0.000100
+[2026-11-27 00:49:44] [INFO] [trainer] [Epoch 9] [Batch 950] Running Avg Loss=0.2067 LR=0.000100
+[2026-11-27 00:50:01] [INFO] [trainer] [Epoch 9] [Batch 1000] Running Avg Loss=0.2067 LR=0.000100
+[2026-11-27 00:50:17] [INFO] [trainer] [Epoch 9] [Batch 1050] Running Avg Loss=0.2097 LR=0.000100
+[2026-11-27 00:50:33] [INFO] [trainer] [Epoch 9] [Batch 1100] Running Avg Loss=0.2092 LR=0.000100
+[2026-11-27 00:50:50] [INFO] [trainer] [Epoch 9] [Batch 1150] Running Avg Loss=0.2089 LR=0.000100
+[2026-11-27 00:50:58] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 9, step 18000, batch 1175)
+[2026-11-27 00:51:07] [INFO] [trainer] [Epoch 9] [Batch 1200] Running Avg Loss=0.2071 LR=0.000100
+[2026-11-27 00:51:23] [INFO] [trainer] [Epoch 9] [Batch 1250] Running Avg Loss=0.2061 LR=0.000100
+[2026-11-27 00:51:39] [INFO] [trainer] [Epoch 9] [Batch 1300] Running Avg Loss=0.2064 LR=0.000100
+[2026-11-27 00:51:55] [INFO] [trainer] [Epoch 9] [Batch 1350] Running Avg Loss=0.2056 LR=0.000100
+[2026-11-27 00:52:12] [INFO] [trainer] [Epoch 9] [Batch 1400] Running Avg Loss=0.2064 LR=0.000100
+[2026-11-27 00:52:28] [INFO] [trainer] [Epoch 9] [Batch 1450] Running Avg Loss=0.2062 LR=0.000100
+[2026-11-27 00:52:44] [INFO] [trainer] [Epoch 9] [Batch 1500] Running Avg Loss=0.2061 LR=0.000100
+[2026-11-27 00:53:01] [INFO] [trainer] [Epoch 9] [Batch 1550] Running Avg Loss=0.2060 LR=0.000100
+[2026-11-27 00:53:17] [INFO] [trainer] [Epoch 9] [Batch 1600] Running Avg Loss=0.2066 LR=0.000100
+[2026-11-27 00:53:33] [INFO] [trainer] [Epoch 9] [Batch 1650] Running Avg Loss=0.2067 LR=0.000100
+[2026-11-27 00:53:42] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 9, step 18500, batch 1675)
+[2026-11-27 00:53:50] [INFO] [trainer] [Epoch 9] [Batch 1700] Running Avg Loss=0.2065 LR=0.000100
+[2026-11-27 00:54:06] [INFO] [trainer] [Epoch 9] [Batch 1750] Running Avg Loss=0.2066 LR=0.000100
+[2026-11-27 00:54:23] [INFO] [trainer] [Epoch 9] [Batch 1800] Running Avg Loss=0.2060 LR=0.000100
+[2026-11-27 00:54:39] [INFO] [trainer] [Epoch 9] [Batch 1850] Running Avg Loss=0.2066 LR=0.000100
+[2026-11-27 00:54:55] [INFO] [trainer] [Epoch 9] [Batch 1900] Running Avg Loss=0.2060 LR=0.000100
+[2026-11-27 00:55:11] [INFO] [trainer] [Epoch 9] [Batch 1950] Running Avg Loss=0.2075 LR=0.000100
+[2026-11-27 00:55:28] [INFO] [trainer] [Epoch 9] [Batch 2000] Running Avg Loss=0.2077 LR=0.000100
+[2026-11-27 00:55:44] [INFO] [trainer] [Epoch 9] [Batch 2050] Running Avg Loss=0.2074 LR=0.000100
+[2026-11-27 00:56:00] [INFO] [trainer] [Epoch 9] [Batch 2100] Running Avg Loss=0.2062 LR=0.000100
+[2026-11-27 00:56:01] [INFO] [trainer] --- Epoch 9 Summary ---
+[2026-11-27 00:56:01] [INFO] [trainer] Average Train Loss: 0.2061
+[2026-11-27 00:56:46] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 9) ---
+[2026-11-27 00:56:46] [INFO] [trainer] 📈 Average Metrics: loss: 0.1815, ACC: 0.9275, F1_SCORE: 0.9220, EER: 0.0773, minDCF: 0.4696
+[2026-11-27 00:56:46] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.9275, F1_SCORE: 0.9220, EER: 0.0773, minDCF: 0.4696
+[2026-11-27 00:56:46] [INFO] [trainer] --------------------------------------------------
+[2026-11-27 00:56:47] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/ckpt_epoch009_step018927.pth
+[2026-11-27 00:56:48] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/best_model.pth
+[2026-11-27 00:56:49] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 9, step 18927, batch None)
+[2026-11-27 00:57:06] [INFO] [trainer] [Epoch 10] [Batch 50] Running Avg Loss=0.2160 LR=0.000100
+[2026-11-27 00:57:14] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 10, step 19000, batch 72)
+[2026-11-27 00:57:23] [INFO] [trainer] [Epoch 10] [Batch 100] Running Avg Loss=0.1975 LR=0.000100
+[2026-11-27 00:57:39] [INFO] [trainer] [Epoch 10] [Batch 150] Running Avg Loss=0.2002 LR=0.000100
+[2026-11-27 00:57:56] [INFO] [trainer] [Epoch 10] [Batch 200] Running Avg Loss=0.2046 LR=0.000100
+[2026-11-27 00:58:12] [INFO] [trainer] [Epoch 10] [Batch 250] Running Avg Loss=0.2060 LR=0.000100
+[2026-11-27 00:58:28] [INFO] [trainer] [Epoch 10] [Batch 300] Running Avg Loss=0.2108 LR=0.000100
+[2026-11-27 00:58:44] [INFO] [trainer] [Epoch 10] [Batch 350] Running Avg Loss=0.2044 LR=0.000100
+[2026-11-27 00:59:01] [INFO] [trainer] [Epoch 10] [Batch 400] Running Avg Loss=0.2077 LR=0.000100
+[2026-11-27 00:59:17] [INFO] [trainer] [Epoch 10] [Batch 450] Running Avg Loss=0.2086 LR=0.000100
+[2026-11-27 00:59:33] [INFO] [trainer] [Epoch 10] [Batch 500] Running Avg Loss=0.2077 LR=0.000100
+[2026-11-27 00:59:50] [INFO] [trainer] [Epoch 10] [Batch 550] Running Avg Loss=0.2058 LR=0.000100
+[2026-11-27 00:59:57] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 10, step 19500, batch 572)
+[2026-11-27 01:00:06] [INFO] [trainer] [Epoch 10] [Batch 600] Running Avg Loss=0.2081 LR=0.000100
+[2026-11-27 01:00:23] [INFO] [trainer] [Epoch 10] [Batch 650] Running Avg Loss=0.2072 LR=0.000100
+[2026-11-27 01:00:39] [INFO] [trainer] [Epoch 10] [Batch 700] Running Avg Loss=0.2100 LR=0.000100
+[2026-11-27 01:00:55] [INFO] [trainer] [Epoch 10] [Batch 750] Running Avg Loss=0.2139 LR=0.000100
+[2026-11-27 01:01:12] [INFO] [trainer] [Epoch 10] [Batch 800] Running Avg Loss=0.2103 LR=0.000100
+[2026-11-27 01:01:28] [INFO] [trainer] [Epoch 10] [Batch 850] Running Avg Loss=0.2079 LR=0.000100
+[2026-11-27 01:01:44] [INFO] [trainer] [Epoch 10] [Batch 900] Running Avg Loss=0.2084 LR=0.000100
+[2026-11-27 01:02:00] [INFO] [trainer] [Epoch 10] [Batch 950] Running Avg Loss=0.2078 LR=0.000100
+[2026-11-27 01:02:17] [INFO] [trainer] [Epoch 10] [Batch 1000] Running Avg Loss=0.2045 LR=0.000100
+[2026-11-27 01:02:33] [INFO] [trainer] [Epoch 10] [Batch 1050] Running Avg Loss=0.2063 LR=0.000100
+[2026-11-27 01:02:41] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 10, step 20000, batch 1072)
+[2026-11-27 01:02:50] [INFO] [trainer] [Epoch 10] [Batch 1100] Running Avg Loss=0.2083 LR=0.000100
+[2026-11-27 01:03:06] [INFO] [trainer] [Epoch 10] [Batch 1150] Running Avg Loss=0.2094 LR=0.000100
+[2026-11-27 01:03:22] [INFO] [trainer] [Epoch 10] [Batch 1200] Running Avg Loss=0.2090 LR=0.000100
+[2026-11-27 01:03:39] [INFO] [trainer] [Epoch 10] [Batch 1250] Running Avg Loss=0.2072 LR=0.000100
+[2026-11-27 01:03:55] [INFO] [trainer] [Epoch 10] [Batch 1300] Running Avg Loss=0.2061 LR=0.000100
+[2026-11-27 01:04:11] [INFO] [trainer] [Epoch 10] [Batch 1350] Running Avg Loss=0.2081 LR=0.000100
+[2026-11-27 01:04:28] [INFO] [trainer] [Epoch 10] [Batch 1400] Running Avg Loss=0.2089 LR=0.000100
+[2026-11-27 01:04:44] [INFO] [trainer] [Epoch 10] [Batch 1450] Running Avg Loss=0.2075 LR=0.000100
+[2026-11-27 01:05:00] [INFO] [trainer] [Epoch 10] [Batch 1500] Running Avg Loss=0.2071 LR=0.000100
+[2026-11-27 01:05:16] [INFO] [trainer] [Epoch 10] [Batch 1550] Running Avg Loss=0.2063 LR=0.000100
+[2026-11-27 01:05:24] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 10, step 20500, batch 1572)
+[2026-11-27 01:05:33] [INFO] [trainer] [Epoch 10] [Batch 1600] Running Avg Loss=0.2063 LR=0.000100
+[2026-11-27 01:05:50] [INFO] [trainer] [Epoch 10] [Batch 1650] Running Avg Loss=0.2072 LR=0.000100
+[2026-11-27 01:06:06] [INFO] [trainer] [Epoch 10] [Batch 1700] Running Avg Loss=0.2053 LR=0.000100
+[2026-11-27 01:06:22] [INFO] [trainer] [Epoch 10] [Batch 1750] Running Avg Loss=0.2067 LR=0.000100
+[2026-11-27 01:06:38] [INFO] [trainer] [Epoch 10] [Batch 1800] Running Avg Loss=0.2057 LR=0.000100
+[2026-11-27 01:06:55] [INFO] [trainer] [Epoch 10] [Batch 1850] Running Avg Loss=0.2050 LR=0.000100
+[2026-11-27 01:07:11] [INFO] [trainer] [Epoch 10] [Batch 1900] Running Avg Loss=0.2044 LR=0.000100
+[2026-11-27 01:07:27] [INFO] [trainer] [Epoch 10] [Batch 1950] Running Avg Loss=0.2038 LR=0.000100
+[2026-11-27 01:07:43] [INFO] [trainer] [Epoch 10] [Batch 2000] Running Avg Loss=0.2034 LR=0.000100
+[2026-11-27 01:08:00] [INFO] [trainer] [Epoch 10] [Batch 2050] Running Avg Loss=0.2031 LR=0.000100
+[2026-11-27 01:08:07] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 10, step 21000, batch 2072)
+[2026-11-27 01:08:17] [INFO] [trainer] [Epoch 10] [Batch 2100] Running Avg Loss=0.2028 LR=0.000100
+[2026-11-27 01:08:17] [INFO] [trainer] --- Epoch 10 Summary ---
+[2026-11-27 01:08:17] [INFO] [trainer] Average Train Loss: 0.2028
+[2026-11-27 01:09:03] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 10) ---
+[2026-11-27 01:09:03] [INFO] [trainer] 📈 Average Metrics: loss: 0.2605, ACC: 0.8990, F1_SCORE: 0.8877, EER: 0.1070, minDCF: 0.6681
+[2026-11-27 01:09:03] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.8990, F1_SCORE: 0.8877, EER: 0.1070, minDCF: 0.6681
+[2026-11-27 01:09:03] [INFO] [trainer] --------------------------------------------------
+[2026-11-27 01:09:03] [INFO] [trainer] Early stopping counter: 1/3
+[2026-11-27 01:09:05] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Wav2Vec2_Base_AASIST_E10_20261126_230557/ckpts/latest.pth (epoch 10, step 21030, batch None)

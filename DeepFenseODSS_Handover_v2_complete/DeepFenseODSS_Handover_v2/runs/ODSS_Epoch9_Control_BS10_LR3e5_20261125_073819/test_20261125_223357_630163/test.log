@@ -1,0 +1,7 @@
+[2026-11-25 22:33:59] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/test_20261125_223357_630163/test.log
+[2026-11-25 22:33:59] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/config.yaml
+[2026-11-25 22:33:59] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/best_model.pth
+[2026-11-25 22:33:59] [INFO] [__main__] Using device: cuda
+[2026-11-25 22:34:02] [INFO] [__main__] Successfully loaded model state.
+[2026-11-25 22:34:02] [ERROR] [deepfense.data.detection_dataset] Parquet file not found: D:\DeepFenseData\ODSS\odss_test.parquet
+Please check the path in your configuration.

@@ -1,0 +1,63 @@
+[2026-11-25 07:38:19] [INFO] [train] Experiment directory: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819
+[2026-11-25 07:38:19] [INFO] [train] Logging re-configured successfully. All logs saving to ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\train.log
+
+[2026-11-25 07:38:19] [INFO] [train] Final configuration saved to: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\config.yaml
+[2026-11-25 07:38:28] [INFO] [trainer] Saved rolling checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\ckpts\latest.pth (epoch 8, step 18928, batch None)
+[2026-11-25 07:38:28] [INFO] [trainer] Loaded checkpoint from .\outputs\ODSS_Epoch8_Control_BS10_LR3e5_20261124_191308\best_model.pth
+[2026-11-25 07:38:28] [INFO] [trainer] Trainable parameters: 177,290
+[2026-11-25 07:40:42] [INFO] [trainer] [Epoch 9] [Batch 50] Running Avg Loss=0.4609 LR=0.000030
+[2026-11-25 07:42:23] [INFO] [trainer] Saved rolling checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\ckpts\latest.pth (epoch 9, step 19000, batch 71)
+[2026-11-25 07:44:40] [INFO] [trainer] [Epoch 9] [Batch 100] Running Avg Loss=0.4559 LR=0.000030
+[2026-11-25 07:48:34] [INFO] [trainer] [Epoch 9] [Batch 150] Running Avg Loss=0.4599 LR=0.000030
+[2026-11-25 07:52:30] [INFO] [trainer] [Epoch 9] [Batch 200] Running Avg Loss=0.4603 LR=0.000030
+[2026-11-25 07:56:25] [INFO] [trainer] [Epoch 9] [Batch 250] Running Avg Loss=0.4681 LR=0.000030
+[2026-11-25 08:00:19] [INFO] [trainer] [Epoch 9] [Batch 300] Running Avg Loss=0.4707 LR=0.000030
+[2026-11-25 08:04:14] [INFO] [trainer] [Epoch 9] [Batch 350] Running Avg Loss=0.4777 LR=0.000030
+[2026-11-25 08:08:09] [INFO] [trainer] [Epoch 9] [Batch 400] Running Avg Loss=0.4749 LR=0.000030
+[2026-11-25 08:12:04] [INFO] [trainer] [Epoch 9] [Batch 450] Running Avg Loss=0.4756 LR=0.000030
+[2026-11-25 08:16:00] [INFO] [trainer] [Epoch 9] [Batch 500] Running Avg Loss=0.4766 LR=0.000030
+[2026-11-25 08:19:55] [INFO] [trainer] [Epoch 9] [Batch 550] Running Avg Loss=0.4733 LR=0.000030
+[2026-11-25 08:21:36] [INFO] [trainer] Saved rolling checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\ckpts\latest.pth (epoch 9, step 19500, batch 571)
+[2026-11-25 08:23:54] [INFO] [trainer] [Epoch 9] [Batch 600] Running Avg Loss=0.4734 LR=0.000030
+[2026-11-25 08:27:56] [INFO] [trainer] [Epoch 9] [Batch 650] Running Avg Loss=0.4755 LR=0.000030
+[2026-11-25 08:31:54] [INFO] [trainer] [Epoch 9] [Batch 700] Running Avg Loss=0.4755 LR=0.000030
+[2026-11-25 08:35:51] [INFO] [trainer] [Epoch 9] [Batch 750] Running Avg Loss=0.4745 LR=0.000030
+[2026-11-25 08:39:47] [INFO] [trainer] [Epoch 9] [Batch 800] Running Avg Loss=0.4717 LR=0.000030
+[2026-11-25 08:43:43] [INFO] [trainer] [Epoch 9] [Batch 850] Running Avg Loss=0.4705 LR=0.000030
+[2026-11-25 08:47:38] [INFO] [trainer] [Epoch 9] [Batch 900] Running Avg Loss=0.4711 LR=0.000030
+[2026-11-25 08:51:34] [INFO] [trainer] [Epoch 9] [Batch 950] Running Avg Loss=0.4684 LR=0.000030
+[2026-11-25 08:55:30] [INFO] [trainer] [Epoch 9] [Batch 1000] Running Avg Loss=0.4680 LR=0.000030
+[2026-11-25 08:59:25] [INFO] [trainer] [Epoch 9] [Batch 1050] Running Avg Loss=0.4703 LR=0.000030
+[2026-11-25 09:01:07] [INFO] [trainer] Saved rolling checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\ckpts\latest.pth (epoch 9, step 20000, batch 1071)
+[2026-11-25 09:03:24] [INFO] [trainer] [Epoch 9] [Batch 1100] Running Avg Loss=0.4687 LR=0.000030
+[2026-11-25 09:07:21] [INFO] [trainer] [Epoch 9] [Batch 1150] Running Avg Loss=0.4689 LR=0.000030
+[2026-11-25 09:11:17] [INFO] [trainer] [Epoch 9] [Batch 1200] Running Avg Loss=0.4687 LR=0.000030
+[2026-11-25 09:15:12] [INFO] [trainer] [Epoch 9] [Batch 1250] Running Avg Loss=0.4692 LR=0.000030
+[2026-11-25 09:19:08] [INFO] [trainer] [Epoch 9] [Batch 1300] Running Avg Loss=0.4699 LR=0.000030
+[2026-11-25 09:23:03] [INFO] [trainer] [Epoch 9] [Batch 1350] Running Avg Loss=0.4687 LR=0.000030
+[2026-11-25 09:26:59] [INFO] [trainer] [Epoch 9] [Batch 1400] Running Avg Loss=0.4677 LR=0.000030
+[2026-11-25 09:30:54] [INFO] [trainer] [Epoch 9] [Batch 1450] Running Avg Loss=0.4665 LR=0.000030
+[2026-11-25 09:34:49] [INFO] [trainer] [Epoch 9] [Batch 1500] Running Avg Loss=0.4672 LR=0.000030
+[2026-11-25 09:38:44] [INFO] [trainer] [Epoch 9] [Batch 1550] Running Avg Loss=0.4675 LR=0.000030
+[2026-11-25 09:40:26] [INFO] [trainer] Saved rolling checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\ckpts\latest.pth (epoch 9, step 20500, batch 1571)
+[2026-11-25 09:42:44] [INFO] [trainer] [Epoch 9] [Batch 1600] Running Avg Loss=0.4666 LR=0.000030
+[2026-11-25 09:46:41] [INFO] [trainer] [Epoch 9] [Batch 1650] Running Avg Loss=0.4679 LR=0.000030
+[2026-11-25 09:50:36] [INFO] [trainer] [Epoch 9] [Batch 1700] Running Avg Loss=0.4689 LR=0.000030
+[2026-11-25 09:54:31] [INFO] [trainer] [Epoch 9] [Batch 1750] Running Avg Loss=0.4689 LR=0.000030
+[2026-11-25 09:58:26] [INFO] [trainer] [Epoch 9] [Batch 1800] Running Avg Loss=0.4698 LR=0.000030
+[2026-11-25 10:02:22] [INFO] [trainer] [Epoch 9] [Batch 1850] Running Avg Loss=0.4696 LR=0.000030
+[2026-11-25 10:06:18] [INFO] [trainer] [Epoch 9] [Batch 1900] Running Avg Loss=0.4694 LR=0.000030
+[2026-11-25 10:10:15] [INFO] [trainer] [Epoch 9] [Batch 1950] Running Avg Loss=0.4699 LR=0.000030
+[2026-11-25 10:14:10] [INFO] [trainer] [Epoch 9] [Batch 2000] Running Avg Loss=0.4695 LR=0.000030
+[2026-11-25 10:18:06] [INFO] [trainer] [Epoch 9] [Batch 2050] Running Avg Loss=0.4693 LR=0.000030
+[2026-11-25 10:19:49] [INFO] [trainer] Saved rolling checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\ckpts\latest.pth (epoch 9, step 21000, batch 2071)
+[2026-11-25 10:22:14] [INFO] [trainer] [Epoch 9] [Batch 2100] Running Avg Loss=0.4682 LR=0.000030
+[2026-11-25 10:22:32] [INFO] [trainer] --- Epoch 9 Summary ---
+[2026-11-25 10:22:32] [INFO] [trainer] Average Train Loss: 0.4681
+[2026-11-25 10:35:09] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 9) ---
+[2026-11-25 10:35:09] [INFO] [trainer] 📈 Average Metrics: loss: 0.5482, ACC: 0.7465, F1_SCORE: 0.7327, EER: 0.2617, minDCF: 0.9815
+[2026-11-25 10:35:09] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.7465, F1_SCORE: 0.7327, EER: 0.2617, minDCF: 0.9815
+[2026-11-25 10:35:09] [INFO] [trainer] --------------------------------------------------
+[2026-11-25 10:35:11] [INFO] [trainer] Saved checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\ckpts\ckpt_epoch009_step021031.pth
+[2026-11-25 10:35:14] [INFO] [trainer] Saved BEST checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\best_model.pth
+[2026-11-25 10:35:17] [INFO] [trainer] Saved rolling checkpoint: ./outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\ckpts\latest.pth (epoch 9, step 21031, batch None)

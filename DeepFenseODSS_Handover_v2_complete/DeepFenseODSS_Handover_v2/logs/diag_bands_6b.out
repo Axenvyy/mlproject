@@ -1,0 +1,88 @@
+processed 500
+processed 1000
+processed 1500
+processed 2000
+processed 2500
+processed 3000
+processed 3500
+processed 4000
+duration AUC: 0.4141
+
+per-band AUC (mean over time) vs bonafide:
+  band  0: mean AUC 0.492  std AUC 0.322
+  band  1: mean AUC 0.491  std AUC 0.367
+  band  2: mean AUC 0.497  std AUC 0.394
+  band  3: mean AUC 0.491  std AUC 0.443
+  band  4: mean AUC 0.464  std AUC 0.474
+  band  5: mean AUC 0.482  std AUC 0.471
+  band  6: mean AUC 0.465  std AUC 0.456
+  band  7: mean AUC 0.474  std AUC 0.483
+  band  8: mean AUC 0.475  std AUC 0.499
+  band  9: mean AUC 0.462  std AUC 0.491
+  band 10: mean AUC 0.468  std AUC 0.484
+  band 11: mean AUC 0.467  std AUC 0.485
+  band 12: mean AUC 0.477  std AUC 0.502
+  band 13: mean AUC 0.466  std AUC 0.516
+  band 14: mean AUC 0.475  std AUC 0.506
+  band 15: mean AUC 0.475  std AUC 0.486
+  band 16: mean AUC 0.476  std AUC 0.484
+  band 17: mean AUC 0.467  std AUC 0.492
+  band 18: mean AUC 0.461  std AUC 0.494
+  band 19: mean AUC 0.477  std AUC 0.499
+  band 20: mean AUC 0.466  std AUC 0.506
+  band 21: mean AUC 0.489  std AUC 0.505
+  band 22: mean AUC 0.460  std AUC 0.512
+  band 23: mean AUC 0.467  std AUC 0.518
+  band 24: mean AUC 0.464  std AUC 0.527
+  band 25: mean AUC 0.479  std AUC 0.532
+  band 26: mean AUC 0.467  std AUC 0.534
+  band 27: mean AUC 0.472  std AUC 0.527
+  band 28: mean AUC 0.464  std AUC 0.523
+  band 29: mean AUC 0.472  std AUC 0.515
+  band 30: mean AUC 0.472  std AUC 0.514
+  band 31: mean AUC 0.466  std AUC 0.517
+  band 32: mean AUC 0.479  std AUC 0.511
+  band 33: mean AUC 0.487  std AUC 0.518
+  band 34: mean AUC 0.483  std AUC 0.521
+  band 35: mean AUC 0.470  std AUC 0.524
+  band 36: mean AUC 0.483  std AUC 0.527
+  band 37: mean AUC 0.488  std AUC 0.532
+  band 38: mean AUC 0.478  std AUC 0.526
+  band 39: mean AUC 0.484  std AUC 0.517
+  band 40: mean AUC 0.481  std AUC 0.524
+  band 41: mean AUC 0.472  std AUC 0.533
+  band 42: mean AUC 0.486  std AUC 0.526
+  band 43: mean AUC 0.479  std AUC 0.514
+  band 44: mean AUC 0.472  std AUC 0.513
+  band 45: mean AUC 0.489  std AUC 0.523
+  band 46: mean AUC 0.482  std AUC 0.538
+  band 47: mean AUC 0.488  std AUC 0.536
+  band 48: mean AUC 0.485  std AUC 0.519
+  band 49: mean AUC 0.486  std AUC 0.523
+  band 50: mean AUC 0.467  std AUC 0.525
+  band 51: mean AUC 0.474  std AUC 0.500
+  band 52: mean AUC 0.482  std AUC 0.496
+  band 53: mean AUC 0.497  std AUC 0.499
+  band 54: mean AUC 0.502  std AUC 0.485
+  band 55: mean AUC 0.517  std AUC 0.474
+  band 56: mean AUC 0.490  std AUC 0.480
+  band 57: mean AUC 0.493  std AUC 0.490
+  band 58: mean AUC 0.497  std AUC 0.493
+  band 59: mean AUC 0.504  std AUC 0.500
+  band 60: mean AUC 0.511  std AUC 0.503
+  band 61: mean AUC 0.495  std AUC 0.488
+  band 62: mean AUC 0.500  std AUC 0.484
+  band 63: mean AUC 0.504  std AUC 0.490
+
+phase |.| per-band AUC:
+  0.53 0.51 0.48 0.47 0.47 0.47 0.47 0.48 0.48 0.47 0.47 0.47 0.49 0.50 0.50 0.49 0.48 0.48 0.48 0.49 0.49 0.50 0.51 0.51 0.52 0.52 0.52 0.51 0.50 0.50 0.50 0.50 0.50 0.50 0.51 0.51 0.50 0.52 0.52 0.51 0.51 0.52 0.51 0.50 0.50 0.51 0.53 0.52 0.50 0.51 0.51 0.50 0.50 0.50 0.49 0.48 0.49 0.50 0.49 0.50 0.51 0.49 0.49 0.50
+
+mean log-mel spectrum by label (first 16 bands):
+  bona: [-0.0, 0.0, 0.0, 0.0, -0.0, 0.0, -0.0, -0.0, 0.0, -0.0, -0.0, 0.0, 0.0, -0.0, 0.0, 0.0]
+  spoof: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  diff: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+mean log-mel spectrum by label (last 16 bands):
+  bona: [-0.0, 0.0, -0.0, -0.0, 0.0, 0.0, -0.0, 0.0, -0.0, -0.0, -0.0, -0.0, 0.0, -0.0, -0.0, -0.0]
+  spoof: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.0, -0.0, 0.0, 0.0, -0.0, -0.0, 0.0, 0.0, 0.0, -0.0]
+  diff: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.0, -0.0, 0.0, 0.0, 0.0, -0.0, 0.0, 0.0, 0.0, 0.0]
+wrote /home/arch/deepfense-local/logs/diag_bands_6b.json

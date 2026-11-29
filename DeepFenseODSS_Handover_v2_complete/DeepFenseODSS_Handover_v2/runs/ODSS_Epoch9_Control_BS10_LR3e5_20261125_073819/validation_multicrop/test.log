@@ -1,0 +1,13 @@
+[2026-11-25 11:39:46] [INFO] [__main__] Test logging configured. Log file: outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\validation_multicrop\test.log
+[2026-11-25 11:39:46] [INFO] [__main__] Loading config from: outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\config.yaml
+[2026-11-25 11:39:46] [INFO] [__main__] Loading checkpoint from: outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\best_model.pth
+[2026-11-25 11:39:46] [INFO] [__main__] Using device: cuda
+[2026-11-25 11:39:55] [INFO] [__main__] Successfully loaded model state.
+[2026-11-25 11:39:55] [INFO] [__main__] Val dataloader built successfully.
+[2026-11-25 11:39:55] [INFO] [__main__] Starting evaluation on the val set...
+[2026-11-25 11:58:00] [INFO] [__main__] Saving per-dataset predictions to: outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\validation_multicrop\results\predictions
+[2026-11-25 11:58:01] [INFO] [__main__] --- Test Results ---
+[2026-11-25 11:58:01] [INFO] [__main__] 📈 Overall Metrics: loss: 0.5136, ACC: 0.7673, F1_SCORE: 0.7520, EER: 0.2411, minDCF: 0.9805
+[2026-11-25 11:58:01] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.7673, F1_SCORE: 0.7520, EER: 0.2411, minDCF: 0.9805
+[2026-11-25 11:58:01] [INFO] [__main__] ------------------------
+[2026-11-25 11:58:01] [INFO] [__main__] Val results successfully saved to: outputs\ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819\validation_multicrop\results.json

@@ -1,0 +1,11 @@
+{
+  "diagnostic": "in-sample; not independently validated",
+  "split": "test",
+  "checkpoint": "/home/arch/Documents/DeepFenseODSS/outputs/ODSS_WavLM_Base_AASIST_E10_20261125_225946/best_model.pth",
+  "rule": "score > threshold",
+  "threshold": -0.84188513,
+  "spoof_accepted": 141,
+  "spoof_total": 2831,
+  "genuine_rejected": 253,
+  "genuine_total": 1655
+}

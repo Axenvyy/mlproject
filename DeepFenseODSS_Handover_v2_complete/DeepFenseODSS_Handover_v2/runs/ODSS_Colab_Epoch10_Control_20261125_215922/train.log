@@ -1,0 +1,62 @@
+[2026-11-25 21:59:22] [INFO] [train] Experiment directory: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922
+[2026-11-25 21:59:22] [INFO] [train] Logging re-configured successfully. All logs saving to /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/train.log
+
+[2026-11-25 21:59:22] [INFO] [train] Final configuration saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/config.yaml
+[2026-11-25 21:59:28] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/ckpts/latest.pth (epoch 9, step 21031, batch None)
+[2026-11-25 21:59:28] [INFO] [trainer] Loaded checkpoint from /home/arch/Documents/DeepFenseODSS/ODSS_Epoch9_Control_BS10_LR3e5_20261125_073819/best_model.pth
+[2026-11-25 21:59:28] [INFO] [trainer] Trainable parameters: 177,290
+[2026-11-25 21:59:44] [INFO] [trainer] [Epoch 10] [Batch 50] Running Avg Loss=0.4202 LR=0.000030
+[2026-11-25 22:00:00] [INFO] [trainer] [Epoch 10] [Batch 100] Running Avg Loss=0.4386 LR=0.000030
+[2026-11-25 22:00:16] [INFO] [trainer] [Epoch 10] [Batch 150] Running Avg Loss=0.4385 LR=0.000030
+[2026-11-25 22:00:32] [INFO] [trainer] [Epoch 10] [Batch 200] Running Avg Loss=0.4585 LR=0.000030
+[2026-11-25 22:00:48] [INFO] [trainer] [Epoch 10] [Batch 250] Running Avg Loss=0.4616 LR=0.000030
+[2026-11-25 22:01:04] [INFO] [trainer] [Epoch 10] [Batch 300] Running Avg Loss=0.4602 LR=0.000030
+[2026-11-25 22:01:19] [INFO] [trainer] [Epoch 10] [Batch 350] Running Avg Loss=0.4614 LR=0.000030
+[2026-11-25 22:01:35] [INFO] [trainer] [Epoch 10] [Batch 400] Running Avg Loss=0.4621 LR=0.000030
+[2026-11-25 22:01:51] [INFO] [trainer] [Epoch 10] [Batch 450] Running Avg Loss=0.4595 LR=0.000030
+[2026-11-25 22:01:58] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/ckpts/latest.pth (epoch 10, step 21500, batch 468)
+[2026-11-25 22:02:08] [INFO] [trainer] [Epoch 10] [Batch 500] Running Avg Loss=0.4601 LR=0.000030
+[2026-11-25 22:02:24] [INFO] [trainer] [Epoch 10] [Batch 550] Running Avg Loss=0.4596 LR=0.000030
+[2026-11-25 22:02:40] [INFO] [trainer] [Epoch 10] [Batch 600] Running Avg Loss=0.4596 LR=0.000030
+[2026-11-25 22:02:56] [INFO] [trainer] [Epoch 10] [Batch 650] Running Avg Loss=0.4610 LR=0.000030
+[2026-11-25 22:03:12] [INFO] [trainer] [Epoch 10] [Batch 700] Running Avg Loss=0.4613 LR=0.000030
+[2026-11-25 22:03:28] [INFO] [trainer] [Epoch 10] [Batch 750] Running Avg Loss=0.4598 LR=0.000030
+[2026-11-25 22:03:44] [INFO] [trainer] [Epoch 10] [Batch 800] Running Avg Loss=0.4582 LR=0.000030
+[2026-11-25 22:04:00] [INFO] [trainer] [Epoch 10] [Batch 850] Running Avg Loss=0.4569 LR=0.000030
+[2026-11-25 22:04:16] [INFO] [trainer] [Epoch 10] [Batch 900] Running Avg Loss=0.4551 LR=0.000030
+[2026-11-25 22:04:32] [INFO] [trainer] [Epoch 10] [Batch 950] Running Avg Loss=0.4558 LR=0.000030
+[2026-11-25 22:04:38] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/ckpts/latest.pth (epoch 10, step 22000, batch 968)
+[2026-11-25 22:04:48] [INFO] [trainer] [Epoch 10] [Batch 1000] Running Avg Loss=0.4548 LR=0.000030
+[2026-11-25 22:05:04] [INFO] [trainer] [Epoch 10] [Batch 1050] Running Avg Loss=0.4543 LR=0.000030
+[2026-11-25 22:05:20] [INFO] [trainer] [Epoch 10] [Batch 1100] Running Avg Loss=0.4545 LR=0.000030
+[2026-11-25 22:05:36] [INFO] [trainer] [Epoch 10] [Batch 1150] Running Avg Loss=0.4573 LR=0.000030
+[2026-11-25 22:05:52] [INFO] [trainer] [Epoch 10] [Batch 1200] Running Avg Loss=0.4576 LR=0.000030
+[2026-11-25 22:06:08] [INFO] [trainer] [Epoch 10] [Batch 1250] Running Avg Loss=0.4582 LR=0.000030
+[2026-11-25 22:06:24] [INFO] [trainer] [Epoch 10] [Batch 1300] Running Avg Loss=0.4581 LR=0.000030
+[2026-11-25 22:06:40] [INFO] [trainer] [Epoch 10] [Batch 1350] Running Avg Loss=0.4585 LR=0.000030
+[2026-11-25 22:06:56] [INFO] [trainer] [Epoch 10] [Batch 1400] Running Avg Loss=0.4580 LR=0.000030
+[2026-11-25 22:07:12] [INFO] [trainer] [Epoch 10] [Batch 1450] Running Avg Loss=0.4572 LR=0.000030
+[2026-11-25 22:07:18] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/ckpts/latest.pth (epoch 10, step 22500, batch 1468)
+[2026-11-25 22:07:29] [INFO] [trainer] [Epoch 10] [Batch 1500] Running Avg Loss=0.4581 LR=0.000030
+[2026-11-25 22:07:45] [INFO] [trainer] [Epoch 10] [Batch 1550] Running Avg Loss=0.4576 LR=0.000030
+[2026-11-25 22:08:01] [INFO] [trainer] [Epoch 10] [Batch 1600] Running Avg Loss=0.4575 LR=0.000030
+[2026-11-25 22:08:17] [INFO] [trainer] [Epoch 10] [Batch 1650] Running Avg Loss=0.4574 LR=0.000030
+[2026-11-25 22:08:33] [INFO] [trainer] [Epoch 10] [Batch 1700] Running Avg Loss=0.4574 LR=0.000030
+[2026-11-25 22:08:49] [INFO] [trainer] [Epoch 10] [Batch 1750] Running Avg Loss=0.4582 LR=0.000030
+[2026-11-25 22:09:05] [INFO] [trainer] [Epoch 10] [Batch 1800] Running Avg Loss=0.4588 LR=0.000030
+[2026-11-25 22:09:21] [INFO] [trainer] [Epoch 10] [Batch 1850] Running Avg Loss=0.4586 LR=0.000030
+[2026-11-25 22:09:37] [INFO] [trainer] [Epoch 10] [Batch 1900] Running Avg Loss=0.4587 LR=0.000030
+[2026-11-25 22:09:53] [INFO] [trainer] [Epoch 10] [Batch 1950] Running Avg Loss=0.4590 LR=0.000030
+[2026-11-25 22:09:59] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/ckpts/latest.pth (epoch 10, step 23000, batch 1968)
+[2026-11-25 22:10:09] [INFO] [trainer] [Epoch 10] [Batch 2000] Running Avg Loss=0.4582 LR=0.000030
+[2026-11-25 22:10:25] [INFO] [trainer] [Epoch 10] [Batch 2050] Running Avg Loss=0.4579 LR=0.000030
+[2026-11-25 22:10:41] [INFO] [trainer] [Epoch 10] [Batch 2100] Running Avg Loss=0.4574 LR=0.000030
+[2026-11-25 22:10:42] [INFO] [trainer] --- Epoch 10 Summary ---
+[2026-11-25 22:10:42] [INFO] [trainer] Average Train Loss: 0.4574
+[2026-11-25 22:11:27] [INFO] [trainer] --- 🏁 End-of-Epoch Validation (Epoch 10) ---
+[2026-11-25 22:11:27] [INFO] [trainer] 📈 Average Metrics: loss: 0.5128, ACC: 0.7671, F1_SCORE: 0.7459, EER: 0.2459, minDCF: 0.9282
+[2026-11-25 22:11:27] [INFO] [trainer] 📊 Dataset 'ODSS': ACC: 0.7671, F1_SCORE: 0.7459, EER: 0.2459, minDCF: 0.9282
+[2026-11-25 22:11:27] [INFO] [trainer] --------------------------------------------------
+[2026-11-25 22:11:27] [INFO] [trainer] Saved checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/ckpts/ckpt_epoch010_step023134.pth
+[2026-11-25 22:11:27] [INFO] [trainer] Saved BEST checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/best_model.pth
+[2026-11-25 22:11:29] [INFO] [trainer] Saved rolling checkpoint: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/ckpts/latest.pth (epoch 10, step 23134, batch None)

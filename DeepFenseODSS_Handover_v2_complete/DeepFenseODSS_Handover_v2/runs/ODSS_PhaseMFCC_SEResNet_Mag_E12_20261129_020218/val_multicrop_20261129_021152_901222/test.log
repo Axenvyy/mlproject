@@ -1,0 +1,13 @@
+[2026-11-29 02:11:54] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/val_multicrop_20261129_021152_901222/test.log
+[2026-11-29 02:11:54] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/config.yaml
+[2026-11-29 02:11:54] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/best_model.pth
+[2026-11-29 02:11:54] [INFO] [__main__] Using device: cuda
+[2026-11-29 02:11:55] [INFO] [__main__] Successfully loaded model state.
+[2026-11-29 02:11:55] [INFO] [__main__] Val dataloader built successfully.
+[2026-11-29 02:11:55] [INFO] [__main__] Starting evaluation on the val set...
+[2026-11-29 02:12:00] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/val_multicrop_20261129_021152_901222/results/predictions
+[2026-11-29 02:12:01] [INFO] [__main__] --- Test Results ---
+[2026-11-29 02:12:01] [INFO] [__main__] 📈 Overall Metrics: loss: 0.0379, ACC: 0.9869, F1_SCORE: 0.9860, EER: 0.0109, minDCF: 0.1102
+[2026-11-29 02:12:01] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.9869, F1_SCORE: 0.9860, EER: 0.0109, minDCF: 0.1102
+[2026-11-29 02:12:01] [INFO] [__main__] ------------------------
+[2026-11-29 02:12:01] [INFO] [__main__] Val results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/val_multicrop_20261129_021152_901222/results.json

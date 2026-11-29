@@ -1,0 +1,11 @@
+{
+  "diagnostic": "in-sample; not independently validated",
+  "split": "test",
+  "checkpoint": "/home/arch/Documents/DeepFenseODSS/outputs/ODSS_Colab_Epoch10_Control_20261125_215922/best_model.pth",
+  "rule": "score > threshold",
+  "threshold": 1.30728763,
+  "spoof_accepted": 141,
+  "spoof_total": 2831,
+  "genuine_rejected": 1025,
+  "genuine_total": 1655
+}

@@ -1,0 +1,11 @@
+{
+  "diagnostic": "in-sample; not independently validated",
+  "split": "val",
+  "checkpoint": "/home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/best_model.pth",
+  "rule": "score > threshold",
+  "threshold": 2.07694459,
+  "spoof_accepted": 82,
+  "spoof_total": 1655,
+  "genuine_rejected": 17,
+  "genuine_total": 1655
+}

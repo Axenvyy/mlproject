@@ -127,7 +127,15 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", type=str, required=True, help="Path to YAML config")
     parser.add_argument("--resume", type=str, default=None, help="Resume from checkpoint")
+    parser.add_argument(
+        "--resume-learning-rate",
+        type=float,
+        default=None,
+        help="Override the optimizer learning rate after resuming (no scheduler)",
+    )
     args = parser.parse_args()
+    if args.resume_learning_rate is not None and not args.resume:
+        parser.error("--resume-learning-rate requires --resume")
 
     ddp = setup_distributed()
     rank = get_rank()
@@ -181,6 +189,10 @@ def main():
 
     train_cfg = OmegaConf.to_container(cfg.data.train, resolve=True)
     val_cfg = OmegaConf.to_container(cfg.data.val, resolve=True)
+    train_cfg["seed"] = cfg.get("seed", 42)
+    train_cfg["resume_enabled"] = bool(
+        cfg.training.get("checkpoint_every_steps", 0)
+    )
 
     if ddp:
         train_cfg["distributed"] = True
@@ -231,7 +243,12 @@ def main():
     )
 
     if args.resume:
-        trainer.load_checkpoint(args.resume)
+        if args.resume_learning_rate is None:
+            trainer.load_checkpoint(args.resume)
+        else:
+            trainer.load_checkpoint(
+                args.resume, learning_rate=args.resume_learning_rate
+            )
 
     trainer.train()
 

@@ -1,0 +1,99 @@
+exp_name: "ODSS_Epoch7_Noise_BS10_LR3e5"
+output_dir: "./outputs"
+seed: 42
+
+data:
+  sampling_rate: 16000
+  label_map:
+    bonafide: 1
+    spoof: 0
+  train:
+    dataset_type: "StandardDataset"
+    dataset_names: ["ODSS"]
+    parquet_files: ['D:\DeepFenseData\ODSS\odss_train.parquet']
+    root_dir: 'C:\Users\91991\mlproject\deepfense-framework\downloaded_datasets\odss\odss'
+    batch_size: 10
+    shuffle: true
+    num_workers: 4
+    base_transform:
+      - type: "pad"
+        max_len: 64600
+        random_pad: true
+        pad_type: "repeat"
+    augment_transform:
+      - type: "audiomentations"
+        sample_rate: 16000
+        p: 0.5
+        transforms:
+          - type: "AddGaussianNoise"
+            min_amplitude: 0.001
+            max_amplitude: 0.015
+            p: 1.0
+  val:
+    dataset_type: "StandardDataset"
+    dataset_names: ["ODSS"]
+    parquet_files: ['D:\DeepFenseData\ODSS\odss_val.parquet']
+    root_dir: 'C:\Users\91991\mlproject\deepfense-framework\downloaded_datasets\odss\odss'
+    batch_size: 8
+    shuffle: false
+    num_workers: 4
+    base_transform:
+      - type: "pad"
+        max_len: 64600
+        random_pad: false
+        pad_type: "repeat"
+  test:
+    dataset_type: "StandardDataset"
+    dataset_names: ["ODSS"]
+    parquet_files: ['D:\DeepFenseData\ODSS\odss_test.parquet']
+    root_dir: 'C:\Users\91991\mlproject\deepfense-framework\downloaded_datasets\odss\odss'
+    batch_size: 8
+    shuffle: false
+    num_workers: 4
+    base_transform:
+      - type: "pad"
+        max_len: 64600
+        random_pad: false
+        pad_type: "repeat"
+
+model:
+  type: "StandardDetector"
+  frontend:
+    type: "wav2vec2"
+    args:
+      source: "huggingface"
+      ckpt_path: "facebook/wav2vec2-base"
+      freeze: true
+  backend:
+    type: "Nes2Net"
+    args:
+      input_dim: 768
+      pool: mean
+  loss:
+    - type: "CrossEntropy"
+      weight: 1.0
+      embedding_dim: 768
+      n_classes: 2
+      class_weights: [0.79, 1.43]
+
+training:
+  trainer: "StandardTrainer"
+  epochs: 7
+  device: "cuda"
+  batch_log_interval: 50
+  checkpoint_every_steps: 500
+  eval_every_epochs: 1
+  monitor_metric: "EER"
+  monitor_mode: "min"
+  optimizer:
+    type: "adam"
+    lr: 0.00003
+    weight_decay: 0.0001
+  metrics:
+    ACC: {}
+    F1_SCORE: {}
+    EER: {}
+    minDCF:
+      Pspoof: 0.05
+      Cmiss: 1
+      Cfa: 1

@@ -1,0 +1,13 @@
+[2026-11-26 01:08:19] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_WavLM_Base_AASIST_E10_20261125_225946/val_singlecrop_20261126_010817_313111/test.log
+[2026-11-26 01:08:19] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_WavLM_Base_AASIST_E10_20261125_225946/config.yaml
+[2026-11-26 01:08:19] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_WavLM_Base_AASIST_E10_20261125_225946/best_model.pth
+[2026-11-26 01:08:19] [INFO] [__main__] Using device: cuda
+[2026-11-26 01:08:23] [INFO] [__main__] Successfully loaded model state.
+[2026-11-26 01:08:23] [INFO] [__main__] Val dataloader built successfully.
+[2026-11-26 01:08:23] [INFO] [__main__] Starting evaluation on the val set...
+[2026-11-26 01:09:41] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_WavLM_Base_AASIST_E10_20261125_225946/val_singlecrop_20261126_010817_313111/results/predictions
+[2026-11-26 01:09:41] [INFO] [__main__] --- Test Results ---
+[2026-11-26 01:09:41] [INFO] [__main__] 📈 Overall Metrics: loss: 0.2502, ACC: 0.8852, F1_SCORE: 0.8690, EER: 0.0942, minDCF: 0.4771
+[2026-11-26 01:09:41] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.8852, F1_SCORE: 0.8690, EER: 0.0942, minDCF: 0.4771
+[2026-11-26 01:09:41] [INFO] [__main__] ------------------------
+[2026-11-26 01:09:41] [INFO] [__main__] Val results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_WavLM_Base_AASIST_E10_20261125_225946/val_singlecrop_20261126_010817_313111/results.json

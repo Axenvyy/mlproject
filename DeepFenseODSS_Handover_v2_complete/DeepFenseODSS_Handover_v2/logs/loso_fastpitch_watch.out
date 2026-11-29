@@ -1,0 +1,2 @@
+watching exp=ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12 pid=25074 -> /home/arch/Documents/DeepFenseODSS/docs/PROGRESS_loso_generalization.md
+log: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/train.log

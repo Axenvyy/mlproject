@@ -34,6 +34,7 @@ plugins:
 
 nav:
   - Home: index.md
+  - ODSS Study: odss_study.md
   - Getting Started:
     - Installation: 01_installation.md
     - Quick Start: 02_quickstart.md
@@ -43,6 +44,8 @@ nav:
     - Configuration: 05_configuration.md
     - Library Usage: 06_library_usage.md
     - HuggingFace Hub: 07_huggingface_hub.md
+    - Dataset Setup and Running: dataset_setup_and_running.md
+    - Project Journal and Runbook: journal.md
     - Pipeline Flow: pipeline_flow.md
     - Data Transforms: data_transforms.md
     - CLI: cli_reference.md

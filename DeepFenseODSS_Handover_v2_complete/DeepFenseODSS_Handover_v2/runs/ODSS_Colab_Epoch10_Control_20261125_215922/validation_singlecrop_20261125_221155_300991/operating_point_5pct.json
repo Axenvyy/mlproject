@@ -1,0 +1,9 @@
+{
+  "diagnostic": "in-sample; not independently validated",
+  "rule": "score > threshold",
+  "threshold": 1.23601932,
+  "spoof_accepted": 142,
+  "spoof_total": 2858,
+  "genuine_rejected": 971,
+  "genuine_total": 1655
+}

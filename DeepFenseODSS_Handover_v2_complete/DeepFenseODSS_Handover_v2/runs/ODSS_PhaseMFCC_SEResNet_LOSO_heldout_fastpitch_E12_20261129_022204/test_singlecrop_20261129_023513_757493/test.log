@@ -1,0 +1,13 @@
+[2026-11-29 02:35:15] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/test_singlecrop_20261129_023513_757493/test.log
+[2026-11-29 02:35:15] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/config.yaml
+[2026-11-29 02:35:15] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/best_model.pth
+[2026-11-29 02:35:15] [INFO] [__main__] Using device: cuda
+[2026-11-29 02:35:15] [INFO] [__main__] Successfully loaded model state.
+[2026-11-29 02:35:15] [INFO] [__main__] Test dataloader built successfully.
+[2026-11-29 02:35:15] [INFO] [__main__] Starting evaluation on the test set...
+[2026-11-29 02:35:18] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/test_singlecrop_20261129_023513_757493/results/predictions
+[2026-11-29 02:35:18] [INFO] [__main__] --- Test Results ---
+[2026-11-29 02:35:18] [INFO] [__main__] 📈 Overall Metrics: loss: 0.9331, ACC: 0.7436, F1_SCORE: 0.6875, EER: 0.0986, minDCF: 0.4860
+[2026-11-29 02:35:18] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.7436, F1_SCORE: 0.6875, EER: 0.0986, minDCF: 0.4860
+[2026-11-29 02:35:18] [INFO] [__main__] ------------------------
+[2026-11-29 02:35:18] [INFO] [__main__] Test results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_LOSO_heldout_fastpitch_E12_20261129_022204/test_singlecrop_20261129_023513_757493/results.json

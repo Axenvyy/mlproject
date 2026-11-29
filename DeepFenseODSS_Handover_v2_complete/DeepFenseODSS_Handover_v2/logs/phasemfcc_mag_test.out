@@ -1,0 +1,41 @@
+[2026-11-29 02:12:04] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/test_singlecrop_20261129_021203_069527/test.log
+[2026-11-29 02:12:04] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/config.yaml
+[2026-11-29 02:12:04] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/best_model.pth
+[2026-11-29 02:12:05] [INFO] [__main__] Using device: cuda
+[2026-11-29 02:12:05] [INFO] [__main__] Successfully loaded model state.
+[2026-11-29 02:12:05] [INFO] [__main__] Test dataloader built successfully.
+[2026-11-29 02:12:05] [INFO] [__main__] Starting evaluation on the test set...
+Testing:   0%|          | 0/281 [00:00<?, ?it/s]Testing:   0%|          | 1/281 [00:00<01:34,  2.96it/s]Testing:   3%|▎         | 8/281 [00:00<00:12, 22.52it/s]Testing:   5%|▌         | 15/281 [00:00<00:07, 35.96it/s]Testing:   8%|▊         | 23/281 [00:00<00:05, 47.12it/s]Testing:  11%|█         | 31/281 [00:00<00:04, 54.90it/s]Testing:  14%|█▍        | 39/281 [00:00<00:04, 59.74it/s]Testing:  16%|█▋        | 46/281 [00:00<00:03, 62.62it/s]Testing:  19%|█▉        | 54/281 [00:01<00:03, 65.03it/s]Testing:  22%|██▏       | 62/281 [00:01<00:03, 67.31it/s]Testing:  25%|██▍       | 70/281 [00:01<00:03, 68.99it/s]Testing:  28%|██▊       | 78/281 [00:01<00:02, 69.11it/s]Testing:  31%|███       | 86/281 [00:01<00:02, 69.89it/s]Testing:  33%|███▎      | 94/281 [00:01<00:02, 69.52it/s]Testing:  36%|███▋      | 102/281 [00:01<00:02, 68.98it/s]Testing:  39%|███▉      | 110/281 [00:01<00:02, 69.95it/s]Testing:  42%|████▏     | 118/281 [00:02<00:02, 70.37it/s]Testing:  45%|████▍     | 126/281 [00:02<00:02, 70.98it/s]Testing:  48%|████▊     | 134/281 [00:02<00:02, 71.03it/s]Testing:  51%|█████     | 142/281 [00:02<00:01, 71.28it/s]Testing:  53%|█████▎    | 150/281 [00:02<00:01, 71.35it/s]Testing:  56%|█████▌    | 158/281 [00:02<00:01, 70.74it/s]Testing:  59%|█████▉    | 166/281 [00:02<00:01, 71.51it/s]Testing:  62%|██████▏   | 174/281 [00:02<00:01, 71.42it/s]Testing:  65%|██████▍   | 182/281 [00:02<00:01, 71.28it/s]Testing:  68%|██████▊   | 190/281 [00:03<00:01, 71.74it/s]Testing:  70%|███████   | 198/281 [00:03<00:01, 71.71it/s]Testing:  73%|███████▎  | 206/281 [00:03<00:01, 72.03it/s]Testing:  76%|███████▌  | 214/281 [00:03<00:00, 72.02it/s]Testing:  79%|███████▉  | 222/281 [00:03<00:00, 71.46it/s]Testing:  82%|████████▏ | 230/281 [00:03<00:00, 71.21it/s]Testing:  85%|████████▍ | 238/281 [00:03<00:00, 70.77it/s]Testing:  88%|████████▊ | 246/281 [00:03<00:00, 71.16it/s]Testing:  90%|█████████ | 254/281 [00:03<00:00, 71.79it/s]Testing:  93%|█████████▎| 262/281 [00:04<00:00, 72.22it/s]Testing:  96%|█████████▌| 270/281 [00:04<00:00, 71.37it/s]Testing:  99%|█████████▉| 278/281 [00:04<00:00, 71.86it/s]Testing: 100%|██████████| 281/281 [00:04<00:00, 65.50it/s]
+[2026-11-29 02:12:09] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/test_singlecrop_20261129_021203_069527/results/predictions
+[2026-11-29 02:12:09] [INFO] [__main__] --- Test Results ---
+[2026-11-29 02:12:09] [INFO] [__main__] 📈 Overall Metrics: loss: 0.0709, ACC: 0.9737, F1_SCORE: 0.9721, EER: 0.0132, minDCF: 0.0738
+[2026-11-29 02:12:09] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.9737, F1_SCORE: 0.9721, EER: 0.0132, minDCF: 0.0738
+[2026-11-29 02:12:09] [INFO] [__main__] ------------------------
+[2026-11-29 02:12:09] [INFO] [__main__] Test results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/test_singlecrop_20261129_021203_069527/results.json
+singlecrop {"loss": 0.07087090309041774, "ACC": 0.9736959429335711, "F1_SCORE": 0.9721091867685714, "EER": 0.013181319038995321, "minDCF": 0.07382614365553573, "ODSS": {"ACC": 0.9736959429335711, "F1_SCORE": 0.9721091867685714, "EER": 0.013181319038995321, "minDCF": 0.07382614365553573}}
+{
+  "results": {
+    "loss": 0.07087090309041774,
+    "ACC": 0.9736959429335711,
+    "F1_SCORE": 0.9721091867685714,
+    "EER": 0.013181319038995321,
+    "minDCF": 0.07382614365553573,
+    "ODSS": {
+      "ACC": 0.9736959429335711,
+      "F1_SCORE": 0.9721091867685714,
+      "EER": 0.013181319038995321,
+      "minDCF": 0.07382614365553573
+    }
+  },
+  "operating_point_5pct": {
+    "diagnostic": "in-sample; not independently validated",
+    "split": "test",
+    "checkpoint": "/home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Mag_E12_20261129_020218/best_model.pth",
+    "rule": "score > threshold",
+    "threshold": -0.60449527,
+    "spoof_accepted": 141,
+    "spoof_total": 2831,
+    "genuine_rejected": 3,
+    "genuine_total": 1655
+  }
+}

@@ -1,0 +1,13 @@
+[2026-11-29 02:02:10] [INFO] [__main__] Test logging configured. Log file: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/test_singlecrop_20261129_020208_426562/test.log
+[2026-11-29 02:02:10] [INFO] [__main__] Loading config from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/config.yaml
+[2026-11-29 02:02:10] [INFO] [__main__] Loading checkpoint from: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/best_model.pth
+[2026-11-29 02:02:10] [INFO] [__main__] Using device: cuda
+[2026-11-29 02:02:10] [INFO] [__main__] Successfully loaded model state.
+[2026-11-29 02:02:10] [INFO] [__main__] Test dataloader built successfully.
+[2026-11-29 02:02:10] [INFO] [__main__] Starting evaluation on the test set...
+[2026-11-29 02:02:14] [INFO] [__main__] Saving per-dataset predictions to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/test_singlecrop_20261129_020208_426562/results/predictions
+[2026-11-29 02:02:15] [INFO] [__main__] --- Test Results ---
+[2026-11-29 02:02:15] [INFO] [__main__] 📈 Overall Metrics: loss: 0.0261, ACC: 0.9920, F1_SCORE: 0.9914, EER: 0.0085, minDCF: 0.0427
+[2026-11-29 02:02:15] [INFO] [__main__] 📊 Dataset 'ODSS': ACC: 0.9920, F1_SCORE: 0.9914, EER: 0.0085, minDCF: 0.0427
+[2026-11-29 02:02:15] [INFO] [__main__] ------------------------
+[2026-11-29 02:02:15] [INFO] [__main__] Test results successfully saved to: /home/arch/Documents/DeepFenseODSS/outputs/ODSS_PhaseMFCC_SEResNet_Phase_E12_20261129_014717/test_singlecrop_20261129_020208_426562/results.json

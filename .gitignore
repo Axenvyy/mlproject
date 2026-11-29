@@ -81,8 +81,10 @@ deepfense/config/experiments/batch*/
 deepfense/config/experiments/FakeMusicCaps/
 deepfense/config/experiments/ADD23/
 
-# Data files (not source)
+# Data files
+/data/
 *.xlsx
+*.wav
 
 # Generated parquet metadata (regenerate with scripts in parquets/)
 deepfense/config/parquets/**/*.parquet
